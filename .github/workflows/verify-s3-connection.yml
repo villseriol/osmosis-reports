@@ -1,0 +1,36 @@
+name: Verify S3 Connection
+
+on:
+  schedule:
+    - cron: '30 6 * * *'
+  workflow_call:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    working-directory: scripts
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04-arm
+    # A connection check that has not answered in 10 minutes is hung, not slow.
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          sparse-checkout: |
+            .github
+            scripts
+
+      - uses: ./.github/actions/setup-node-scripts
+
+      - name: Verify R2 bucket access
+        env:
+          CLOUDFLARE_ACCESS_KEY_ID: ${{ vars.CLOUDFLARE_ACCESS_KEY_ID }}
+          CLOUDFLARE_BUCKET_NAME: ${{ vars.CLOUDFLARE_BUCKET_NAME }}
+          CLOUDFLARE_ENDPOINT_URL: ${{ secrets.CLOUDFLARE_ENDPOINT_URL }}
+          CLOUDFLARE_SECRET_ACCESS_KEY: ${{ secrets.CLOUDFLARE_SECRET_ACCESS_KEY }}
+        run: npm run verify:s3

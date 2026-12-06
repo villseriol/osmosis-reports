@@ -15,6 +15,14 @@
     <extension plugin-id="org.openstreetmap.osmosis.core.plugin.Core"
         point-id="Task" id="create-report">
         <parameter id="name" value="create-report" />
-        <parameter id="class" value="io.github.villseriol.osmosis.reports.CreateReportPluginLoader" />
+        <parameter id="class"
+            value="io.github.villseriol.osmosis.reports.v1.CreateReportPluginLoader" />
+    </extension>
+
+    <extension plugin-id="org.openstreetmap.osmosis.core.plugin.Core"
+        point-id="Task" id="create-report-v2">
+        <parameter id="name" value="create-report-v2" />
+        <parameter id="class"
+            value="io.github.villseriol.osmosis.reports.v2.CreateReportPluginLoader" />
     </extension>
 </plugin>
