@@ -65,6 +65,14 @@
       <scope>compile</scope>
     </dependency>
 
+    <!-- Source: https://mvnrepository.com/artifact/org.codehaus.janino/janino -->
+    <dependency>
+      <groupId>org.codehaus.janino</groupId>
+      <artifactId>janino</artifactId>
+      <version>3.1.12</version>
+      <scope>compile</scope>
+    </dependency>
+
     <!-- Source: https://mvnrepository.com/artifact/tools.jackson.core/jackson-core -->
     <dependency>
       <groupId>tools.jackson.core</groupId>
@@ -149,6 +157,14 @@
           <include>version.properties</include>
         </includes>
         <filtering>true</filtering>
+      </resource>
+
+      <resource>
+        <directory>src/main/resources</directory>
+        <includes>
+          <include>filters/**</include>
+        </includes>
+        <filtering>false</filtering>
       </resource>
     </resources>
 

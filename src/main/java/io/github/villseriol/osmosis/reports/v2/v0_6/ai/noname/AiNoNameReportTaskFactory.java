@@ -8,12 +8,15 @@ import org.openstreetmap.osmosis.core.pipeline.common.TaskManager;
 import org.openstreetmap.osmosis.core.pipeline.common.TaskManagerFactory;
 import org.openstreetmap.osmosis.core.pipeline.v0_6.SinkManager;
 
+import io.github.villseriol.osmosis.reports.v2.v0_6.filter.FilterTask;
 import io.github.villseriol.osmosis.reports.v2.v0_6.shared.OsmosisHelper;
 import io.github.villseriol.osmosis.reports.v2.v0_6.shared.ReportFileFormat;
 import io.github.villseriol.osmosis.reports.v2.v0_6.shared.WhitelistedTags;
 
 
 public class AiNoNameReportTaskFactory extends TaskManagerFactory {
+    private static final String AI_NO_NAME_FILTER = "/filters/ai-no-name.janino";
+
     /**
      * {@inheritDoc}
      */
@@ -28,7 +31,7 @@ public class AiNoNameReportTaskFactory extends TaskManagerFactory {
         String output = getStringArgument(taskConfig, "output", "ai-no-name-report." + reportFileFormat.getFormat());
         Path outputPath = Path.of(output);
 
-        AiNoNameFilterTask filter = new AiNoNameFilterTask();
+        FilterTask filter = FilterTask.fromResource(AI_NO_NAME_FILTER);
         filter.setSink(new AiNoNameReportTask(whitelistedTags, reportFileFormat, outputPath));
 
         return new SinkManager(taskConfig.getId(), filter, taskConfig.getPipeArgs());

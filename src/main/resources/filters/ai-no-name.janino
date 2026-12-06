@@ -1,0 +1,23 @@
+// Passes entities that have a name but none of the tags that carry its
+// reading. Compiled by FilterTask: "entity" is the entity being processed,
+// and the script returns whether it is passed on.
+boolean hasName = false;
+
+for (java.util.Iterator it = entity.getTags().iterator(); it.hasNext();) {
+    String key = ((Tag) it.next()).getKey();
+
+    if (key.equals("name:en")
+            || key.equals("name:ja_rm")
+            || key.equals("name:ja-Latn")
+            || key.equals("name:ja-Hira")
+            || key.equals("int_name")
+            || key.equals("brand:en")) {
+        return false;
+    }
+
+    if (key.equals("brand") || key.equals("name")) {
+        hasName = true;
+    }
+}
+
+return hasName;
