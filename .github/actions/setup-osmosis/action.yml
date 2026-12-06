@@ -1,0 +1,71 @@
+name: Setup osmosis
+description: Installs osmosis on a pinned Java runtime, with this repository's plugin.
+
+inputs:
+  artifact-name:
+    description: >-
+      Name of the artifact uploaded by the package-plugin-artifacts workflow
+      earlier in the same run. Its plugin zip is the one installed, so the
+      plugin under test is the one built from this commit.
+    required: false
+    default: osmosis-reports-artifacts
+
+runs:
+  using: composite
+  steps:
+    # osmosis 0.49 is built for Java 21, and its launcher runs on whatever
+    # JAVA_HOME points at. The runner image defaults that to 17, which fails
+    # with UnsupportedClassVersionError, so the runtime is pinned here.
+    - uses: actions/setup-java@v5
+      with:
+        distribution: temurin
+        java-version: '21'
+
+    # A composite step is not covered by the calling workflow's defaults, so
+    # the shell is named on every step here.
+    - name: Install osmosis
+      shell: bash
+      run: |
+        set -euo pipefail
+        sudo apt-get update
+        sudo apt-get install --yes --no-install-recommends osmosis
+
+    - name: Download the plugin artifact
+      uses: actions/download-artifact@v8
+      with:
+        name: ${{ inputs.artifact-name }}
+        path: ${{ runner.temp }}/osmosis-reports-artifacts
+
+    - name: Install the osmosis plugin
+      shell: bash
+      env:
+        ARTIFACT_DIRECTORY: ${{ runner.temp }}/osmosis-reports-artifacts
+      run: |
+        set -euo pipefail
+
+        # osmosis loads plugins from this directory of the invoking user's
+        # home; the zip keeps its own name so the plugin registers as itself.
+        plugins="${HOME}/.openstreetmap/osmosis/plugins"
+        mkdir -p "${plugins}"
+
+        shopt -s nullglob
+        zips=("${ARTIFACT_DIRECTORY}"/*-plugin.zip)
+
+        if [ "${#zips[@]}" -ne 1 ]; then
+          echo "::error::Expected one plugin zip in the artifact, found ${#zips[@]}."
+          exit 1
+        fi
+
+        cp "${zips[0]}" "${plugins}/"
+
+        ls -l "${plugins}"
+
+    # osmosis has no --version flag, so the check doubles as the run that
+    # prints the version banner: the pipeline loads every installed plugin
+    # before it runs, so a broken jar fails here rather than part-way through
+    # a multi-GB extract.
+    - name: Check the osmosis installation
+      shell: bash
+      run: |
+        set -euo pipefail
+        osmosis --read-empty --write-null
