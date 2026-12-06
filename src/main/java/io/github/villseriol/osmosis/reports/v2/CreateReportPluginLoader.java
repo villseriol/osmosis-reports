@@ -23,23 +23,14 @@ public class CreateReportPluginLoader implements PluginLoader {
         CharacterGroupFrequencyReportTaskFactory groupFrequencyFactory = new CharacterGroupFrequencyReportTaskFactory();
 
         Map<String, TaskManagerFactory> tasks = new HashMap<String, TaskManagerFactory>();
-        tasks.put("oss-cr-ai-name", aiNameFactory);
-        tasks.put("oss-cr-ai-name-0.6", aiNameFactory);
+        tasks.put("oss-ai-name-report", aiNameFactory);
+        tasks.put("oss-ai-name-report-0.6", aiNameFactory);
 
-        tasks.put("oss-create-ai-name-report", aiNameFactory);
-        tasks.put("oss-create-ai-name-report-0.6", aiNameFactory);
+        tasks.put("oss-all-character-group-frequency-report", allFrequencyFactory);
+        tasks.put("oss-all-character-group-frequency-report-0.6", allFrequencyFactory);
 
-        tasks.put("oss-cr-all-group-freq", allFrequencyFactory);
-        tasks.put("oss-cr-all-group-freq-0.6", allFrequencyFactory);
-
-        tasks.put("oss-create-all-character-group-frequency-report", allFrequencyFactory);
-        tasks.put("oss-create-all-character-group-frequency-report-0.6", allFrequencyFactory);
-
-        tasks.put("oss-cr-group-freq", groupFrequencyFactory);
-        tasks.put("oss-cr-group-freq-0.6", groupFrequencyFactory);
-
-        tasks.put("oss-create-character-group-frequency-report", groupFrequencyFactory);
-        tasks.put("oss-create-character-group-frequency-report-0.6", groupFrequencyFactory);
+        tasks.put("oss-character-group-frequency-report", groupFrequencyFactory);
+        tasks.put("oss-character-group-frequency-report-0.6", groupFrequencyFactory);
 
         return tasks;
     }
