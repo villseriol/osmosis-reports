@@ -1,0 +1,36 @@
+{
+  "name": "@villseriol/osmosis-reports-scripts",
+  "version": "1.0.0",
+  "description": "",
+  "private": true,
+  "bugs": {
+    "url": "https://github.com/villseriol/osmosis-reports/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/villseriol/osmosis-reports.git"
+  },
+  "author": "EY4180",
+  "type": "module",
+  "scripts": {
+    "prettier": "prettier --write \"src/**/*.ts\"",
+    "verify:cloudflare": "tsx src/actions/verify-cloudflare-connection.ts",
+    "verify:s3": "tsx src/actions/verify-s3-connection.ts"
+  },
+  "engines": {
+    "node": "26"
+  },
+  "engineStrict": true,
+  "dependencies": {
+    "@actions/core": "^3.0.1",
+    "@aws-sdk/client-s3": "^3.1121.0",
+    "cloudflare": "^7.1.0",
+    "dotenv": "^17.4.2",
+    "tsx": "^4.23.13"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.5",
+    "prettier": "^3.9.6",
+    "typescript": "^7.0.2"
+  }
+}
