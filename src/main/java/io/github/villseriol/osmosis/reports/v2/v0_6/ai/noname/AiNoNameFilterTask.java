@@ -14,8 +14,8 @@ import org.openstreetmap.osmosis.core.task.v0_6.Sink;
 import org.openstreetmap.osmosis.core.task.v0_6.SinkSource;
 
 
-public class AiNoNameFinderTask implements SinkSource {
-    private static final Logger LOG = Logger.getLogger(AiNoNameFinderTask.class.getName());
+public class AiNoNameFilterTask implements SinkSource {
+    private static final Logger LOG = Logger.getLogger(AiNoNameFilterTask.class.getName());
 
     private static final List<String> NAME_TAGS_WITH_READINGS = List.of("name:en", "name:ja_rm", "name:ja-Latn",
             "name:ja-Hira", "int_name", "brand:en");
@@ -30,7 +30,7 @@ public class AiNoNameFinderTask implements SinkSource {
 
     private long totalEntitiesWithoutReadings;
 
-    public AiNoNameFinderTask() {
+    public AiNoNameFilterTask() {
     }
 
 
