@@ -42,7 +42,9 @@ jobs:
 
       - uses: ./.github/actions/setup-node-scripts
 
-      - name: Download the extract
+      # osmosis streams the extract straight from the bucket through a
+      # presigned URL, so the multi-GB file is never written to the runner.
+      - name: Presign the extract
         id: extract
         working-directory: scripts
         env:
@@ -51,8 +53,7 @@ jobs:
           CLOUDFLARE_ENDPOINT_URL: ${{ secrets.CLOUDFLARE_ENDPOINT_URL }}
           CLOUDFLARE_SECRET_ACCESS_KEY: ${{ secrets.CLOUDFLARE_SECRET_ACCESS_KEY }}
           OBJECT_KEY: extracts/japan/japan-${{ inputs.extract }}.osm.pbf
-          OUTPUT_DIRECTORY: ${{ runner.temp }}/osm
-        run: npm run download:s3 -- --key "${OBJECT_KEY}" --output "${OUTPUT_DIRECTORY}"
+        run: npm run create:presigned-url -- --key "${OBJECT_KEY}"
 
       - uses: ./.github/actions/setup-osmosis
 
@@ -61,7 +62,7 @@ jobs:
       - name: Create AI no name report
         id: report
         env:
-          EXTRACT_PATH: ${{ steps.extract.outputs.filePath }}
+          EXTRACT_URL: ${{ steps.extract.outputs.url }}
           FORMAT: ${{ inputs.format }}
           TAGS: aeroway,amenity,craft,education,healthcare,historic,leisure,natural,office,place,public_transport,railway,shop,tourism,waterway
           OUTPUT_PATH: ${{ runner.temp }}/reports/ai-no-name-report-${{ inputs.extract }}.${{ inputs.format }}
@@ -76,7 +77,8 @@ jobs:
           workers=$(( workers < 1 ? 1 : workers ))
 
           osmosis \
-            --read-pbf-fast-0.6 "${EXTRACT_PATH}" workers="${workers}" \
+            --read-pbf-fast-0.6 "${EXTRACT_URL}" workers="${workers}" \
+            --log-progress-0.6 \
             --oss-ai-no-name-report-0.6 format="${FORMAT}" output="${OUTPUT_PATH}" tags="${TAGS}"
 
           ls -l "${OUTPUT_PATH}"
