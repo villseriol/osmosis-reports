@@ -63,6 +63,7 @@ jobs:
         env:
           EXTRACT_PATH: ${{ steps.extract.outputs.filePath }}
           FORMAT: ${{ inputs.format }}
+          TAGS: aeroway,amenity,craft,education,healthcare,historic,leisure,natural,office,place,public_transport,railway,shop,tourism,waterway
           OUTPUT_PATH: ${{ runner.temp }}/reports/ai-no-name-report-${{ inputs.extract }}.${{ inputs.format }}
         run: |
           set -euo pipefail
@@ -76,7 +77,7 @@ jobs:
 
           osmosis \
             --read-pbf-fast-0.6 "${EXTRACT_PATH}" workers="${workers}" \
-            --oss-ai-no-name-report-0.6 format="${FORMAT}" output="${OUTPUT_PATH}"
+            --oss-ai-no-name-report-0.6 format="${FORMAT}" output="${OUTPUT_PATH}" tags="${TAGS}"
 
           ls -l "${OUTPUT_PATH}"
 
