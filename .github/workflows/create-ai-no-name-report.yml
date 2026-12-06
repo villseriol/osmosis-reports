@@ -76,8 +76,11 @@ jobs:
           workers=$(( $(nproc) - 1 ))
           workers=$(( workers < 1 ? 1 : workers ))
 
-          osmosis \
-            --read-pbf-fast-0.6 "${EXTRACT_URL}" workers="${workers}" \
+          # The reader cannot fetch a URL itself, so the extract is streamed
+          # in on stdin; pipefail fails the step if the download breaks.
+          curl --fail --silent --show-error --location --retry 3 "${EXTRACT_URL}" \
+            | osmosis \
+            --read-pbf-fast-0.6 file=- workers="${workers}" \
             --log-progress-0.6 \
             --oss-ai-no-name-report-0.6 format="${FORMAT}" output="${OUTPUT_PATH}" tags="${TAGS}"
 
