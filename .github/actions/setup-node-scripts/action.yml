@@ -1,0 +1,19 @@
+name: Setup Node for scripts
+description: Installs Node and the dependencies of the scripts workspace.
+
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-node@v5
+      with:
+        node-version: 26
+        cache: npm
+        cache-dependency-path: scripts/package-lock.json
+
+    # A composite step is not covered by the calling workflow's defaults, so
+    # the shell and the working directory are named here.
+    - name: Install dependencies
+      shell: bash
+      working-directory: scripts
+      # Workflows only run the scripts, so the dev tree is left out.
+      run: npm ci --omit=dev
