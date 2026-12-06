@@ -24,6 +24,12 @@ public class AiNoNameFinderTask implements SinkSource {
 
     private Sink sink;
 
+    private long totalEntities;
+
+    private long totalEntitiesWithReadings;
+
+    private long totalEntitiesWithoutReadings;
+
     public AiNoNameFinderTask() {
     }
 
@@ -57,26 +63,27 @@ public class AiNoNameFinderTask implements SinkSource {
 
         if (entity instanceof Bound) {
             sink.process(entityContainer);
-        } else if (hasNameWithoutReading(entity)) {
-            sink.process(entityContainer);
+        } else {
+            totalEntities++;
+
+            if (hasAnyTag(entity, NAME_TAGS_WITH_READINGS)) {
+                totalEntitiesWithReadings++;
+            } else if (hasAnyTag(entity, NAME_TAGS)) {
+                totalEntitiesWithoutReadings++;
+                sink.process(entityContainer);
+            }
         }
     }
 
 
-    private static boolean hasNameWithoutReading(Entity entity) {
-        boolean hasName = false;
-
+    private static boolean hasAnyTag(Entity entity, List<String> keys) {
         for (Tag tag : entity.getTags()) {
-            if (NAME_TAGS_WITH_READINGS.contains(tag.getKey())) {
-                return false;
-            }
-
-            if (NAME_TAGS.contains(tag.getKey())) {
-                hasName = true;
+            if (keys.contains(tag.getKey())) {
+                return true;
             }
         }
 
-        return hasName;
+        return false;
     }
 
 
@@ -86,6 +93,9 @@ public class AiNoNameFinderTask implements SinkSource {
     @Override
     public void complete() {
         LOG.log(Level.FINE, "complete");
+        LOG.log(Level.INFO, "Total entities: " + totalEntities);
+        LOG.log(Level.INFO, "Total entities with readings: " + totalEntitiesWithReadings);
+        LOG.log(Level.INFO, "Total entities without readings: " + totalEntitiesWithoutReadings);
 
         sink.complete();
     }
