@@ -1,5 +1,5 @@
 // This software is released into the Public Domain.  See copying.txt for details.
-package io.github.villseriol.osmosis.reports.v2.v0_6.ai.noname.writers;
+package io.github.villseriol.osmosis.reports.v2.v0_6.ai.summary.named.writers;
 
 import java.io.BufferedWriter;
 import java.io.IOException;
@@ -17,13 +17,13 @@ import org.apache.commons.io.output.CloseShieldOutputStream;
 import io.github.villseriol.osmosis.reports.v2.v0_6.shared.IsReportWriter;
 
 
-public class AiNoNameReportCsv implements IsReportWriter {
+public class AiNamedReportCsv implements IsReportWriter {
     private static final CSVFormat FORMAT = CSVFormat.DEFAULT.builder().setHeader("key", "value", "occurrences")
             .setRecordSeparator("\n").get();
 
     private final Map<String, Map<String, Long>> occurrences;
 
-    public AiNoNameReportCsv(final Map<String, Map<String, Long>> occurrences) {
+    public AiNamedReportCsv(final Map<String, Map<String, Long>> occurrences) {
         this.occurrences = occurrences;
     }
 

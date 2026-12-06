@@ -1,0 +1,91 @@
+name: Create AI Named Report
+
+on:
+  workflow_dispatch:
+    inputs:
+      extract:
+        description: Extract date
+        type: choice
+        required: true
+        default: '2026-10-18'
+        options:
+          - '2026-10-18'
+          - '2026-09-03'
+      format:
+        description: Report file format
+        type: choice
+        required: true
+        default: json
+        options:
+          - json
+          - yaml
+          - csv
+
+permissions:
+  contents: read
+
+jobs:
+  verify-s3-connection:
+    uses: ./.github/workflows/verify-s3-connection.yml
+    secrets: inherit
+
+  package-artifacts:
+    uses: ./.github/workflows/package-plugin-artifacts.yml
+
+  create-report:
+    needs:
+      - verify-s3-connection
+      - package-artifacts
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: ./.github/actions/setup-node-scripts
+
+      - name: Download the extract
+        id: extract
+        working-directory: scripts
+        env:
+          CLOUDFLARE_ACCESS_KEY_ID: ${{ vars.CLOUDFLARE_ACCESS_KEY_ID }}
+          CLOUDFLARE_BUCKET_NAME: ${{ vars.CLOUDFLARE_BUCKET_NAME }}
+          CLOUDFLARE_ENDPOINT_URL: ${{ secrets.CLOUDFLARE_ENDPOINT_URL }}
+          CLOUDFLARE_SECRET_ACCESS_KEY: ${{ secrets.CLOUDFLARE_SECRET_ACCESS_KEY }}
+          OBJECT_KEY: extracts/japan/japan-${{ inputs.extract }}.osm.pbf
+          OUTPUT_DIRECTORY: ${{ runner.temp }}/osm
+        run: npm run download:s3 -- --key "${OBJECT_KEY}" --output "${OUTPUT_DIRECTORY}"
+
+      - uses: ./.github/actions/setup-osmosis
+
+      # The report writer does not create missing directories, so the output
+      # directory is made before osmosis runs.
+      - name: Create AI named report
+        id: report
+        env:
+          EXTRACT_PATH: ${{ steps.extract.outputs.filePath }}
+          FORMAT: ${{ inputs.format }}
+          TAGS: aeroway,amenity,craft,education,healthcare,historic,leisure,natural,office,place,public_transport,railway,shop,tourism,waterway
+          OUTPUT_PATH: ${{ runner.temp }}/reports/ai-named-report-${{ inputs.extract }}.${{ inputs.format }}
+        run: |
+          set -euo pipefail
+
+          mkdir -p "$(dirname "${OUTPUT_PATH}")"
+
+          # One core is left for the rest of the pipeline, but at least one
+          # worker is always used.
+          workers=$(( $(nproc) - 1 ))
+          workers=$(( workers < 1 ? 1 : workers ))
+
+          osmosis \
+            --read-pbf-fast-0.6 "${EXTRACT_PATH}" workers="${workers}" \
+            --oss-ai-named-report-0.6 format="${FORMAT}" output="${OUTPUT_PATH}" tags="${TAGS}"
+
+          ls -l "${OUTPUT_PATH}"
+
+          echo "path=${OUTPUT_PATH}" >> "${GITHUB_OUTPUT}"
+
+      - uses: actions/upload-artifact@v6
+        with:
+          name: ai-named-report-${{ inputs.extract }}-${{ inputs.format }}
+          path: ${{ steps.report.outputs.path }}
+          if-no-files-found: error
+          retention-days: 30

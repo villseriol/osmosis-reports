@@ -7,7 +7,8 @@ import java.util.Map;
 import org.openstreetmap.osmosis.core.pipeline.common.TaskManagerFactory;
 import org.openstreetmap.osmosis.core.plugin.PluginLoader;
 
-import io.github.villseriol.osmosis.reports.v2.v0_6.ai.noname.AiNoNameReportTaskFactory;
+import io.github.villseriol.osmosis.reports.v2.v0_6.ai.summary.named.AiNamedReportTaskFactory;
+import io.github.villseriol.osmosis.reports.v2.v0_6.ai.summary.noname.AiNoNameReportTaskFactory;
 import io.github.villseriol.osmosis.reports.v2.v0_6.filter.FilterTaskFactory;
 import io.github.villseriol.osmosis.reports.v2.v0_6.frequency.all.AllCharacterGroupFrequencyReportTaskFactory;
 import io.github.villseriol.osmosis.reports.v2.v0_6.frequency.group.CharacterGroupFrequencyReportTaskFactory;
@@ -19,12 +20,16 @@ public class CreateReportPluginLoader implements PluginLoader {
      */
     @Override
     public Map<String, TaskManagerFactory> loadTaskFactories() {
+        AiNamedReportTaskFactory aiNamedFactory = new AiNamedReportTaskFactory();
         AiNoNameReportTaskFactory aiNoNameFactory = new AiNoNameReportTaskFactory();
         FilterTaskFactory filterFactory = new FilterTaskFactory();
         AllCharacterGroupFrequencyReportTaskFactory allFrequencyFactory = new AllCharacterGroupFrequencyReportTaskFactory();
         CharacterGroupFrequencyReportTaskFactory groupFrequencyFactory = new CharacterGroupFrequencyReportTaskFactory();
 
         Map<String, TaskManagerFactory> tasks = new HashMap<String, TaskManagerFactory>();
+        tasks.put("oss-ai-named-report", aiNamedFactory);
+        tasks.put("oss-ai-named-report-0.6", aiNamedFactory);
+
         tasks.put("oss-ai-no-name-report", aiNoNameFactory);
         tasks.put("oss-ai-no-name-report-0.6", aiNoNameFactory);
 

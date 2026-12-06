@@ -1,5 +1,5 @@
 // This software is released into the Public Domain.  See copying.txt for details.
-package io.github.villseriol.osmosis.reports.v2.v0_6.ai.noname;
+package io.github.villseriol.osmosis.reports.v2.v0_6.ai.summary.named;
 
 import java.nio.file.Path;
 
@@ -14,8 +14,8 @@ import io.github.villseriol.osmosis.reports.v2.v0_6.shared.ReportFileFormat;
 import io.github.villseriol.osmosis.reports.v2.v0_6.shared.WhitelistedTags;
 
 
-public class AiNoNameReportTaskFactory extends TaskManagerFactory {
-    private static final String AI_NO_NAME_FILTER = "/filters/ai-no-name.janino";
+public class AiNamedReportTaskFactory extends TaskManagerFactory {
+    private static final String AI_NAMED_FILTER = "/filters/ai-named.janino";
 
     /**
      * {@inheritDoc}
@@ -28,11 +28,11 @@ public class AiNoNameReportTaskFactory extends TaskManagerFactory {
         String format = getStringArgument(taskConfig, "format", ReportFileFormat.JSON.getFormat());
         ReportFileFormat reportFileFormat = ReportFileFormat.fromFormat(format);
 
-        String output = getStringArgument(taskConfig, "output", "ai-no-name-report." + reportFileFormat.getFormat());
+        String output = getStringArgument(taskConfig, "output", "ai-named-report." + reportFileFormat.getFormat());
         Path outputPath = Path.of(output);
 
-        FilterTask filter = FilterTask.fromResource(AI_NO_NAME_FILTER);
-        filter.setSink(new AiNoNameReportTask(whitelistedTags, reportFileFormat, outputPath));
+        FilterTask filter = FilterTask.fromResource(AI_NAMED_FILTER);
+        filter.setSink(new AiNamedReportTask(whitelistedTags, reportFileFormat, outputPath));
 
         return new SinkManager(taskConfig.getId(), filter, taskConfig.getPipeArgs());
     }

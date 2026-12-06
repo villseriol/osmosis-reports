@@ -1,5 +1,5 @@
 // This software is released into the Public Domain.  See copying.txt for details.
-package io.github.villseriol.osmosis.reports.v2.v0_6.ai.noname.writers;
+package io.github.villseriol.osmosis.reports.v2.v0_6.ai.summary.named.writers;
 
 import java.io.IOException;
 import java.io.OutputStream;
@@ -11,14 +11,13 @@ import java.util.TreeMap;
 
 import io.github.villseriol.osmosis.reports.v2.v0_6.shared.IsReportWriter;
 import tools.jackson.core.StreamWriteFeature;
-import tools.jackson.databind.SerializationFeature;
-import tools.jackson.databind.json.JsonMapper;
+import tools.jackson.dataformat.yaml.YAMLMapper;
 
 
-public class AiNoNameReportJson implements IsReportWriter {
+public class AiNamedReportYaml implements IsReportWriter {
     private final Map<String, Map<String, Long>> occurrences;
 
-    public AiNoNameReportJson(final Map<String, Map<String, Long>> occurrences) {
+    public AiNamedReportYaml(final Map<String, Map<String, Long>> occurrences) {
         this.occurrences = occurrences;
     }
 
@@ -42,8 +41,7 @@ public class AiNoNameReportJson implements IsReportWriter {
             keys.put(key.getKey(), new KeyEntry(total, values));
         }
 
-        JsonMapper mapper = JsonMapper.builder().disable(StreamWriteFeature.AUTO_CLOSE_TARGET)
-                .enable(SerializationFeature.INDENT_OUTPUT).build();
+        YAMLMapper mapper = YAMLMapper.builder().disable(StreamWriteFeature.AUTO_CLOSE_TARGET).build();
 
         mapper.writeValue(out, keys);
     }

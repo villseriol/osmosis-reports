@@ -1,5 +1,5 @@
 // This software is released into the Public Domain.  See copying.txt for details.
-package io.github.villseriol.osmosis.reports.v2.v0_6.ai.noname;
+package io.github.villseriol.osmosis.reports.v2.v0_6.ai.summary.named;
 
 import java.io.IOException;
 import java.nio.file.Path;
@@ -13,16 +13,16 @@ import org.openstreetmap.osmosis.core.container.v0_6.EntityContainer;
 import org.openstreetmap.osmosis.core.domain.v0_6.Tag;
 import org.openstreetmap.osmosis.core.task.v0_6.Sink;
 
-import io.github.villseriol.osmosis.reports.v2.v0_6.ai.noname.writers.AiNoNameReportCsv;
-import io.github.villseriol.osmosis.reports.v2.v0_6.ai.noname.writers.AiNoNameReportJson;
-import io.github.villseriol.osmosis.reports.v2.v0_6.ai.noname.writers.AiNoNameReportYaml;
+import io.github.villseriol.osmosis.reports.v2.v0_6.ai.summary.named.writers.AiNamedReportCsv;
+import io.github.villseriol.osmosis.reports.v2.v0_6.ai.summary.named.writers.AiNamedReportJson;
+import io.github.villseriol.osmosis.reports.v2.v0_6.ai.summary.named.writers.AiNamedReportYaml;
 import io.github.villseriol.osmosis.reports.v2.v0_6.shared.IsReportWriter;
 import io.github.villseriol.osmosis.reports.v2.v0_6.shared.ReportFileFormat;
 import io.github.villseriol.osmosis.reports.v2.v0_6.shared.WhitelistedTags;
 
 
-public class AiNoNameReportTask implements Sink {
-    private static final Logger LOG = Logger.getLogger(AiNoNameReportTask.class.getName());
+public class AiNamedReportTask implements Sink {
+    private static final Logger LOG = Logger.getLogger(AiNamedReportTask.class.getName());
 
     private final WhitelistedTags whitelistedTags;
 
@@ -32,7 +32,7 @@ public class AiNoNameReportTask implements Sink {
 
     private final Map<String, Map<String, Long>> occurrences = new HashMap<>();
 
-    public AiNoNameReportTask(final WhitelistedTags whitelistedTags, final ReportFileFormat reportFileFormat,
+    public AiNamedReportTask(final WhitelistedTags whitelistedTags, final ReportFileFormat reportFileFormat,
             final Path outputPath) {
         this.whitelistedTags = whitelistedTags;
         this.reportFileFormat = reportFileFormat;
@@ -72,9 +72,9 @@ public class AiNoNameReportTask implements Sink {
         LOG.log(Level.FINE, "complete");
 
         IsReportWriter writer = switch (reportFileFormat) {
-        case JSON -> new AiNoNameReportJson(occurrences);
-        case YAML -> new AiNoNameReportYaml(occurrences);
-        case CSV -> new AiNoNameReportCsv(occurrences);
+        case JSON -> new AiNamedReportJson(occurrences);
+        case YAML -> new AiNamedReportYaml(occurrences);
+        case CSV -> new AiNamedReportCsv(occurrences);
         default -> throw new OsmosisRuntimeException("Unsupported report format: " + reportFileFormat.getFormat());
         };
 

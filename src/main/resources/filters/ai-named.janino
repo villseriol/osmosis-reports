@@ -1,0 +1,18 @@
+// Inverse of ai-no-name.janino: passes entities that carry at least one of
+// the tags holding a reading of their name. Compiled by FilterTask: "entity"
+// is the entity being processed, and the script returns whether it is passed
+// on.
+for (java.util.Iterator it = entity.getTags().iterator(); it.hasNext();) {
+    String key = ((Tag) it.next()).getKey();
+
+    if (key.equals("name:en")
+            || key.equals("name:ja_rm")
+            || key.equals("name:ja-Latn")
+            || key.equals("name:ja-Hira")
+            || key.equals("int_name")
+            || key.equals("brand:en")) {
+        return true;
+    }
+}
+
+return false;
