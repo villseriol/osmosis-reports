@@ -15,8 +15,6 @@ import io.github.villseriol.osmosis.reports.v2.v0_6.shared.WhitelistedTags;
 
 
 public class AiNamedReportTaskFactory extends TaskManagerFactory {
-    private static final String AI_NAMED_FILTER = "/filters/ai-named.janino";
-
     /**
      * {@inheritDoc}
      */
@@ -31,7 +29,7 @@ public class AiNamedReportTaskFactory extends TaskManagerFactory {
         String output = getStringArgument(taskConfig, "output", "ai-named-report." + reportFileFormat.getFormat());
         Path outputPath = Path.of(output);
 
-        FilterTask filter = FilterTask.fromResource(AI_NAMED_FILTER);
+        FilterTask filter = AiNamedFilterTaskFactory.createFilter();
         filter.setSink(new AiNamedReportTask(whitelistedTags, reportFileFormat, outputPath));
 
         return new SinkManager(taskConfig.getId(), filter, taskConfig.getPipeArgs());

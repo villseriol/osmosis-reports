@@ -7,7 +7,9 @@ import java.util.Map;
 import org.openstreetmap.osmosis.core.pipeline.common.TaskManagerFactory;
 import org.openstreetmap.osmosis.core.plugin.PluginLoader;
 
+import io.github.villseriol.osmosis.reports.v2.v0_6.ai.summary.named.AiNamedFilterTaskFactory;
 import io.github.villseriol.osmosis.reports.v2.v0_6.ai.summary.named.AiNamedReportTaskFactory;
+import io.github.villseriol.osmosis.reports.v2.v0_6.ai.summary.noname.AiNoNameFilterTaskFactory;
 import io.github.villseriol.osmosis.reports.v2.v0_6.ai.summary.noname.AiNoNameReportTaskFactory;
 import io.github.villseriol.osmosis.reports.v2.v0_6.filter.FilterTaskFactory;
 import io.github.villseriol.osmosis.reports.v2.v0_6.frequency.all.AllCharacterGroupFrequencyReportTaskFactory;
@@ -22,6 +24,8 @@ public class CreateReportPluginLoader implements PluginLoader {
     public Map<String, TaskManagerFactory> loadTaskFactories() {
         AiNamedReportTaskFactory aiNamedFactory = new AiNamedReportTaskFactory();
         AiNoNameReportTaskFactory aiNoNameFactory = new AiNoNameReportTaskFactory();
+        AiNamedFilterTaskFactory aiNamedFilterFactory = new AiNamedFilterTaskFactory();
+        AiNoNameFilterTaskFactory aiNoNameFilterFactory = new AiNoNameFilterTaskFactory();
         FilterTaskFactory filterFactory = new FilterTaskFactory();
         AllCharacterGroupFrequencyReportTaskFactory allFrequencyFactory = new AllCharacterGroupFrequencyReportTaskFactory();
         CharacterGroupFrequencyReportTaskFactory groupFrequencyFactory = new CharacterGroupFrequencyReportTaskFactory();
@@ -32,6 +36,12 @@ public class CreateReportPluginLoader implements PluginLoader {
 
         tasks.put("oss-ai-no-name-report", aiNoNameFactory);
         tasks.put("oss-ai-no-name-report-0.6", aiNoNameFactory);
+
+        tasks.put("oss-ai-named-filter", aiNamedFilterFactory);
+        tasks.put("oss-ai-named-filter-0.6", aiNamedFilterFactory);
+
+        tasks.put("oss-ai-no-name-filter", aiNoNameFilterFactory);
+        tasks.put("oss-ai-no-name-filter-0.6", aiNoNameFilterFactory);
 
         tasks.put("oss-filter", filterFactory);
         tasks.put("oss-filter-0.6", filterFactory);

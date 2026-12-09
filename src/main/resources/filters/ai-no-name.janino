@@ -2,22 +2,36 @@
 // reading. Compiled by FilterTask: "entity" is the entity being processed,
 // and the script returns whether it is passed on.
 boolean hasName = false;
+boolean hasNameReading = false;
+boolean hasBrand = false;
+boolean hasBrandEn = false;
 
 for (java.util.Iterator it = entity.getTags().iterator(); it.hasNext();) {
     String key = ((Tag) it.next()).getKey();
 
-    if (key.equals("name:en")
+    if (key.equals("name")) {
+        hasName = true;
+    } else if (key.equals("name:en")
             || key.equals("name:ja_rm")
             || key.equals("name:ja-Latn")
             || key.equals("name:ja-Hira")
-            || key.equals("int_name")
-            || key.equals("brand:en")) {
-        return false;
-    }
-
-    if (key.equals("brand") || key.equals("name")) {
-        hasName = true;
+            || key.equals("int_name")) {
+        hasNameReading = true;
+    } else if (key.equals("brand")) {
+        hasBrand = true;
+    } else if (key.equals("brand:en")) {
+        hasBrandEn = true;
     }
 }
 
-return hasName;
+// First check: a name with its reading.
+if (hasName && hasNameReading) {
+    return false;
+}
+
+// Fallback: a brand with its English reading.
+if (hasBrand && hasBrandEn) {
+    return false;
+}
+
+return hasName || hasBrand;
