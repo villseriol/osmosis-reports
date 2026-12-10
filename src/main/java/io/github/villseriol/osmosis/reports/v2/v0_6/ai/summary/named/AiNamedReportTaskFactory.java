@@ -26,7 +26,7 @@ public class AiNamedReportTaskFactory extends TaskManagerFactory {
         String format = getStringArgument(taskConfig, "format", ReportFileFormat.JSON.getFormat());
         ReportFileFormat reportFileFormat = ReportFileFormat.fromFormat(format);
 
-        String output = getStringArgument(taskConfig, "output", "ai-named-report." + reportFileFormat.getFormat());
+        String output = getStringArgument(taskConfig, "output", "ai-named-report." + reportFileFormat.getExtension());
         Path outputPath = Path.of(output);
 
         FilterTask filter = AiNamedFilterTaskFactory.createFilter();

@@ -3,7 +3,11 @@ package io.github.villseriol.osmosis.reports.v2.v0_6.ai.training.writer;
 
 import java.io.IOException;
 import java.io.OutputStream;
+import java.util.Objects;
 
+import org.apache.poi.ss.usermodel.CellStyle;
+import org.apache.poi.ss.usermodel.FillPatternType;
+import org.apache.poi.ss.usermodel.IndexedColors;
 import org.apache.poi.ss.usermodel.Row;
 import org.apache.poi.ss.usermodel.Sheet;
 import org.apache.poi.xssf.streaming.SXSSFWorkbook;
@@ -14,7 +18,17 @@ import io.github.villseriol.osmosis.reports.v2.v0_6.shared.IsReportWriter;
 
 
 public class AiTrainingDataReportXlsx implements IsReportWriter {
-    private static final String[] HEADER = { "determinant", "name", "reading", "prediction" };
+    // @formatter:off
+    private static final String[] HEADER = {"id", "type", "determinant", "name", "reading", "prediction"};
+    // @formatter:on
+
+    // Column widths in characters, matching HEADER. Fixed rather than
+    // auto-sized: the streaming workbook only holds a window of rows, so
+    // auto-sizing would not see the whole sheet.
+
+    // @formatter:off
+    private static final int[] WIDTHS = {14, 10, 20, 30, 40, 40};
+    // @formatter:on
 
     private final AiTrainingDataReportModel model;
 
@@ -31,6 +45,16 @@ public class AiTrainingDataReportXlsx implements IsReportWriter {
         // Streaming workbook: keeps only a window of rows in memory.
         try (SXSSFWorkbook workbook = new SXSSFWorkbook()) {
             Sheet sheet = workbook.createSheet("training-data");
+            for (int i = 0; i < WIDTHS.length; i++) {
+                sheet.setColumnWidth(i, WIDTHS[i] * 256);
+            }
+
+            // Pale yellow fill for rows where the prediction differs from the
+            // reading.
+            CellStyle mismatch = workbook.createCellStyle();
+            mismatch.setFillForegroundColor(IndexedColors.LIGHT_YELLOW.getIndex());
+            mismatch.setFillPattern(FillPatternType.SOLID_FOREGROUND);
+
             int rowIndex = 0;
 
             Row header = sheet.createRow(rowIndex++);
@@ -40,10 +64,18 @@ public class AiTrainingDataReportXlsx implements IsReportWriter {
 
             for (AiTrainingDataReportRecord record : model.getRecords()) {
                 Row row = sheet.createRow(rowIndex++);
-                row.createCell(0).setCellValue(record.getDeterminant());
-                row.createCell(1).setCellValue(record.getName());
-                row.createCell(2).setCellValue(record.getReading());
-                row.createCell(3).setCellValue(record.getPrediction());
+                row.createCell(0).setCellValue(record.getId());
+                row.createCell(1).setCellValue(record.getType());
+                row.createCell(2).setCellValue(record.getDeterminant());
+                row.createCell(3).setCellValue(record.getName());
+                row.createCell(4).setCellValue(record.getReading());
+                row.createCell(5).setCellValue(record.getPrediction());
+
+                if (!Objects.equals(record.getReading(), record.getPrediction())) {
+                    for (int i = 0; i < HEADER.length; i++) {
+                        row.getCell(i).setCellStyle(mismatch);
+                    }
+                }
             }
 
             workbook.write(out);

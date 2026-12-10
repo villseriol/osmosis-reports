@@ -2,6 +2,10 @@
 package io.github.villseriol.osmosis.reports.v2.v0_6.ai.training;
 
 public class AiTrainingDataReportRecord {
+    private final long id;
+
+    private final String type;
+
     private final String determinant;
 
     private final String name;
@@ -10,12 +14,24 @@ public class AiTrainingDataReportRecord {
 
     private final String prediction;
 
-    public AiTrainingDataReportRecord(final String determinant, final String name, final String reading,
-            final String prediction) {
+    public AiTrainingDataReportRecord(final long id, final String type, final String determinant,
+            final String name, final String reading, final String prediction) {
+        this.id = id;
+        this.type = type;
         this.determinant = determinant;
         this.name = name;
         this.reading = reading;
         this.prediction = prediction;
+    }
+
+
+    public long getId() {
+        return id;
+    }
+
+
+    public String getType() {
+        return type;
     }
 
 

@@ -14,8 +14,8 @@ import io.github.villseriol.osmosis.reports.v2.v0_6.ai.summary.noname.AiNoNameRe
 import io.github.villseriol.osmosis.reports.v2.v0_6.ai.summary.reading.AiReadingSuppliedFilterTaskFactory;
 import io.github.villseriol.osmosis.reports.v2.v0_6.ai.training.AiTrainingDataReportTaskFactory;
 import io.github.villseriol.osmosis.reports.v2.v0_6.filter.FilterTaskFactory;
-import io.github.villseriol.osmosis.reports.v2.v0_6.frequency.all.AllCharacterGroupFrequencyReportTaskFactory;
-import io.github.villseriol.osmosis.reports.v2.v0_6.frequency.group.CharacterGroupFrequencyReportTaskFactory;
+import io.github.villseriol.osmosis.reports.v2.v0_6.frequency.all.EveryCharacterReportTaskFactory;
+import io.github.villseriol.osmosis.reports.v2.v0_6.frequency.group.CharacterGroupReportTaskFactory;
 
 
 public class CreateReportPluginLoader implements PluginLoader {
@@ -31,8 +31,8 @@ public class CreateReportPluginLoader implements PluginLoader {
         AiReadingSuppliedFilterTaskFactory aiReadingSuppliedFilterFactory = new AiReadingSuppliedFilterTaskFactory();
         AiTrainingDataReportTaskFactory aiTrainingDataFactory = new AiTrainingDataReportTaskFactory();
         FilterTaskFactory filterFactory = new FilterTaskFactory();
-        AllCharacterGroupFrequencyReportTaskFactory allFrequencyFactory = new AllCharacterGroupFrequencyReportTaskFactory();
-        CharacterGroupFrequencyReportTaskFactory groupFrequencyFactory = new CharacterGroupFrequencyReportTaskFactory();
+        EveryCharacterReportTaskFactory allFrequencyFactory = new EveryCharacterReportTaskFactory();
+        CharacterGroupReportTaskFactory groupFrequencyFactory = new CharacterGroupReportTaskFactory();
 
         Map<String, TaskManagerFactory> tasks = new HashMap<String, TaskManagerFactory>();
         tasks.put("oss-ai-named-report", aiNamedFactory);

@@ -9,10 +9,10 @@ import org.openstreetmap.osmosis.core.container.v0_6.EntityContainer;
 import org.openstreetmap.osmosis.core.task.v0_6.Sink;
 
 
-public class CharacterGroupFrequencyReportTask implements Sink {
-    private static final Logger LOG = Logger.getLogger(CharacterGroupFrequencyReportTask.class.getName());
+public class CharacterGroupReportTask implements Sink {
+    private static final Logger LOG = Logger.getLogger(CharacterGroupReportTask.class.getName());
 
-    public CharacterGroupFrequencyReportTask() {
+    public CharacterGroupReportTask() {
     }
 
 

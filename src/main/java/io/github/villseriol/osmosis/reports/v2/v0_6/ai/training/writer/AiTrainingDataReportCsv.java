@@ -19,7 +19,7 @@ import io.github.villseriol.osmosis.reports.v2.v0_6.shared.IsReportWriter;
 
 public class AiTrainingDataReportCsv implements IsReportWriter {
     private static final CSVFormat FORMAT = CSVFormat.DEFAULT.builder()
-            .setHeader("determinant", "name", "reading", "prediction").setRecordSeparator("\n").get();
+            .setHeader("id", "type", "determinant", "name", "reading", "prediction").setRecordSeparator("\n").get();
 
     private final AiTrainingDataReportModel model;
 
@@ -38,8 +38,8 @@ public class AiTrainingDataReportCsv implements IsReportWriter {
 
         try (CSVPrinter printer = new CSVPrinter(writer, FORMAT)) {
             for (AiTrainingDataReportRecord record : model.getRecords()) {
-                printer.printRecord(record.getDeterminant(), record.getName(), record.getReading(),
-                        record.getPrediction());
+                printer.printRecord(record.getId(), record.getType(), record.getDeterminant(), record.getName(),
+                        record.getReading(), record.getPrediction());
             }
         }
     }

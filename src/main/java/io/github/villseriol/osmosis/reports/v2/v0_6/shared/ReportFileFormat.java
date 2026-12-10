@@ -5,29 +5,42 @@ public enum ReportFileFormat {
     /**
      * TODO.
      */
-    CSV("csv"),
+    CSV("csv", "csv"),
     /**
      * TODO.
      */
-    YAML("yaml"),
+    YAML("yaml", "yaml"),
     /**
      * TODO.
      */
-    JSON("json"),
+    JSON("json", "json"),
     /**
      * TODO.
      */
-    XLSX("xlsx");
+    XLSX("xlsx", "xlsx");
 
     private final String format;
 
-    ReportFileFormat(String format) {
+    private final String extension;
+
+    ReportFileFormat(String format, String extension) {
         this.format = format;
+        this.extension = extension;
     }
 
 
     public String getFormat() {
         return format;
+    }
+
+
+    /**
+     * Returns the file extension for this format, without the leading dot.
+     *
+     * @return the file extension
+     */
+    public String getExtension() {
+        return extension;
     }
 
 

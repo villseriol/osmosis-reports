@@ -8,7 +8,9 @@ import org.openstreetmap.osmosis.core.pipeline.common.TaskManager;
 import org.openstreetmap.osmosis.core.pipeline.common.TaskManagerFactory;
 import org.openstreetmap.osmosis.core.pipeline.v0_6.SinkManager;
 
+import io.github.villseriol.osmosis.reports.v2.v0_6.shared.OsmosisHelper;
 import io.github.villseriol.osmosis.reports.v2.v0_6.shared.ReportFileFormat;
+import io.github.villseriol.osmosis.reports.v2.v0_6.shared.WhitelistedTags;
 
 
 public class AiTrainingDataReportTaskFactory extends TaskManagerFactory {
@@ -17,14 +19,17 @@ public class AiTrainingDataReportTaskFactory extends TaskManagerFactory {
      */
     @Override
     protected TaskManager createTaskManagerImpl(TaskConfiguration taskConfig) {
+        String tags = getStringArgument(taskConfig, "tags", "*");
+        WhitelistedTags whitelistedTags = OsmosisHelper.parseWhitelistedTags(tags);
+
         String format = getStringArgument(taskConfig, "format", ReportFileFormat.JSON.getFormat());
         ReportFileFormat reportFileFormat = ReportFileFormat.fromFormat(format);
 
         String output = getStringArgument(taskConfig, "output",
-                "ai-training-data-report." + reportFileFormat.getFormat());
+                "ai-training-data-report." + reportFileFormat.getExtension());
         Path outputPath = Path.of(output);
 
-        return new SinkManager(taskConfig.getId(), new AiTrainingDataReportTask(reportFileFormat, outputPath),
-                taskConfig.getPipeArgs());
+        return new SinkManager(taskConfig.getId(),
+                new AiTrainingDataReportTask(whitelistedTags, reportFileFormat, outputPath), taskConfig.getPipeArgs());
     }
 }
