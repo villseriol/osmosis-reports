@@ -38,6 +38,24 @@ public final class OsmosisTagUtil {
 
 
     /**
+     * Finds the entity's first tag with the given key.
+     *
+     * @param entity the entity to search
+     * @param key    the tag key
+     * @return the tag, or null if the entity has none with that key
+     */
+    public static Tag findTag(Entity entity, String key) {
+        for (Tag tag : entity.getTags()) {
+            if (key.equals(tag.getKey())) {
+                return tag;
+            }
+        }
+
+        return null;
+    }
+
+
+    /**
      * Returns whether the tag is present and has a value that is not blank.
      *
      * @param tag the tag, may be null
