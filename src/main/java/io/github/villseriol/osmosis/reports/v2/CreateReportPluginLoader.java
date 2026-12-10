@@ -11,6 +11,7 @@ import io.github.villseriol.osmosis.reports.v2.v0_6.ai.summary.named.AiNamedFilt
 import io.github.villseriol.osmosis.reports.v2.v0_6.ai.summary.named.AiNamedReportTaskFactory;
 import io.github.villseriol.osmosis.reports.v2.v0_6.ai.summary.noname.AiNoNameFilterTaskFactory;
 import io.github.villseriol.osmosis.reports.v2.v0_6.ai.summary.noname.AiNoNameReportTaskFactory;
+import io.github.villseriol.osmosis.reports.v2.v0_6.ai.summary.reading.AiReadingSuppliedFilterTaskFactory;
 import io.github.villseriol.osmosis.reports.v2.v0_6.filter.FilterTaskFactory;
 import io.github.villseriol.osmosis.reports.v2.v0_6.frequency.all.AllCharacterGroupFrequencyReportTaskFactory;
 import io.github.villseriol.osmosis.reports.v2.v0_6.frequency.group.CharacterGroupFrequencyReportTaskFactory;
@@ -26,6 +27,7 @@ public class CreateReportPluginLoader implements PluginLoader {
         AiNoNameReportTaskFactory aiNoNameFactory = new AiNoNameReportTaskFactory();
         AiNamedFilterTaskFactory aiNamedFilterFactory = new AiNamedFilterTaskFactory();
         AiNoNameFilterTaskFactory aiNoNameFilterFactory = new AiNoNameFilterTaskFactory();
+        AiReadingSuppliedFilterTaskFactory aiReadingSuppliedFilterFactory = new AiReadingSuppliedFilterTaskFactory();
         FilterTaskFactory filterFactory = new FilterTaskFactory();
         AllCharacterGroupFrequencyReportTaskFactory allFrequencyFactory = new AllCharacterGroupFrequencyReportTaskFactory();
         CharacterGroupFrequencyReportTaskFactory groupFrequencyFactory = new CharacterGroupFrequencyReportTaskFactory();
@@ -42,6 +44,9 @@ public class CreateReportPluginLoader implements PluginLoader {
 
         tasks.put("oss-ai-no-name-filter", aiNoNameFilterFactory);
         tasks.put("oss-ai-no-name-filter-0.6", aiNoNameFilterFactory);
+
+        tasks.put("oss-ai-reading-supplied-filter", aiReadingSuppliedFilterFactory);
+        tasks.put("oss-ai-reading-supplied-filter-0.6", aiReadingSuppliedFilterFactory);
 
         tasks.put("oss-filter", filterFactory);
         tasks.put("oss-filter-0.6", filterFactory);

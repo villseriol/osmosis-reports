@@ -1,0 +1,20 @@
+// Like ai-named.janino, but only for the readings of a name: passes entities
+// that have a name and a reading of it. Brands, name:en and int_name are
+// ignored. Compiled by FilterTask: "entity" is the entity being processed,
+// and the script returns whether it is passed on.
+boolean hasName = false;
+boolean hasNameReading = false;
+
+for (java.util.Iterator it = entity.getTags().iterator(); it.hasNext();) {
+    String key = ((Tag) it.next()).getKey();
+
+    if (key.equals("name")) {
+        hasName = true;
+    } else if (key.equals("name:ja_rm")
+            || key.equals("name:ja-Latn")
+            || key.equals("name:ja-Hira")) {
+        hasNameReading = true;
+    }
+}
+
+return hasName && hasNameReading;
