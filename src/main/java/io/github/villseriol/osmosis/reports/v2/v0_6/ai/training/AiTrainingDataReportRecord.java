@@ -1,6 +1,9 @@
 // This software is released into the Public Domain.  See copying.txt for details.
 package io.github.villseriol.osmosis.reports.v2.v0_6.ai.training;
 
+import java.util.Objects;
+
+
 public class AiTrainingDataReportRecord {
     private final long id;
 
@@ -52,5 +55,32 @@ public class AiTrainingDataReportRecord {
 
     public String getPrediction() {
         return prediction;
+    }
+
+
+    /**
+     * Records are equal when their determinant and name are equal; the other
+     * fields are ignored.
+     */
+    @Override
+    public boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+
+        if (!(obj instanceof AiTrainingDataReportRecord other)) {
+            return false;
+        }
+
+        return Objects.equals(determinant, other.determinant) && Objects.equals(name, other.name);
+    }
+
+
+    /**
+     * {@inheritDoc}
+     */
+    @Override
+    public int hashCode() {
+        return Objects.hash(determinant, name);
     }
 }
