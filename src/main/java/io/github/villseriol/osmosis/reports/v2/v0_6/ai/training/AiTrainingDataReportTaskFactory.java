@@ -19,8 +19,12 @@ public class AiTrainingDataReportTaskFactory extends TaskManagerFactory {
      */
     @Override
     protected TaskManager createTaskManagerImpl(TaskConfiguration taskConfig) {
-        String tags = getStringArgument(taskConfig, "tags", "*");
-        WhitelistedTags whitelistedTags = OsmosisHelper.parseWhitelistedTags(tags);
+        String readingTags = getStringArgument(taskConfig, "readingTags",
+                "name:ja_rm,name:ja-Latn,name:ja-Hira");
+        WhitelistedTags readingWhitelist = OsmosisHelper.parseWhitelistedTags(readingTags);
+
+        String determinantTags = getStringArgument(taskConfig, "determinantTags", "*");
+        WhitelistedTags determinantWhitelist = OsmosisHelper.parseWhitelistedTags(determinantTags);
 
         String format = getStringArgument(taskConfig, "format", ReportFileFormat.JSON.getFormat());
         ReportFileFormat reportFileFormat = ReportFileFormat.fromFormat(format);
@@ -29,7 +33,9 @@ public class AiTrainingDataReportTaskFactory extends TaskManagerFactory {
                 "ai-training-data-report." + reportFileFormat.getExtension());
         Path outputPath = Path.of(output);
 
-        return new SinkManager(taskConfig.getId(),
-                new AiTrainingDataReportTask(whitelistedTags, reportFileFormat, outputPath), taskConfig.getPipeArgs());
+        AiTrainingDataReportTask task = new AiTrainingDataReportTask(readingWhitelist, determinantWhitelist,
+                reportFileFormat, outputPath);
+
+        return new SinkManager(taskConfig.getId(), task, taskConfig.getPipeArgs());
     }
 }

@@ -28,7 +28,9 @@ public class AiTrainingDataReportTask implements Sink {
 
     private static final String TRANSLITERATION_CONFIG = "/oss-topojapan-romanize-config.xml";
 
-    private final WhitelistedTags whitelistedTags;
+    private final WhitelistedTags readingTags;
+
+    private final WhitelistedTags determinantTags;
 
     private final ReportFileFormat reportFileFormat;
 
@@ -38,9 +40,10 @@ public class AiTrainingDataReportTask implements Sink {
 
     private final AiTrainingDataReportModel model = new AiTrainingDataReportModel();
 
-    public AiTrainingDataReportTask(final WhitelistedTags whitelistedTags, final ReportFileFormat reportFileFormat,
-            final Path outputPath) {
-        this.whitelistedTags = whitelistedTags;
+    public AiTrainingDataReportTask(final WhitelistedTags readingTags, final WhitelistedTags determinantTags,
+            final ReportFileFormat reportFileFormat, final Path outputPath) {
+        this.readingTags = readingTags;
+        this.determinantTags = determinantTags;
         this.reportFileFormat = reportFileFormat;
         this.outputPath = outputPath;
         this.transliteration = OsmosisRomanizeUtil.createReadingPredictor(TRANSLITERATION_CONFIG);
@@ -71,43 +74,58 @@ public class AiTrainingDataReportTask implements Sink {
         case Bound -> "B";
         };
 
-        // The determinant is the whitelisted tag that comes first in the
-        // whitelist order.
-        Tag determinant = null;
-        int determinantOrder = Integer.MAX_VALUE;
+        Tag determinant = findFirstMatch(entity, determinantTags);
 
-        for (Tag tag : entity.getTags()) {
-            int order = whitelistedTags.getMatchOrder(tag.getKey());
-
-            if (order >= 0 && order < determinantOrder) {
-                determinant = tag;
-                determinantOrder = order;
-            }
-        }
-
-        if (determinant == null) {
+        if (determinant == null || determinant.getValue().isBlank()) {
             return;
         }
 
-        Tag name = null;
+        String name = entity.getTags().stream().filter(tag -> "name".equals(tag.getKey())).map(Tag::getValue)
+                .findFirst().orElse(null);
 
-        for (Tag tag : entity.getTags()) {
-            if ("name".equals(tag.getKey())) {
-                name = tag;
-                break;
-            }
-        }
-
-        if (name == null) {
+        if (name == null || name.isBlank()) {
             return;
         }
 
-        String prediction = transliteration.action(name.getValue());
+        Tag reading = findFirstMatch(entity, readingTags);
 
-        AiTrainingDataReportRecord record = new AiTrainingDataReportRecord(id, type, determinant.getKey(),
-                name.getValue(), determinant.getValue(), prediction);
+        if (reading == null || reading.getValue().isBlank()) {
+            return;
+        }
+
+        String prediction = transliteration.action(name);
+
+        String determinantField = determinant.getKey() + "=" + determinant.getValue();
+
+        AiTrainingDataReportRecord record = new AiTrainingDataReportRecord(id, type, determinantField, name,
+                reading.getValue(), prediction);
 
         model.addRecord(record);
+    }
+
+
+    /**
+     * Finds the entity's tag that comes first in the whitelist order. When two
+     * tags share an order, the first in the entity's tag list wins.
+     *
+     * @param entity the entity to search
+     * @param whitelist the tags to look for, in priority order
+     * @return the matching tag, or null if none is whitelisted
+     */
+    private static Tag findFirstMatch(Entity entity, WhitelistedTags whitelist) {
+        Tag match = null;
+        int matchOrder = Integer.MAX_VALUE;
+
+        for (Tag tag : entity.getTags()) {
+            int order = whitelist.getMatchOrder(tag.getKey());
+
+            if (order >= 0 && order < matchOrder) {
+                match = tag;
+                matchOrder = order;
+            }
+        }
+
+        return match;
     }
 
 
