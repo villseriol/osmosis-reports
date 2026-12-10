@@ -3,7 +3,6 @@ package io.github.villseriol.osmosis.reports.v2.v0_6.ai.training.writer;
 
 import java.io.IOException;
 import java.io.OutputStream;
-import java.util.Objects;
 
 import org.apache.poi.ss.usermodel.CellStyle;
 import org.apache.poi.ss.usermodel.FillPatternType;
@@ -50,7 +49,7 @@ public class AiTrainingDataReportXlsx implements IsReportWriter {
             }
 
             // Pale yellow fill for rows where the prediction differs from the
-            // reading.
+            // reading, ignoring case.
             CellStyle mismatch = workbook.createCellStyle();
             mismatch.setFillForegroundColor(IndexedColors.LIGHT_YELLOW.getIndex());
             mismatch.setFillPattern(FillPatternType.SOLID_FOREGROUND);
@@ -71,7 +70,7 @@ public class AiTrainingDataReportXlsx implements IsReportWriter {
                 row.createCell(4).setCellValue(record.getReading());
                 row.createCell(5).setCellValue(record.getPrediction());
 
-                if (!Objects.equals(record.getReading(), record.getPrediction())) {
+                if (isMismatch(record.getReading(), record.getPrediction())) {
                     for (int i = 0; i < HEADER.length; i++) {
                         row.getCell(i).setCellStyle(mismatch);
                     }
@@ -80,5 +79,22 @@ public class AiTrainingDataReportXlsx implements IsReportWriter {
 
             workbook.write(out);
         }
+    }
+
+
+    /**
+     * Returns whether the prediction differs from the reading, ignoring case.
+     * Two missing values are not a mismatch.
+     *
+     * @param reading the reading
+     * @param prediction the prediction
+     * @return true if they differ
+     */
+    private static boolean isMismatch(String reading, String prediction) {
+        if (reading == null || prediction == null) {
+            return reading != prediction;
+        }
+
+        return !reading.equalsIgnoreCase(prediction);
     }
 }
