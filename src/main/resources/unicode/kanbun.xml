@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="unicode-range-generator">
+ <node id="12688" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㆐"/>
+  <tag k="group_name" v="kanbun"/>
+ </node>
+ <node id="12689" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㆑"/>
+  <tag k="group_name" v="kanbun"/>
+ </node>
+ <node id="12690" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㆒"/>
+  <tag k="group_name" v="kanbun"/>
+ </node>
+ <node id="12691" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㆓"/>
+  <tag k="group_name" v="kanbun"/>
+ </node>
+ <node id="12692" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㆔"/>
+  <tag k="group_name" v="kanbun"/>
+ </node>
+ <node id="12693" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㆕"/>
+  <tag k="group_name" v="kanbun"/>
+ </node>
+ <node id="12694" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㆖"/>
+  <tag k="group_name" v="kanbun"/>
+ </node>
+ <node id="12695" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㆗"/>
+  <tag k="group_name" v="kanbun"/>
+ </node>
+ <node id="12696" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㆘"/>
+  <tag k="group_name" v="kanbun"/>
+ </node>
+ <node id="12697" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㆙"/>
+  <tag k="group_name" v="kanbun"/>
+ </node>
+ <node id="12698" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㆚"/>
+  <tag k="group_name" v="kanbun"/>
+ </node>
+ <node id="12699" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㆛"/>
+  <tag k="group_name" v="kanbun"/>
+ </node>
+ <node id="12700" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㆜"/>
+  <tag k="group_name" v="kanbun"/>
+ </node>
+ <node id="12701" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㆝"/>
+  <tag k="group_name" v="kanbun"/>
+ </node>
+ <node id="12702" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㆞"/>
+  <tag k="group_name" v="kanbun"/>
+ </node>
+ <node id="12703" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㆟"/>
+  <tag k="group_name" v="kanbun"/>
+ </node>
+</osm>

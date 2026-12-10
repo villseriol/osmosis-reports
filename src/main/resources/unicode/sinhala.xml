@@ -1,0 +1,367 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="unicode-range-generator">
+ <node id="3457" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ඁ"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3458" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ං"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3459" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ඃ"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3461" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="අ"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3462" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ආ"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3463" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ඇ"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3464" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ඈ"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3465" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ඉ"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3466" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ඊ"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3467" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="උ"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3468" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ඌ"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3469" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ඍ"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3470" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ඎ"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3471" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ඏ"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3472" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ඐ"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3473" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="එ"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3474" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ඒ"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3475" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ඓ"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3476" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ඔ"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3477" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ඕ"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3478" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ඖ"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3482" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ක"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3483" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ඛ"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3484" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ග"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3485" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ඝ"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3486" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ඞ"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3487" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ඟ"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3488" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ච"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3489" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ඡ"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3490" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ජ"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3491" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ඣ"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3492" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ඤ"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3493" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ඥ"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3494" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ඦ"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3495" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ට"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3496" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ඨ"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3497" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ඩ"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3498" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ඪ"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3499" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ණ"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3500" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ඬ"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3501" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ත"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3502" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ථ"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3503" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ද"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3504" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ධ"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3505" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="න"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3507" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ඳ"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3508" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ප"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3509" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ඵ"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3510" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="බ"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3511" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="භ"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3512" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ම"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3513" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ඹ"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3514" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ය"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3515" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ර"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3517" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ල"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3520" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ව"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3521" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ශ"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3522" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ෂ"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3523" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ස"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3524" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="හ"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3525" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ළ"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3526" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ෆ"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3530" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="්"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3535" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ා"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3536" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ැ"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3537" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ෑ"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3538" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ි"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3539" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ී"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3540" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ු"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3542" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ූ"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3544" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ෘ"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3545" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ෙ"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3546" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ේ"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3547" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ෛ"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3548" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ො"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3549" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ෝ"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3550" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ෞ"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3551" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ෟ"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3558" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="෦"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3559" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="෧"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3560" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="෨"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3561" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="෩"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3562" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="෪"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3563" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="෫"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3564" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="෬"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3565" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="෭"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3566" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="෮"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3567" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="෯"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3570" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ෲ"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3571" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ෳ"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+ <node id="3572" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="෴"/>
+  <tag k="group_name" v="sinhala"/>
+ </node>
+</osm>

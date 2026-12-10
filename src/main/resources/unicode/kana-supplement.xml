@@ -1,0 +1,1027 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="unicode-range-generator">
+ <node id="110592" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛀀"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110593" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛀁"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110594" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛀂"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110595" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛀃"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110596" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛀄"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110597" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛀅"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110598" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛀆"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110599" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛀇"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110600" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛀈"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110601" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛀉"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110602" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛀊"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110603" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛀋"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110604" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛀌"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110605" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛀍"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110606" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛀎"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110607" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛀏"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110608" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛀐"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110609" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛀑"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110610" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛀒"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110611" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛀓"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110612" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛀔"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110613" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛀕"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110614" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛀖"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110615" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛀗"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110616" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛀘"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110617" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛀙"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110618" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛀚"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110619" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛀛"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110620" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛀜"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110621" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛀝"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110622" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛀞"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110623" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛀟"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110624" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛀠"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110625" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛀡"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110626" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛀢"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110627" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛀣"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110628" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛀤"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110629" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛀥"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110630" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛀦"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110631" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛀧"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110632" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛀨"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110633" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛀩"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110634" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛀪"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110635" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛀫"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110636" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛀬"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110637" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛀭"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110638" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛀮"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110639" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛀯"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110640" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛀰"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110641" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛀱"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110642" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛀲"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110643" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛀳"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110644" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛀴"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110645" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛀵"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110646" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛀶"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110647" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛀷"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110648" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛀸"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110649" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛀹"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110650" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛀺"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110651" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛀻"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110652" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛀼"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110653" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛀽"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110654" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛀾"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110655" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛀿"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110656" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛁀"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110657" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛁁"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110658" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛁂"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110659" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛁃"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110660" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛁄"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110661" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛁅"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110662" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛁆"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110663" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛁇"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110664" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛁈"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110665" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛁉"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110666" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛁊"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110667" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛁋"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110668" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛁌"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110669" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛁍"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110670" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛁎"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110671" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛁏"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110672" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛁐"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110673" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛁑"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110674" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛁒"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110675" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛁓"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110676" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛁔"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110677" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛁕"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110678" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛁖"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110679" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛁗"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110680" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛁘"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110681" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛁙"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110682" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛁚"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110683" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛁛"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110684" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛁜"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110685" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛁝"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110686" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛁞"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110687" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛁟"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110688" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛁠"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110689" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛁡"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110690" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛁢"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110691" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛁣"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110692" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛁤"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110693" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛁥"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110694" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛁦"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110695" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛁧"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110696" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛁨"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110697" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛁩"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110698" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛁪"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110699" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛁫"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110700" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛁬"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110701" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛁭"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110702" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛁮"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110703" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛁯"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110704" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛁰"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110705" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛁱"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110706" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛁲"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110707" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛁳"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110708" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛁴"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110709" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛁵"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110710" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛁶"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110711" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛁷"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110712" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛁸"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110713" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛁹"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110714" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛁺"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110715" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛁻"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110716" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛁼"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110717" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛁽"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110718" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛁾"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110719" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛁿"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110720" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛂀"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110721" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛂁"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110722" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛂂"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110723" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛂃"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110724" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛂄"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110725" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛂅"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110726" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛂆"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110727" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛂇"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110728" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛂈"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110729" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛂉"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110730" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛂊"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110731" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛂋"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110732" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛂌"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110733" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛂍"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110734" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛂎"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110735" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛂏"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110736" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛂐"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110737" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛂑"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110738" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛂒"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110739" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛂓"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110740" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛂔"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110741" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛂕"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110742" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛂖"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110743" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛂗"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110744" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛂘"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110745" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛂙"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110746" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛂚"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110747" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛂛"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110748" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛂜"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110749" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛂝"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110750" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛂞"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110751" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛂟"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110752" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛂠"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110753" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛂡"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110754" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛂢"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110755" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛂣"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110756" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛂤"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110757" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛂥"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110758" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛂦"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110759" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛂧"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110760" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛂨"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110761" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛂩"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110762" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛂪"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110763" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛂫"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110764" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛂬"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110765" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛂭"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110766" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛂮"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110767" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛂯"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110768" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛂰"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110769" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛂱"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110770" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛂲"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110771" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛂳"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110772" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛂴"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110773" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛂵"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110774" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛂶"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110775" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛂷"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110776" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛂸"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110777" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛂹"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110778" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛂺"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110779" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛂻"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110780" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛂼"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110781" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛂽"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110782" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛂾"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110783" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛂿"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110784" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛃀"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110785" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛃁"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110786" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛃂"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110787" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛃃"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110788" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛃄"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110789" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛃅"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110790" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛃆"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110791" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛃇"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110792" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛃈"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110793" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛃉"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110794" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛃊"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110795" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛃋"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110796" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛃌"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110797" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛃍"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110798" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛃎"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110799" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛃏"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110800" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛃐"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110801" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛃑"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110802" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛃒"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110803" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛃓"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110804" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛃔"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110805" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛃕"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110806" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛃖"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110807" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛃗"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110808" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛃘"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110809" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛃙"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110810" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛃚"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110811" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛃛"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110812" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛃜"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110813" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛃝"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110814" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛃞"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110815" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛃟"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110816" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛃠"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110817" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛃡"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110818" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛃢"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110819" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛃣"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110820" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛃤"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110821" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛃥"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110822" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛃦"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110823" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛃧"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110824" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛃨"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110825" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛃩"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110826" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛃪"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110827" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛃫"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110828" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛃬"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110829" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛃭"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110830" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛃮"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110831" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛃯"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110832" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛃰"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110833" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛃱"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110834" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛃲"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110835" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛃳"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110836" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛃴"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110837" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛃵"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110838" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛃶"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110839" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛃷"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110840" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛃸"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110841" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛃹"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110842" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛃺"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110843" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛃻"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110844" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛃼"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110845" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛃽"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110846" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛃾"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+ <node id="110847" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𛃿"/>
+  <tag k="group_name" v="kana-supplement"/>
+ </node>
+</osm>

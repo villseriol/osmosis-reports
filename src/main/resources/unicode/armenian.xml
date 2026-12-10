@@ -1,0 +1,367 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="unicode-range-generator">
+ <node id="1329" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Ա"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1330" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Բ"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1331" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Գ"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1332" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Դ"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1333" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Ե"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1334" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Զ"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1335" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Է"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1336" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Ը"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1337" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Թ"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1338" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Ժ"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1339" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Ի"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1340" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Լ"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1341" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Խ"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1342" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Ծ"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1343" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Կ"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1344" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Հ"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1345" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Ձ"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1346" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Ղ"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1347" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Ճ"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1348" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Մ"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1349" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Յ"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1350" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Ն"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1351" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Շ"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1352" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Ո"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1353" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Չ"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1354" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Պ"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1355" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Ջ"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1356" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Ռ"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1357" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Ս"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1358" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Վ"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1359" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Տ"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1360" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Ր"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1361" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Ց"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1362" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Ւ"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1363" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Փ"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1364" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Ք"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1365" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Օ"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1366" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Ֆ"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1369" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ՙ"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1370" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="՚"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1371" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="՛"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1372" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="՜"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1373" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="՝"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1374" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="՞"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1375" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="՟"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1376" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ՠ"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1377" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ա"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1378" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="բ"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1379" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="գ"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1380" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="դ"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1381" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ե"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1382" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="զ"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1383" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="է"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1384" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ը"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1385" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="թ"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1386" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ժ"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1387" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ի"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1388" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="լ"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1389" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="խ"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1390" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ծ"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1391" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="կ"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1392" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="հ"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1393" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ձ"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1394" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ղ"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1395" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ճ"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1396" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="մ"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1397" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="յ"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1398" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ն"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1399" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="շ"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1400" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ո"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1401" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="չ"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1402" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="պ"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1403" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ջ"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1404" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ռ"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1405" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ս"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1406" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="վ"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1407" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="տ"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1408" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ր"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1409" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ց"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1410" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ւ"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1411" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="փ"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1412" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ք"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1413" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="օ"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1414" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ֆ"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1415" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="և"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1416" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ֈ"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1417" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="։"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1418" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="֊"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1421" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="֍"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1422" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="֎"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+ <node id="1423" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="֏"/>
+  <tag k="group_name" v="armenian"/>
+ </node>
+</osm>

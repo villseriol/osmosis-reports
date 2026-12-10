@@ -1,0 +1,1023 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="unicode-range-generator">
+ <node id="12800" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㈀"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12801" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㈁"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12802" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㈂"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12803" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㈃"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12804" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㈄"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12805" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㈅"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12806" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㈆"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12807" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㈇"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12808" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㈈"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12809" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㈉"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12810" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㈊"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12811" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㈋"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12812" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㈌"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12813" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㈍"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12814" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㈎"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12815" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㈏"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12816" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㈐"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12817" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㈑"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12818" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㈒"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12819" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㈓"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12820" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㈔"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12821" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㈕"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12822" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㈖"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12823" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㈗"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12824" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㈘"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12825" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㈙"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12826" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㈚"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12827" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㈛"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12828" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㈜"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12829" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㈝"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12830" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㈞"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12832" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㈠"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12833" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㈡"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12834" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㈢"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12835" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㈣"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12836" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㈤"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12837" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㈥"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12838" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㈦"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12839" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㈧"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12840" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㈨"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12841" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㈩"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12842" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㈪"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12843" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㈫"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12844" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㈬"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12845" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㈭"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12846" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㈮"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12847" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㈯"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12848" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㈰"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12849" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㈱"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12850" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㈲"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12851" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㈳"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12852" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㈴"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12853" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㈵"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12854" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㈶"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12855" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㈷"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12856" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㈸"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12857" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㈹"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12858" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㈺"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12859" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㈻"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12860" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㈼"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12861" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㈽"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12862" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㈾"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12863" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㈿"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12864" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㉀"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12865" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㉁"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12866" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㉂"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12867" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㉃"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12868" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㉄"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12869" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㉅"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12870" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㉆"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12871" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㉇"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12872" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㉈"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12873" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㉉"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12874" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㉊"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12875" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㉋"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12876" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㉌"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12877" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㉍"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12878" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㉎"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12879" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㉏"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12880" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㉐"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12881" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㉑"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12882" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㉒"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12883" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㉓"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12884" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㉔"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12885" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㉕"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12886" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㉖"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12887" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㉗"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12888" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㉘"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12889" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㉙"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12890" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㉚"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12891" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㉛"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12892" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㉜"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12893" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㉝"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12894" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㉞"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12895" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㉟"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12896" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㉠"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12897" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㉡"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12898" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㉢"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12899" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㉣"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12900" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㉤"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12901" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㉥"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12902" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㉦"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12903" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㉧"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12904" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㉨"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12905" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㉩"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12906" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㉪"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12907" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㉫"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12908" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㉬"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12909" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㉭"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12910" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㉮"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12911" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㉯"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12912" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㉰"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12913" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㉱"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12914" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㉲"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12915" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㉳"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12916" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㉴"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12917" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㉵"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12918" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㉶"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12919" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㉷"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12920" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㉸"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12921" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㉹"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12922" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㉺"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12923" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㉻"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12924" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㉼"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12925" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㉽"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12926" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㉾"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12927" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㉿"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12928" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㊀"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12929" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㊁"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12930" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㊂"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12931" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㊃"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12932" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㊄"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12933" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㊅"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12934" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㊆"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12935" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㊇"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12936" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㊈"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12937" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㊉"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12938" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㊊"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12939" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㊋"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12940" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㊌"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12941" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㊍"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12942" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㊎"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12943" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㊏"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12944" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㊐"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12945" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㊑"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12946" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㊒"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12947" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㊓"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12948" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㊔"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12949" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㊕"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12950" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㊖"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12951" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㊗"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12952" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㊘"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12953" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㊙"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12954" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㊚"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12955" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㊛"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12956" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㊜"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12957" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㊝"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12958" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㊞"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12959" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㊟"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12960" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㊠"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12961" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㊡"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12962" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㊢"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12963" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㊣"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12964" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㊤"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12965" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㊥"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12966" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㊦"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12967" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㊧"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12968" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㊨"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12969" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㊩"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12970" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㊪"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12971" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㊫"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12972" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㊬"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12973" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㊭"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12974" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㊮"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12975" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㊯"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12976" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㊰"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12977" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㊱"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12978" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㊲"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12979" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㊳"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12980" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㊴"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12981" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㊵"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12982" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㊶"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12983" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㊷"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12984" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㊸"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12985" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㊹"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12986" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㊺"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12987" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㊻"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12988" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㊼"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12989" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㊽"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12990" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㊾"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12991" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㊿"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12992" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㋀"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12993" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㋁"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12994" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㋂"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12995" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㋃"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12996" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㋄"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12997" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㋅"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12998" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㋆"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="12999" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㋇"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="13000" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㋈"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="13001" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㋉"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="13002" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㋊"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="13003" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㋋"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="13004" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㋌"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="13005" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㋍"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="13006" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㋎"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="13007" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㋏"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="13008" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㋐"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="13009" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㋑"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="13010" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㋒"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="13011" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㋓"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="13012" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㋔"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="13013" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㋕"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="13014" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㋖"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="13015" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㋗"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="13016" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㋘"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="13017" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㋙"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="13018" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㋚"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="13019" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㋛"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="13020" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㋜"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="13021" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㋝"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="13022" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㋞"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="13023" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㋟"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="13024" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㋠"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="13025" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㋡"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="13026" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㋢"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="13027" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㋣"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="13028" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㋤"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="13029" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㋥"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="13030" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㋦"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="13031" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㋧"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="13032" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㋨"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="13033" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㋩"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="13034" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㋪"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="13035" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㋫"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="13036" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㋬"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="13037" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㋭"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="13038" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㋮"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="13039" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㋯"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="13040" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㋰"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="13041" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㋱"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="13042" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㋲"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="13043" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㋳"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="13044" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㋴"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="13045" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㋵"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="13046" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㋶"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="13047" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㋷"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="13048" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㋸"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="13049" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㋹"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="13050" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㋺"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="13051" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㋻"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="13052" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㋼"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="13053" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㋽"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="13054" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㋾"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+ <node id="13055" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㋿"/>
+  <tag k="group_name" v="enclosed-cjk-letters-and-months"/>
+ </node>
+</osm>

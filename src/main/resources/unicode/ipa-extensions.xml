@@ -1,0 +1,387 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="unicode-range-generator">
+ <node id="592" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ɐ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="593" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ɑ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="594" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ɒ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="595" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ɓ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="596" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ɔ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="597" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ɕ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="598" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ɖ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="599" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ɗ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="600" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ɘ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="601" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ə"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="602" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ɚ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="603" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ɛ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="604" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ɜ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="605" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ɝ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="606" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ɞ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="607" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ɟ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="608" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ɠ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="609" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ɡ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="610" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ɢ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="611" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ɣ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="612" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ɤ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="613" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ɥ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="614" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ɦ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="615" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ɧ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="616" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ɨ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="617" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ɩ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="618" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ɪ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="619" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ɫ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="620" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ɬ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="621" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ɭ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="622" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ɮ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="623" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ɯ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="624" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ɰ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="625" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ɱ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="626" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ɲ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="627" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ɳ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="628" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ɴ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="629" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ɵ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="630" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ɶ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="631" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ɷ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="632" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ɸ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="633" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ɹ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="634" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ɺ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="635" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ɻ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="636" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ɼ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="637" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ɽ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="638" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ɾ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="639" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ɿ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="640" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ʀ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="641" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ʁ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="642" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ʂ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="643" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ʃ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="644" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ʄ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="645" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ʅ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="646" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ʆ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="647" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ʇ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="648" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ʈ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="649" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ʉ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="650" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ʊ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="651" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ʋ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="652" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ʌ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="653" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ʍ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="654" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ʎ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="655" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ʏ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="656" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ʐ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="657" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ʑ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="658" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ʒ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="659" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ʓ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="660" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ʔ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="661" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ʕ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="662" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ʖ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="663" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ʗ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="664" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ʘ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="665" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ʙ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="666" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ʚ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="667" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ʛ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="668" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ʜ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="669" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ʝ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="670" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ʞ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="671" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ʟ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="672" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ʠ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="673" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ʡ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="674" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ʢ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="675" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ʣ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="676" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ʤ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="677" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ʥ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="678" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ʦ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="679" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ʧ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="680" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ʨ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="681" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ʩ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="682" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ʪ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="683" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ʫ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="684" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ʬ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="685" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ʭ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="686" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ʮ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+ <node id="687" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ʯ"/>
+  <tag k="group_name" v="ipa-extensions"/>
+ </node>
+</osm>

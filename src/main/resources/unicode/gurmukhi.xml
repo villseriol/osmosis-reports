@@ -1,0 +1,323 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="unicode-range-generator">
+ <node id="2561" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ਁ"/>
+  <tag k="group_name" v="gurmukhi"/>
+ </node>
+ <node id="2562" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ਂ"/>
+  <tag k="group_name" v="gurmukhi"/>
+ </node>
+ <node id="2563" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ਃ"/>
+  <tag k="group_name" v="gurmukhi"/>
+ </node>
+ <node id="2565" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ਅ"/>
+  <tag k="group_name" v="gurmukhi"/>
+ </node>
+ <node id="2566" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ਆ"/>
+  <tag k="group_name" v="gurmukhi"/>
+ </node>
+ <node id="2567" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ਇ"/>
+  <tag k="group_name" v="gurmukhi"/>
+ </node>
+ <node id="2568" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ਈ"/>
+  <tag k="group_name" v="gurmukhi"/>
+ </node>
+ <node id="2569" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ਉ"/>
+  <tag k="group_name" v="gurmukhi"/>
+ </node>
+ <node id="2570" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ਊ"/>
+  <tag k="group_name" v="gurmukhi"/>
+ </node>
+ <node id="2575" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ਏ"/>
+  <tag k="group_name" v="gurmukhi"/>
+ </node>
+ <node id="2576" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ਐ"/>
+  <tag k="group_name" v="gurmukhi"/>
+ </node>
+ <node id="2579" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ਓ"/>
+  <tag k="group_name" v="gurmukhi"/>
+ </node>
+ <node id="2580" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ਔ"/>
+  <tag k="group_name" v="gurmukhi"/>
+ </node>
+ <node id="2581" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ਕ"/>
+  <tag k="group_name" v="gurmukhi"/>
+ </node>
+ <node id="2582" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ਖ"/>
+  <tag k="group_name" v="gurmukhi"/>
+ </node>
+ <node id="2583" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ਗ"/>
+  <tag k="group_name" v="gurmukhi"/>
+ </node>
+ <node id="2584" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ਘ"/>
+  <tag k="group_name" v="gurmukhi"/>
+ </node>
+ <node id="2585" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ਙ"/>
+  <tag k="group_name" v="gurmukhi"/>
+ </node>
+ <node id="2586" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ਚ"/>
+  <tag k="group_name" v="gurmukhi"/>
+ </node>
+ <node id="2587" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ਛ"/>
+  <tag k="group_name" v="gurmukhi"/>
+ </node>
+ <node id="2588" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ਜ"/>
+  <tag k="group_name" v="gurmukhi"/>
+ </node>
+ <node id="2589" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ਝ"/>
+  <tag k="group_name" v="gurmukhi"/>
+ </node>
+ <node id="2590" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ਞ"/>
+  <tag k="group_name" v="gurmukhi"/>
+ </node>
+ <node id="2591" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ਟ"/>
+  <tag k="group_name" v="gurmukhi"/>
+ </node>
+ <node id="2592" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ਠ"/>
+  <tag k="group_name" v="gurmukhi"/>
+ </node>
+ <node id="2593" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ਡ"/>
+  <tag k="group_name" v="gurmukhi"/>
+ </node>
+ <node id="2594" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ਢ"/>
+  <tag k="group_name" v="gurmukhi"/>
+ </node>
+ <node id="2595" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ਣ"/>
+  <tag k="group_name" v="gurmukhi"/>
+ </node>
+ <node id="2596" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ਤ"/>
+  <tag k="group_name" v="gurmukhi"/>
+ </node>
+ <node id="2597" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ਥ"/>
+  <tag k="group_name" v="gurmukhi"/>
+ </node>
+ <node id="2598" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ਦ"/>
+  <tag k="group_name" v="gurmukhi"/>
+ </node>
+ <node id="2599" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ਧ"/>
+  <tag k="group_name" v="gurmukhi"/>
+ </node>
+ <node id="2600" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ਨ"/>
+  <tag k="group_name" v="gurmukhi"/>
+ </node>
+ <node id="2602" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ਪ"/>
+  <tag k="group_name" v="gurmukhi"/>
+ </node>
+ <node id="2603" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ਫ"/>
+  <tag k="group_name" v="gurmukhi"/>
+ </node>
+ <node id="2604" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ਬ"/>
+  <tag k="group_name" v="gurmukhi"/>
+ </node>
+ <node id="2605" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ਭ"/>
+  <tag k="group_name" v="gurmukhi"/>
+ </node>
+ <node id="2606" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ਮ"/>
+  <tag k="group_name" v="gurmukhi"/>
+ </node>
+ <node id="2607" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ਯ"/>
+  <tag k="group_name" v="gurmukhi"/>
+ </node>
+ <node id="2608" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ਰ"/>
+  <tag k="group_name" v="gurmukhi"/>
+ </node>
+ <node id="2610" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ਲ"/>
+  <tag k="group_name" v="gurmukhi"/>
+ </node>
+ <node id="2611" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ਲ਼"/>
+  <tag k="group_name" v="gurmukhi"/>
+ </node>
+ <node id="2613" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ਵ"/>
+  <tag k="group_name" v="gurmukhi"/>
+ </node>
+ <node id="2614" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ਸ਼"/>
+  <tag k="group_name" v="gurmukhi"/>
+ </node>
+ <node id="2616" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ਸ"/>
+  <tag k="group_name" v="gurmukhi"/>
+ </node>
+ <node id="2617" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ਹ"/>
+  <tag k="group_name" v="gurmukhi"/>
+ </node>
+ <node id="2620" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="਼"/>
+  <tag k="group_name" v="gurmukhi"/>
+ </node>
+ <node id="2622" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ਾ"/>
+  <tag k="group_name" v="gurmukhi"/>
+ </node>
+ <node id="2623" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ਿ"/>
+  <tag k="group_name" v="gurmukhi"/>
+ </node>
+ <node id="2624" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ੀ"/>
+  <tag k="group_name" v="gurmukhi"/>
+ </node>
+ <node id="2625" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ੁ"/>
+  <tag k="group_name" v="gurmukhi"/>
+ </node>
+ <node id="2626" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ੂ"/>
+  <tag k="group_name" v="gurmukhi"/>
+ </node>
+ <node id="2631" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ੇ"/>
+  <tag k="group_name" v="gurmukhi"/>
+ </node>
+ <node id="2632" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ੈ"/>
+  <tag k="group_name" v="gurmukhi"/>
+ </node>
+ <node id="2635" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ੋ"/>
+  <tag k="group_name" v="gurmukhi"/>
+ </node>
+ <node id="2636" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ੌ"/>
+  <tag k="group_name" v="gurmukhi"/>
+ </node>
+ <node id="2637" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="੍"/>
+  <tag k="group_name" v="gurmukhi"/>
+ </node>
+ <node id="2641" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ੑ"/>
+  <tag k="group_name" v="gurmukhi"/>
+ </node>
+ <node id="2649" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ਖ਼"/>
+  <tag k="group_name" v="gurmukhi"/>
+ </node>
+ <node id="2650" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ਗ਼"/>
+  <tag k="group_name" v="gurmukhi"/>
+ </node>
+ <node id="2651" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ਜ਼"/>
+  <tag k="group_name" v="gurmukhi"/>
+ </node>
+ <node id="2652" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ੜ"/>
+  <tag k="group_name" v="gurmukhi"/>
+ </node>
+ <node id="2654" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ਫ਼"/>
+  <tag k="group_name" v="gurmukhi"/>
+ </node>
+ <node id="2662" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="੦"/>
+  <tag k="group_name" v="gurmukhi"/>
+ </node>
+ <node id="2663" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="੧"/>
+  <tag k="group_name" v="gurmukhi"/>
+ </node>
+ <node id="2664" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="੨"/>
+  <tag k="group_name" v="gurmukhi"/>
+ </node>
+ <node id="2665" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="੩"/>
+  <tag k="group_name" v="gurmukhi"/>
+ </node>
+ <node id="2666" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="੪"/>
+  <tag k="group_name" v="gurmukhi"/>
+ </node>
+ <node id="2667" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="੫"/>
+  <tag k="group_name" v="gurmukhi"/>
+ </node>
+ <node id="2668" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="੬"/>
+  <tag k="group_name" v="gurmukhi"/>
+ </node>
+ <node id="2669" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="੭"/>
+  <tag k="group_name" v="gurmukhi"/>
+ </node>
+ <node id="2670" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="੮"/>
+  <tag k="group_name" v="gurmukhi"/>
+ </node>
+ <node id="2671" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="੯"/>
+  <tag k="group_name" v="gurmukhi"/>
+ </node>
+ <node id="2672" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ੰ"/>
+  <tag k="group_name" v="gurmukhi"/>
+ </node>
+ <node id="2673" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ੱ"/>
+  <tag k="group_name" v="gurmukhi"/>
+ </node>
+ <node id="2674" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ੲ"/>
+  <tag k="group_name" v="gurmukhi"/>
+ </node>
+ <node id="2675" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ੳ"/>
+  <tag k="group_name" v="gurmukhi"/>
+ </node>
+ <node id="2676" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ੴ"/>
+  <tag k="group_name" v="gurmukhi"/>
+ </node>
+ <node id="2677" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ੵ"/>
+  <tag k="group_name" v="gurmukhi"/>
+ </node>
+ <node id="2678" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="੶"/>
+  <tag k="group_name" v="gurmukhi"/>
+ </node>
+</osm>

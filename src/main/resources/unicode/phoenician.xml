@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="unicode-range-generator">
+ <node id="67840" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐤀"/>
+  <tag k="group_name" v="phoenician"/>
+ </node>
+ <node id="67841" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐤁"/>
+  <tag k="group_name" v="phoenician"/>
+ </node>
+ <node id="67842" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐤂"/>
+  <tag k="group_name" v="phoenician"/>
+ </node>
+ <node id="67843" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐤃"/>
+  <tag k="group_name" v="phoenician"/>
+ </node>
+ <node id="67844" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐤄"/>
+  <tag k="group_name" v="phoenician"/>
+ </node>
+ <node id="67845" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐤅"/>
+  <tag k="group_name" v="phoenician"/>
+ </node>
+ <node id="67846" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐤆"/>
+  <tag k="group_name" v="phoenician"/>
+ </node>
+ <node id="67847" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐤇"/>
+  <tag k="group_name" v="phoenician"/>
+ </node>
+ <node id="67848" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐤈"/>
+  <tag k="group_name" v="phoenician"/>
+ </node>
+ <node id="67849" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐤉"/>
+  <tag k="group_name" v="phoenician"/>
+ </node>
+ <node id="67850" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐤊"/>
+  <tag k="group_name" v="phoenician"/>
+ </node>
+ <node id="67851" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐤋"/>
+  <tag k="group_name" v="phoenician"/>
+ </node>
+ <node id="67852" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐤌"/>
+  <tag k="group_name" v="phoenician"/>
+ </node>
+ <node id="67853" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐤍"/>
+  <tag k="group_name" v="phoenician"/>
+ </node>
+ <node id="67854" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐤎"/>
+  <tag k="group_name" v="phoenician"/>
+ </node>
+ <node id="67855" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐤏"/>
+  <tag k="group_name" v="phoenician"/>
+ </node>
+ <node id="67856" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐤐"/>
+  <tag k="group_name" v="phoenician"/>
+ </node>
+ <node id="67857" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐤑"/>
+  <tag k="group_name" v="phoenician"/>
+ </node>
+ <node id="67858" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐤒"/>
+  <tag k="group_name" v="phoenician"/>
+ </node>
+ <node id="67859" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐤓"/>
+  <tag k="group_name" v="phoenician"/>
+ </node>
+ <node id="67860" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐤔"/>
+  <tag k="group_name" v="phoenician"/>
+ </node>
+ <node id="67861" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐤕"/>
+  <tag k="group_name" v="phoenician"/>
+ </node>
+ <node id="67862" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐤖"/>
+  <tag k="group_name" v="phoenician"/>
+ </node>
+ <node id="67863" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐤗"/>
+  <tag k="group_name" v="phoenician"/>
+ </node>
+ <node id="67864" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐤘"/>
+  <tag k="group_name" v="phoenician"/>
+ </node>
+ <node id="67865" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐤙"/>
+  <tag k="group_name" v="phoenician"/>
+ </node>
+ <node id="67866" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐤚"/>
+  <tag k="group_name" v="phoenician"/>
+ </node>
+ <node id="67867" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐤛"/>
+  <tag k="group_name" v="phoenician"/>
+ </node>
+ <node id="67871" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐤟"/>
+  <tag k="group_name" v="phoenician"/>
+ </node>
+</osm>

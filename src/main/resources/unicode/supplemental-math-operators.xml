@@ -1,0 +1,1027 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="unicode-range-generator">
+ <node id="10752" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⨀"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10753" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⨁"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10754" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⨂"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10755" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⨃"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10756" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⨄"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10757" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⨅"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10758" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⨆"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10759" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⨇"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10760" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⨈"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10761" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⨉"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10762" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⨊"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10763" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⨋"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10764" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⨌"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10765" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⨍"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10766" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⨎"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10767" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⨏"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10768" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⨐"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10769" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⨑"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10770" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⨒"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10771" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⨓"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10772" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⨔"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10773" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⨕"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10774" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⨖"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10775" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⨗"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10776" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⨘"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10777" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⨙"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10778" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⨚"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10779" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⨛"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10780" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⨜"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10781" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⨝"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10782" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⨞"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10783" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⨟"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10784" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⨠"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10785" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⨡"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10786" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⨢"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10787" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⨣"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10788" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⨤"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10789" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⨥"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10790" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⨦"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10791" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⨧"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10792" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⨨"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10793" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⨩"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10794" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⨪"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10795" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⨫"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10796" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⨬"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10797" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⨭"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10798" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⨮"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10799" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⨯"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10800" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⨰"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10801" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⨱"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10802" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⨲"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10803" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⨳"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10804" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⨴"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10805" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⨵"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10806" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⨶"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10807" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⨷"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10808" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⨸"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10809" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⨹"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10810" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⨺"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10811" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⨻"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10812" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⨼"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10813" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⨽"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10814" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⨾"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10815" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⨿"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10816" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⩀"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10817" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⩁"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10818" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⩂"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10819" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⩃"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10820" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⩄"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10821" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⩅"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10822" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⩆"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10823" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⩇"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10824" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⩈"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10825" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⩉"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10826" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⩊"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10827" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⩋"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10828" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⩌"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10829" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⩍"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10830" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⩎"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10831" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⩏"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10832" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⩐"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10833" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⩑"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10834" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⩒"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10835" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⩓"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10836" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⩔"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10837" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⩕"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10838" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⩖"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10839" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⩗"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10840" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⩘"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10841" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⩙"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10842" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⩚"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10843" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⩛"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10844" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⩜"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10845" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⩝"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10846" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⩞"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10847" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⩟"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10848" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⩠"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10849" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⩡"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10850" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⩢"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10851" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⩣"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10852" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⩤"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10853" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⩥"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10854" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⩦"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10855" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⩧"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10856" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⩨"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10857" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⩩"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10858" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⩪"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10859" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⩫"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10860" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⩬"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10861" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⩭"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10862" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⩮"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10863" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⩯"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10864" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⩰"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10865" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⩱"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10866" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⩲"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10867" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⩳"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10868" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⩴"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10869" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⩵"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10870" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⩶"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10871" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⩷"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10872" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⩸"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10873" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⩹"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10874" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⩺"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10875" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⩻"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10876" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⩼"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10877" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⩽"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10878" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⩾"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10879" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⩿"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10880" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⪀"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10881" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⪁"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10882" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⪂"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10883" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⪃"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10884" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⪄"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10885" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⪅"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10886" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⪆"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10887" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⪇"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10888" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⪈"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10889" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⪉"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10890" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⪊"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10891" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⪋"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10892" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⪌"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10893" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⪍"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10894" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⪎"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10895" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⪏"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10896" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⪐"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10897" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⪑"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10898" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⪒"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10899" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⪓"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10900" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⪔"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10901" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⪕"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10902" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⪖"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10903" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⪗"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10904" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⪘"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10905" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⪙"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10906" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⪚"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10907" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⪛"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10908" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⪜"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10909" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⪝"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10910" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⪞"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10911" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⪟"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10912" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⪠"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10913" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⪡"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10914" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⪢"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10915" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⪣"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10916" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⪤"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10917" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⪥"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10918" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⪦"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10919" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⪧"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10920" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⪨"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10921" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⪩"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10922" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⪪"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10923" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⪫"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10924" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⪬"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10925" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⪭"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10926" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⪮"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10927" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⪯"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10928" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⪰"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10929" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⪱"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10930" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⪲"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10931" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⪳"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10932" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⪴"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10933" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⪵"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10934" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⪶"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10935" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⪷"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10936" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⪸"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10937" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⪹"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10938" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⪺"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10939" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⪻"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10940" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⪼"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10941" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⪽"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10942" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⪾"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10943" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⪿"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10944" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⫀"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10945" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⫁"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10946" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⫂"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10947" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⫃"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10948" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⫄"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10949" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⫅"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10950" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⫆"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10951" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⫇"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10952" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⫈"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10953" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⫉"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10954" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⫊"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10955" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⫋"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10956" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⫌"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10957" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⫍"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10958" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⫎"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10959" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⫏"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10960" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⫐"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10961" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⫑"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10962" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⫒"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10963" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⫓"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10964" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⫔"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10965" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⫕"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10966" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⫖"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10967" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⫗"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10968" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⫘"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10969" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⫙"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10970" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⫚"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10971" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⫛"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10972" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⫝̸"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10973" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⫝"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10974" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⫞"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10975" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⫟"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10976" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⫠"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10977" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⫡"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10978" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⫢"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10979" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⫣"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10980" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⫤"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10981" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⫥"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10982" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⫦"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10983" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⫧"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10984" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⫨"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10985" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⫩"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10986" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⫪"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10987" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⫫"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10988" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⫬"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10989" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⫭"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10990" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⫮"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10991" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⫯"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10992" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⫰"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10993" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⫱"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10994" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⫲"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10995" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⫳"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10996" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⫴"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10997" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⫵"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10998" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⫶"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="10999" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⫷"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="11000" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⫸"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="11001" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⫹"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="11002" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⫺"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="11003" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⫻"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="11004" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⫼"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="11005" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⫽"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="11006" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⫾"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+ <node id="11007" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⫿"/>
+  <tag k="group_name" v="supplemental-math-operators"/>
+ </node>
+</osm>

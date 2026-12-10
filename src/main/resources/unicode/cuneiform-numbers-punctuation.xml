@@ -1,0 +1,467 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="unicode-range-generator">
+ <node id="74752" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒐀"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74753" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒐁"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74754" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒐂"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74755" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒐃"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74756" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒐄"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74757" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒐅"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74758" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒐆"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74759" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒐇"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74760" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒐈"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74761" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒐉"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74762" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒐊"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74763" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒐋"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74764" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒐌"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74765" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒐍"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74766" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒐎"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74767" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒐏"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74768" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒐐"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74769" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒐑"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74770" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒐒"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74771" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒐓"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74772" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒐔"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74773" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒐕"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74774" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒐖"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74775" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒐗"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74776" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒐘"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74777" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒐙"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74778" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒐚"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74779" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒐛"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74780" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒐜"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74781" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒐝"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74782" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒐞"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74783" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒐟"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74784" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒐠"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74785" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒐡"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74786" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒐢"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74787" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒐣"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74788" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒐤"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74789" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒐥"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74790" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒐦"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74791" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒐧"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74792" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒐨"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74793" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒐩"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74794" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒐪"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74795" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒐫"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74796" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒐬"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74797" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒐭"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74798" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒐮"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74799" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒐯"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74800" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒐰"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74801" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒐱"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74802" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒐲"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74803" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒐳"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74804" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒐴"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74805" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒐵"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74806" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒐶"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74807" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒐷"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74808" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒐸"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74809" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒐹"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74810" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒐺"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74811" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒐻"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74812" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒐼"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74813" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒐽"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74814" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒐾"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74815" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒐿"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74816" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒑀"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74817" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒑁"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74818" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒑂"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74819" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒑃"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74820" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒑄"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74821" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒑅"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74822" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒑆"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74823" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒑇"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74824" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒑈"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74825" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒑉"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74826" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒑊"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74827" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒑋"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74828" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒑌"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74829" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒑍"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74830" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒑎"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74831" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒑏"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74832" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒑐"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74833" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒑑"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74834" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒑒"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74835" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒑓"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74836" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒑔"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74837" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒑕"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74838" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒑖"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74839" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒑗"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74840" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒑘"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74841" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒑙"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74842" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒑚"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74843" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒑛"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74844" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒑜"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74845" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒑝"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74846" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒑞"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74847" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒑟"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74848" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒑠"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74849" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒑡"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74850" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒑢"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74851" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒑣"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74852" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒑤"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74853" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒑥"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74854" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒑦"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74855" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒑧"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74856" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒑨"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74857" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒑩"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74858" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒑪"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74859" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒑫"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74860" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒑬"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74861" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒑭"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74862" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒑮"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74864" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒑰"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74865" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒑱"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74866" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒑲"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74867" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒑳"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+ <node id="74868" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𒑴"/>
+  <tag k="group_name" v="cuneiform-numbers-punctuation"/>
+ </node>
+</osm>

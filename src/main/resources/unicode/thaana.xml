@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="unicode-range-generator">
+ <node id="1920" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ހ"/>
+  <tag k="group_name" v="thaana"/>
+ </node>
+ <node id="1921" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ށ"/>
+  <tag k="group_name" v="thaana"/>
+ </node>
+ <node id="1922" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ނ"/>
+  <tag k="group_name" v="thaana"/>
+ </node>
+ <node id="1923" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ރ"/>
+  <tag k="group_name" v="thaana"/>
+ </node>
+ <node id="1924" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ބ"/>
+  <tag k="group_name" v="thaana"/>
+ </node>
+ <node id="1925" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ޅ"/>
+  <tag k="group_name" v="thaana"/>
+ </node>
+ <node id="1926" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ކ"/>
+  <tag k="group_name" v="thaana"/>
+ </node>
+ <node id="1927" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="އ"/>
+  <tag k="group_name" v="thaana"/>
+ </node>
+ <node id="1928" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ވ"/>
+  <tag k="group_name" v="thaana"/>
+ </node>
+ <node id="1929" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="މ"/>
+  <tag k="group_name" v="thaana"/>
+ </node>
+ <node id="1930" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ފ"/>
+  <tag k="group_name" v="thaana"/>
+ </node>
+ <node id="1931" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ދ"/>
+  <tag k="group_name" v="thaana"/>
+ </node>
+ <node id="1932" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ތ"/>
+  <tag k="group_name" v="thaana"/>
+ </node>
+ <node id="1933" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ލ"/>
+  <tag k="group_name" v="thaana"/>
+ </node>
+ <node id="1934" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ގ"/>
+  <tag k="group_name" v="thaana"/>
+ </node>
+ <node id="1935" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ޏ"/>
+  <tag k="group_name" v="thaana"/>
+ </node>
+ <node id="1936" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ސ"/>
+  <tag k="group_name" v="thaana"/>
+ </node>
+ <node id="1937" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ޑ"/>
+  <tag k="group_name" v="thaana"/>
+ </node>
+ <node id="1938" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ޒ"/>
+  <tag k="group_name" v="thaana"/>
+ </node>
+ <node id="1939" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ޓ"/>
+  <tag k="group_name" v="thaana"/>
+ </node>
+ <node id="1940" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ޔ"/>
+  <tag k="group_name" v="thaana"/>
+ </node>
+ <node id="1941" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ޕ"/>
+  <tag k="group_name" v="thaana"/>
+ </node>
+ <node id="1942" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ޖ"/>
+  <tag k="group_name" v="thaana"/>
+ </node>
+ <node id="1943" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ޗ"/>
+  <tag k="group_name" v="thaana"/>
+ </node>
+ <node id="1944" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ޘ"/>
+  <tag k="group_name" v="thaana"/>
+ </node>
+ <node id="1945" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ޙ"/>
+  <tag k="group_name" v="thaana"/>
+ </node>
+ <node id="1946" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ޚ"/>
+  <tag k="group_name" v="thaana"/>
+ </node>
+ <node id="1947" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ޛ"/>
+  <tag k="group_name" v="thaana"/>
+ </node>
+ <node id="1948" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ޜ"/>
+  <tag k="group_name" v="thaana"/>
+ </node>
+ <node id="1949" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ޝ"/>
+  <tag k="group_name" v="thaana"/>
+ </node>
+ <node id="1950" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ޞ"/>
+  <tag k="group_name" v="thaana"/>
+ </node>
+ <node id="1951" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ޟ"/>
+  <tag k="group_name" v="thaana"/>
+ </node>
+ <node id="1952" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ޠ"/>
+  <tag k="group_name" v="thaana"/>
+ </node>
+ <node id="1953" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ޡ"/>
+  <tag k="group_name" v="thaana"/>
+ </node>
+ <node id="1954" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ޢ"/>
+  <tag k="group_name" v="thaana"/>
+ </node>
+ <node id="1955" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ޣ"/>
+  <tag k="group_name" v="thaana"/>
+ </node>
+ <node id="1956" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ޤ"/>
+  <tag k="group_name" v="thaana"/>
+ </node>
+ <node id="1957" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ޥ"/>
+  <tag k="group_name" v="thaana"/>
+ </node>
+ <node id="1958" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ަ"/>
+  <tag k="group_name" v="thaana"/>
+ </node>
+ <node id="1959" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ާ"/>
+  <tag k="group_name" v="thaana"/>
+ </node>
+ <node id="1960" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ި"/>
+  <tag k="group_name" v="thaana"/>
+ </node>
+ <node id="1961" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ީ"/>
+  <tag k="group_name" v="thaana"/>
+ </node>
+ <node id="1962" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ު"/>
+  <tag k="group_name" v="thaana"/>
+ </node>
+ <node id="1963" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ޫ"/>
+  <tag k="group_name" v="thaana"/>
+ </node>
+ <node id="1964" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ެ"/>
+  <tag k="group_name" v="thaana"/>
+ </node>
+ <node id="1965" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ޭ"/>
+  <tag k="group_name" v="thaana"/>
+ </node>
+ <node id="1966" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ޮ"/>
+  <tag k="group_name" v="thaana"/>
+ </node>
+ <node id="1967" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ޯ"/>
+  <tag k="group_name" v="thaana"/>
+ </node>
+ <node id="1968" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ް"/>
+  <tag k="group_name" v="thaana"/>
+ </node>
+ <node id="1969" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ޱ"/>
+  <tag k="group_name" v="thaana"/>
+ </node>
+</osm>

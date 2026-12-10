@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="unicode-range-generator">
+ <node id="11520" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ⴀ"/>
+  <tag k="group_name" v="georgian-supplement"/>
+ </node>
+ <node id="11521" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ⴁ"/>
+  <tag k="group_name" v="georgian-supplement"/>
+ </node>
+ <node id="11522" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ⴂ"/>
+  <tag k="group_name" v="georgian-supplement"/>
+ </node>
+ <node id="11523" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ⴃ"/>
+  <tag k="group_name" v="georgian-supplement"/>
+ </node>
+ <node id="11524" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ⴄ"/>
+  <tag k="group_name" v="georgian-supplement"/>
+ </node>
+ <node id="11525" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ⴅ"/>
+  <tag k="group_name" v="georgian-supplement"/>
+ </node>
+ <node id="11526" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ⴆ"/>
+  <tag k="group_name" v="georgian-supplement"/>
+ </node>
+ <node id="11527" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ⴇ"/>
+  <tag k="group_name" v="georgian-supplement"/>
+ </node>
+ <node id="11528" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ⴈ"/>
+  <tag k="group_name" v="georgian-supplement"/>
+ </node>
+ <node id="11529" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ⴉ"/>
+  <tag k="group_name" v="georgian-supplement"/>
+ </node>
+ <node id="11530" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ⴊ"/>
+  <tag k="group_name" v="georgian-supplement"/>
+ </node>
+ <node id="11531" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ⴋ"/>
+  <tag k="group_name" v="georgian-supplement"/>
+ </node>
+ <node id="11532" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ⴌ"/>
+  <tag k="group_name" v="georgian-supplement"/>
+ </node>
+ <node id="11533" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ⴍ"/>
+  <tag k="group_name" v="georgian-supplement"/>
+ </node>
+ <node id="11534" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ⴎ"/>
+  <tag k="group_name" v="georgian-supplement"/>
+ </node>
+ <node id="11535" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ⴏ"/>
+  <tag k="group_name" v="georgian-supplement"/>
+ </node>
+ <node id="11536" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ⴐ"/>
+  <tag k="group_name" v="georgian-supplement"/>
+ </node>
+ <node id="11537" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ⴑ"/>
+  <tag k="group_name" v="georgian-supplement"/>
+ </node>
+ <node id="11538" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ⴒ"/>
+  <tag k="group_name" v="georgian-supplement"/>
+ </node>
+ <node id="11539" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ⴓ"/>
+  <tag k="group_name" v="georgian-supplement"/>
+ </node>
+ <node id="11540" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ⴔ"/>
+  <tag k="group_name" v="georgian-supplement"/>
+ </node>
+ <node id="11541" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ⴕ"/>
+  <tag k="group_name" v="georgian-supplement"/>
+ </node>
+ <node id="11542" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ⴖ"/>
+  <tag k="group_name" v="georgian-supplement"/>
+ </node>
+ <node id="11543" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ⴗ"/>
+  <tag k="group_name" v="georgian-supplement"/>
+ </node>
+ <node id="11544" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ⴘ"/>
+  <tag k="group_name" v="georgian-supplement"/>
+ </node>
+ <node id="11545" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ⴙ"/>
+  <tag k="group_name" v="georgian-supplement"/>
+ </node>
+ <node id="11546" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ⴚ"/>
+  <tag k="group_name" v="georgian-supplement"/>
+ </node>
+ <node id="11547" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ⴛ"/>
+  <tag k="group_name" v="georgian-supplement"/>
+ </node>
+ <node id="11548" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ⴜ"/>
+  <tag k="group_name" v="georgian-supplement"/>
+ </node>
+ <node id="11549" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ⴝ"/>
+  <tag k="group_name" v="georgian-supplement"/>
+ </node>
+ <node id="11550" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ⴞ"/>
+  <tag k="group_name" v="georgian-supplement"/>
+ </node>
+ <node id="11551" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ⴟ"/>
+  <tag k="group_name" v="georgian-supplement"/>
+ </node>
+ <node id="11552" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ⴠ"/>
+  <tag k="group_name" v="georgian-supplement"/>
+ </node>
+ <node id="11553" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ⴡ"/>
+  <tag k="group_name" v="georgian-supplement"/>
+ </node>
+ <node id="11554" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ⴢ"/>
+  <tag k="group_name" v="georgian-supplement"/>
+ </node>
+ <node id="11555" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ⴣ"/>
+  <tag k="group_name" v="georgian-supplement"/>
+ </node>
+ <node id="11556" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ⴤ"/>
+  <tag k="group_name" v="georgian-supplement"/>
+ </node>
+ <node id="11557" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ⴥ"/>
+  <tag k="group_name" v="georgian-supplement"/>
+ </node>
+ <node id="11559" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ⴧ"/>
+  <tag k="group_name" v="georgian-supplement"/>
+ </node>
+ <node id="11565" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ⴭ"/>
+  <tag k="group_name" v="georgian-supplement"/>
+ </node>
+</osm>

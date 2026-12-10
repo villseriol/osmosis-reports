@@ -22,4 +22,21 @@ public class WhitelistedTags {
     public boolean isMatch(String key) {
         return !tags.isMatch(key);
     }
+
+
+    /**
+     * Returns the position, in the order the whitelist was given, of the first
+     * tag or pattern that matches the key. Lower is a higher priority.
+     *
+     * <p>
+     * Not inverted like {@link #isMatch(String)}: a whitelisted key gets its
+     * position, and a key that is not whitelisted gets -1.
+     *
+     * @param key the tag key
+     * @return the position of the first match, or -1 if the key is not
+     *         whitelisted
+     */
+    public int getMatchOrder(String key) {
+        return tags.getMatchOrder(key);
+    }
 }

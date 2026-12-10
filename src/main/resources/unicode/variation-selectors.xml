@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="unicode-range-generator">
+ <node id="65024" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="︀"/>
+  <tag k="group_name" v="variation-selectors"/>
+ </node>
+ <node id="65025" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="︁"/>
+  <tag k="group_name" v="variation-selectors"/>
+ </node>
+ <node id="65026" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="︂"/>
+  <tag k="group_name" v="variation-selectors"/>
+ </node>
+ <node id="65027" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="︃"/>
+  <tag k="group_name" v="variation-selectors"/>
+ </node>
+ <node id="65028" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="︄"/>
+  <tag k="group_name" v="variation-selectors"/>
+ </node>
+ <node id="65029" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="︅"/>
+  <tag k="group_name" v="variation-selectors"/>
+ </node>
+ <node id="65030" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="︆"/>
+  <tag k="group_name" v="variation-selectors"/>
+ </node>
+ <node id="65031" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="︇"/>
+  <tag k="group_name" v="variation-selectors"/>
+ </node>
+ <node id="65032" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="︈"/>
+  <tag k="group_name" v="variation-selectors"/>
+ </node>
+ <node id="65033" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="︉"/>
+  <tag k="group_name" v="variation-selectors"/>
+ </node>
+ <node id="65034" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="︊"/>
+  <tag k="group_name" v="variation-selectors"/>
+ </node>
+ <node id="65035" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="︋"/>
+  <tag k="group_name" v="variation-selectors"/>
+ </node>
+ <node id="65036" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="︌"/>
+  <tag k="group_name" v="variation-selectors"/>
+ </node>
+ <node id="65037" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="︍"/>
+  <tag k="group_name" v="variation-selectors"/>
+ </node>
+ <node id="65038" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="︎"/>
+  <tag k="group_name" v="variation-selectors"/>
+ </node>
+ <node id="65039" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="️"/>
+  <tag k="group_name" v="variation-selectors"/>
+ </node>
+</osm>

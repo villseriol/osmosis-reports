@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="unicode-range-generator">
+ <node id="65072" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="︰"/>
+  <tag k="group_name" v="cjk-compatibility-forms"/>
+ </node>
+ <node id="65073" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="︱"/>
+  <tag k="group_name" v="cjk-compatibility-forms"/>
+ </node>
+ <node id="65074" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="︲"/>
+  <tag k="group_name" v="cjk-compatibility-forms"/>
+ </node>
+ <node id="65075" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="︳"/>
+  <tag k="group_name" v="cjk-compatibility-forms"/>
+ </node>
+ <node id="65076" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="︴"/>
+  <tag k="group_name" v="cjk-compatibility-forms"/>
+ </node>
+ <node id="65077" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="︵"/>
+  <tag k="group_name" v="cjk-compatibility-forms"/>
+ </node>
+ <node id="65078" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="︶"/>
+  <tag k="group_name" v="cjk-compatibility-forms"/>
+ </node>
+ <node id="65079" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="︷"/>
+  <tag k="group_name" v="cjk-compatibility-forms"/>
+ </node>
+ <node id="65080" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="︸"/>
+  <tag k="group_name" v="cjk-compatibility-forms"/>
+ </node>
+ <node id="65081" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="︹"/>
+  <tag k="group_name" v="cjk-compatibility-forms"/>
+ </node>
+ <node id="65082" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="︺"/>
+  <tag k="group_name" v="cjk-compatibility-forms"/>
+ </node>
+ <node id="65083" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="︻"/>
+  <tag k="group_name" v="cjk-compatibility-forms"/>
+ </node>
+ <node id="65084" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="︼"/>
+  <tag k="group_name" v="cjk-compatibility-forms"/>
+ </node>
+ <node id="65085" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="︽"/>
+  <tag k="group_name" v="cjk-compatibility-forms"/>
+ </node>
+ <node id="65086" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="︾"/>
+  <tag k="group_name" v="cjk-compatibility-forms"/>
+ </node>
+ <node id="65087" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="︿"/>
+  <tag k="group_name" v="cjk-compatibility-forms"/>
+ </node>
+ <node id="65088" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="﹀"/>
+  <tag k="group_name" v="cjk-compatibility-forms"/>
+ </node>
+ <node id="65089" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="﹁"/>
+  <tag k="group_name" v="cjk-compatibility-forms"/>
+ </node>
+ <node id="65090" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="﹂"/>
+  <tag k="group_name" v="cjk-compatibility-forms"/>
+ </node>
+ <node id="65091" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="﹃"/>
+  <tag k="group_name" v="cjk-compatibility-forms"/>
+ </node>
+ <node id="65092" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="﹄"/>
+  <tag k="group_name" v="cjk-compatibility-forms"/>
+ </node>
+ <node id="65093" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="﹅"/>
+  <tag k="group_name" v="cjk-compatibility-forms"/>
+ </node>
+ <node id="65094" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="﹆"/>
+  <tag k="group_name" v="cjk-compatibility-forms"/>
+ </node>
+ <node id="65095" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="﹇"/>
+  <tag k="group_name" v="cjk-compatibility-forms"/>
+ </node>
+ <node id="65096" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="﹈"/>
+  <tag k="group_name" v="cjk-compatibility-forms"/>
+ </node>
+ <node id="65097" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="﹉"/>
+  <tag k="group_name" v="cjk-compatibility-forms"/>
+ </node>
+ <node id="65098" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="﹊"/>
+  <tag k="group_name" v="cjk-compatibility-forms"/>
+ </node>
+ <node id="65099" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="﹋"/>
+  <tag k="group_name" v="cjk-compatibility-forms"/>
+ </node>
+ <node id="65100" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="﹌"/>
+  <tag k="group_name" v="cjk-compatibility-forms"/>
+ </node>
+ <node id="65101" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="﹍"/>
+  <tag k="group_name" v="cjk-compatibility-forms"/>
+ </node>
+ <node id="65102" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="﹎"/>
+  <tag k="group_name" v="cjk-compatibility-forms"/>
+ </node>
+ <node id="65103" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="﹏"/>
+  <tag k="group_name" v="cjk-compatibility-forms"/>
+ </node>
+</osm>

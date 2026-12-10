@@ -1,0 +1,231 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="unicode-range-generator">
+ <node id="65792" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐄀"/>
+  <tag k="group_name" v="aegean-numbers"/>
+ </node>
+ <node id="65793" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐄁"/>
+  <tag k="group_name" v="aegean-numbers"/>
+ </node>
+ <node id="65794" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐄂"/>
+  <tag k="group_name" v="aegean-numbers"/>
+ </node>
+ <node id="65799" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐄇"/>
+  <tag k="group_name" v="aegean-numbers"/>
+ </node>
+ <node id="65800" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐄈"/>
+  <tag k="group_name" v="aegean-numbers"/>
+ </node>
+ <node id="65801" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐄉"/>
+  <tag k="group_name" v="aegean-numbers"/>
+ </node>
+ <node id="65802" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐄊"/>
+  <tag k="group_name" v="aegean-numbers"/>
+ </node>
+ <node id="65803" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐄋"/>
+  <tag k="group_name" v="aegean-numbers"/>
+ </node>
+ <node id="65804" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐄌"/>
+  <tag k="group_name" v="aegean-numbers"/>
+ </node>
+ <node id="65805" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐄍"/>
+  <tag k="group_name" v="aegean-numbers"/>
+ </node>
+ <node id="65806" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐄎"/>
+  <tag k="group_name" v="aegean-numbers"/>
+ </node>
+ <node id="65807" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐄏"/>
+  <tag k="group_name" v="aegean-numbers"/>
+ </node>
+ <node id="65808" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐄐"/>
+  <tag k="group_name" v="aegean-numbers"/>
+ </node>
+ <node id="65809" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐄑"/>
+  <tag k="group_name" v="aegean-numbers"/>
+ </node>
+ <node id="65810" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐄒"/>
+  <tag k="group_name" v="aegean-numbers"/>
+ </node>
+ <node id="65811" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐄓"/>
+  <tag k="group_name" v="aegean-numbers"/>
+ </node>
+ <node id="65812" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐄔"/>
+  <tag k="group_name" v="aegean-numbers"/>
+ </node>
+ <node id="65813" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐄕"/>
+  <tag k="group_name" v="aegean-numbers"/>
+ </node>
+ <node id="65814" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐄖"/>
+  <tag k="group_name" v="aegean-numbers"/>
+ </node>
+ <node id="65815" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐄗"/>
+  <tag k="group_name" v="aegean-numbers"/>
+ </node>
+ <node id="65816" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐄘"/>
+  <tag k="group_name" v="aegean-numbers"/>
+ </node>
+ <node id="65817" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐄙"/>
+  <tag k="group_name" v="aegean-numbers"/>
+ </node>
+ <node id="65818" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐄚"/>
+  <tag k="group_name" v="aegean-numbers"/>
+ </node>
+ <node id="65819" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐄛"/>
+  <tag k="group_name" v="aegean-numbers"/>
+ </node>
+ <node id="65820" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐄜"/>
+  <tag k="group_name" v="aegean-numbers"/>
+ </node>
+ <node id="65821" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐄝"/>
+  <tag k="group_name" v="aegean-numbers"/>
+ </node>
+ <node id="65822" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐄞"/>
+  <tag k="group_name" v="aegean-numbers"/>
+ </node>
+ <node id="65823" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐄟"/>
+  <tag k="group_name" v="aegean-numbers"/>
+ </node>
+ <node id="65824" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐄠"/>
+  <tag k="group_name" v="aegean-numbers"/>
+ </node>
+ <node id="65825" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐄡"/>
+  <tag k="group_name" v="aegean-numbers"/>
+ </node>
+ <node id="65826" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐄢"/>
+  <tag k="group_name" v="aegean-numbers"/>
+ </node>
+ <node id="65827" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐄣"/>
+  <tag k="group_name" v="aegean-numbers"/>
+ </node>
+ <node id="65828" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐄤"/>
+  <tag k="group_name" v="aegean-numbers"/>
+ </node>
+ <node id="65829" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐄥"/>
+  <tag k="group_name" v="aegean-numbers"/>
+ </node>
+ <node id="65830" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐄦"/>
+  <tag k="group_name" v="aegean-numbers"/>
+ </node>
+ <node id="65831" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐄧"/>
+  <tag k="group_name" v="aegean-numbers"/>
+ </node>
+ <node id="65832" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐄨"/>
+  <tag k="group_name" v="aegean-numbers"/>
+ </node>
+ <node id="65833" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐄩"/>
+  <tag k="group_name" v="aegean-numbers"/>
+ </node>
+ <node id="65834" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐄪"/>
+  <tag k="group_name" v="aegean-numbers"/>
+ </node>
+ <node id="65835" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐄫"/>
+  <tag k="group_name" v="aegean-numbers"/>
+ </node>
+ <node id="65836" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐄬"/>
+  <tag k="group_name" v="aegean-numbers"/>
+ </node>
+ <node id="65837" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐄭"/>
+  <tag k="group_name" v="aegean-numbers"/>
+ </node>
+ <node id="65838" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐄮"/>
+  <tag k="group_name" v="aegean-numbers"/>
+ </node>
+ <node id="65839" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐄯"/>
+  <tag k="group_name" v="aegean-numbers"/>
+ </node>
+ <node id="65840" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐄰"/>
+  <tag k="group_name" v="aegean-numbers"/>
+ </node>
+ <node id="65841" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐄱"/>
+  <tag k="group_name" v="aegean-numbers"/>
+ </node>
+ <node id="65842" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐄲"/>
+  <tag k="group_name" v="aegean-numbers"/>
+ </node>
+ <node id="65843" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐄳"/>
+  <tag k="group_name" v="aegean-numbers"/>
+ </node>
+ <node id="65847" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐄷"/>
+  <tag k="group_name" v="aegean-numbers"/>
+ </node>
+ <node id="65848" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐄸"/>
+  <tag k="group_name" v="aegean-numbers"/>
+ </node>
+ <node id="65849" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐄹"/>
+  <tag k="group_name" v="aegean-numbers"/>
+ </node>
+ <node id="65850" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐄺"/>
+  <tag k="group_name" v="aegean-numbers"/>
+ </node>
+ <node id="65851" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐄻"/>
+  <tag k="group_name" v="aegean-numbers"/>
+ </node>
+ <node id="65852" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐄼"/>
+  <tag k="group_name" v="aegean-numbers"/>
+ </node>
+ <node id="65853" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐄽"/>
+  <tag k="group_name" v="aegean-numbers"/>
+ </node>
+ <node id="65854" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐄾"/>
+  <tag k="group_name" v="aegean-numbers"/>
+ </node>
+ <node id="65855" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐄿"/>
+  <tag k="group_name" v="aegean-numbers"/>
+ </node>
+</osm>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="unicode-range-generator">
+ <node id="65040" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="︐"/>
+  <tag k="group_name" v="vertical-forms"/>
+ </node>
+ <node id="65041" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="︑"/>
+  <tag k="group_name" v="vertical-forms"/>
+ </node>
+ <node id="65042" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="︒"/>
+  <tag k="group_name" v="vertical-forms"/>
+ </node>
+ <node id="65043" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="︓"/>
+  <tag k="group_name" v="vertical-forms"/>
+ </node>
+ <node id="65044" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="︔"/>
+  <tag k="group_name" v="vertical-forms"/>
+ </node>
+ <node id="65045" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="︕"/>
+  <tag k="group_name" v="vertical-forms"/>
+ </node>
+ <node id="65046" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="︖"/>
+  <tag k="group_name" v="vertical-forms"/>
+ </node>
+ <node id="65047" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="︗"/>
+  <tag k="group_name" v="vertical-forms"/>
+ </node>
+ <node id="65048" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="︘"/>
+  <tag k="group_name" v="vertical-forms"/>
+ </node>
+ <node id="65049" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="︙"/>
+  <tag k="group_name" v="vertical-forms"/>
+ </node>
+</osm>

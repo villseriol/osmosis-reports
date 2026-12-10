@@ -1,0 +1,451 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="unicode-range-generator">
+ <node id="768" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="̀"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="769" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="́"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="770" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="̂"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="771" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="̃"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="772" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="̄"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="773" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="̅"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="774" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="̆"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="775" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="̇"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="776" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="̈"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="777" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="̉"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="778" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="̊"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="779" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="̋"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="780" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="̌"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="781" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="̍"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="782" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="̎"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="783" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="̏"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="784" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="̐"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="785" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="̑"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="786" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="̒"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="787" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="̓"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="788" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="̔"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="789" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="̕"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="790" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="̖"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="791" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="̗"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="792" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="̘"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="793" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="̙"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="794" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="̚"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="795" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="̛"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="796" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="̜"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="797" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="̝"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="798" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="̞"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="799" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="̟"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="800" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="̠"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="801" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="̡"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="802" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="̢"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="803" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="̣"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="804" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="̤"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="805" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="̥"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="806" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="̦"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="807" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="̧"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="808" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="̨"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="809" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="̩"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="810" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="̪"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="811" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="̫"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="812" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="̬"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="813" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="̭"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="814" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="̮"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="815" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="̯"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="816" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="̰"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="817" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="̱"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="818" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="̲"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="819" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="̳"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="820" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="̴"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="821" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="̵"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="822" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="̶"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="823" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="̷"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="824" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="̸"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="825" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="̹"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="826" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="̺"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="827" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="̻"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="828" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="̼"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="829" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="̽"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="830" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="̾"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="831" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="̿"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="832" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="̀"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="833" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="́"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="834" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="͂"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="835" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="̓"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="836" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="̈́"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="837" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ͅ"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="838" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="͆"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="839" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="͇"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="840" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="͈"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="841" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="͉"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="842" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="͊"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="843" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="͋"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="844" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="͌"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="845" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="͍"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="846" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="͎"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="847" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="͏"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="848" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="͐"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="849" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="͑"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="850" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="͒"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="851" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="͓"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="852" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="͔"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="853" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="͕"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="854" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="͖"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="855" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="͗"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="856" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="͘"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="857" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="͙"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="858" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="͚"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="859" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="͛"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="860" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="͜"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="861" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="͝"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="862" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="͞"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="863" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="͟"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="864" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="͠"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="865" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="͡"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="866" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="͢"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="867" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ͣ"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="868" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ͤ"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="869" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ͥ"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="870" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ͦ"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="871" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ͧ"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="872" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ͨ"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="873" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ͩ"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="874" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ͪ"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="875" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ͫ"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="876" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ͬ"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="877" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ͭ"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="878" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ͮ"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+ <node id="879" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ͯ"/>
+  <tag k="group_name" v="combining-diacritical-marks"/>
+ </node>
+</osm>

@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="unicode-range-generator">
+ <node id="43232" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="꣠"/>
+  <tag k="group_name" v="devanagari-extended"/>
+ </node>
+ <node id="43233" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="꣡"/>
+  <tag k="group_name" v="devanagari-extended"/>
+ </node>
+ <node id="43234" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="꣢"/>
+  <tag k="group_name" v="devanagari-extended"/>
+ </node>
+ <node id="43235" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="꣣"/>
+  <tag k="group_name" v="devanagari-extended"/>
+ </node>
+ <node id="43236" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="꣤"/>
+  <tag k="group_name" v="devanagari-extended"/>
+ </node>
+ <node id="43237" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="꣥"/>
+  <tag k="group_name" v="devanagari-extended"/>
+ </node>
+ <node id="43238" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="꣦"/>
+  <tag k="group_name" v="devanagari-extended"/>
+ </node>
+ <node id="43239" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="꣧"/>
+  <tag k="group_name" v="devanagari-extended"/>
+ </node>
+ <node id="43240" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="꣨"/>
+  <tag k="group_name" v="devanagari-extended"/>
+ </node>
+ <node id="43241" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="꣩"/>
+  <tag k="group_name" v="devanagari-extended"/>
+ </node>
+ <node id="43242" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="꣪"/>
+  <tag k="group_name" v="devanagari-extended"/>
+ </node>
+ <node id="43243" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="꣫"/>
+  <tag k="group_name" v="devanagari-extended"/>
+ </node>
+ <node id="43244" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="꣬"/>
+  <tag k="group_name" v="devanagari-extended"/>
+ </node>
+ <node id="43245" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="꣭"/>
+  <tag k="group_name" v="devanagari-extended"/>
+ </node>
+ <node id="43246" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="꣮"/>
+  <tag k="group_name" v="devanagari-extended"/>
+ </node>
+ <node id="43247" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="꣯"/>
+  <tag k="group_name" v="devanagari-extended"/>
+ </node>
+ <node id="43248" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="꣰"/>
+  <tag k="group_name" v="devanagari-extended"/>
+ </node>
+ <node id="43249" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="꣱"/>
+  <tag k="group_name" v="devanagari-extended"/>
+ </node>
+ <node id="43250" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ꣲ"/>
+  <tag k="group_name" v="devanagari-extended"/>
+ </node>
+ <node id="43251" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ꣳ"/>
+  <tag k="group_name" v="devanagari-extended"/>
+ </node>
+ <node id="43252" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ꣴ"/>
+  <tag k="group_name" v="devanagari-extended"/>
+ </node>
+ <node id="43253" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ꣵ"/>
+  <tag k="group_name" v="devanagari-extended"/>
+ </node>
+ <node id="43254" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ꣶ"/>
+  <tag k="group_name" v="devanagari-extended"/>
+ </node>
+ <node id="43255" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ꣷ"/>
+  <tag k="group_name" v="devanagari-extended"/>
+ </node>
+ <node id="43256" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="꣸"/>
+  <tag k="group_name" v="devanagari-extended"/>
+ </node>
+ <node id="43257" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="꣹"/>
+  <tag k="group_name" v="devanagari-extended"/>
+ </node>
+ <node id="43258" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="꣺"/>
+  <tag k="group_name" v="devanagari-extended"/>
+ </node>
+ <node id="43259" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ꣻ"/>
+  <tag k="group_name" v="devanagari-extended"/>
+ </node>
+ <node id="43260" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="꣼"/>
+  <tag k="group_name" v="devanagari-extended"/>
+ </node>
+ <node id="43261" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ꣽ"/>
+  <tag k="group_name" v="devanagari-extended"/>
+ </node>
+ <node id="43262" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ꣾ"/>
+  <tag k="group_name" v="devanagari-extended"/>
+ </node>
+ <node id="43263" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ꣿ"/>
+  <tag k="group_name" v="devanagari-extended"/>
+ </node>
+</osm>

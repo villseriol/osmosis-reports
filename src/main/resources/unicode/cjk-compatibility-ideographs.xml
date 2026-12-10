@@ -1,0 +1,1891 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="unicode-range-generator">
+ <node id="63744" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="豈"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63745" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="更"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63746" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="車"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63747" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="賈"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63748" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="滑"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63749" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="串"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63750" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="句"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63751" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="龜"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63752" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="龜"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63753" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="契"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63754" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="金"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63755" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="喇"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63756" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="奈"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63757" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="懶"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63758" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="癩"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63759" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="羅"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63760" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="蘿"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63761" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="螺"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63762" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="裸"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63763" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="邏"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63764" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="樂"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63765" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="洛"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63766" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="烙"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63767" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="珞"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63768" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="落"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63769" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="酪"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63770" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="駱"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63771" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="亂"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63772" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="卵"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63773" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="欄"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63774" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="爛"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63775" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="蘭"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63776" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="鸞"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63777" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="嵐"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63778" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="濫"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63779" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="藍"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63780" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="襤"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63781" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="拉"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63782" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="臘"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63783" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="蠟"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63784" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="廊"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63785" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="朗"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63786" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="浪"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63787" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="狼"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63788" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="郎"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63789" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="來"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63790" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="冷"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63791" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="勞"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63792" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="擄"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63793" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="櫓"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63794" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="爐"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63795" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="盧"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63796" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="老"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63797" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="蘆"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63798" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="虜"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63799" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="路"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63800" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="露"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63801" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="魯"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63802" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="鷺"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63803" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="碌"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63804" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="祿"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63805" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="綠"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63806" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="菉"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63807" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="錄"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63808" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="鹿"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63809" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="論"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63810" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="壟"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63811" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="弄"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63812" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="籠"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63813" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="聾"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63814" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="牢"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63815" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="磊"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63816" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="賂"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63817" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="雷"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63818" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="壘"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63819" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="屢"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63820" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="樓"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63821" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="淚"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63822" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="漏"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63823" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="累"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63824" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="縷"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63825" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="陋"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63826" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="勒"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63827" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="肋"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63828" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="凜"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63829" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="凌"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63830" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="稜"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63831" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="綾"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63832" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="菱"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63833" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="陵"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63834" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="讀"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63835" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="拏"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63836" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="樂"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63837" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="諾"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63838" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="丹"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63839" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="寧"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63840" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="怒"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63841" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="率"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63842" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="異"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63843" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="北"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63844" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="磻"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63845" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="便"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63846" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="復"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63847" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="不"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63848" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="泌"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63849" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="數"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63850" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="索"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63851" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="參"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63852" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="塞"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63853" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="省"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63854" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="葉"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63855" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="說"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63856" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="殺"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63857" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="辰"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63858" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="沈"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63859" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="拾"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63860" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="若"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63861" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="掠"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63862" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="略"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63863" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="亮"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63864" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="兩"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63865" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="凉"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63866" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="梁"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63867" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="糧"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63868" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="良"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63869" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="諒"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63870" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="量"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63871" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="勵"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63872" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="呂"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63873" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="女"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63874" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="廬"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63875" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="旅"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63876" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="濾"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63877" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="礪"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63878" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="閭"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63879" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="驪"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63880" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="麗"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63881" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="黎"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63882" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="力"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63883" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="曆"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63884" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="歷"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63885" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="轢"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63886" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="年"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63887" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="憐"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63888" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="戀"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63889" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="撚"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63890" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="漣"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63891" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="煉"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63892" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="璉"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63893" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="秊"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63894" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="練"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63895" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="聯"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63896" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="輦"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63897" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="蓮"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63898" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="連"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63899" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="鍊"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63900" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="列"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63901" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="劣"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63902" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="咽"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63903" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="烈"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63904" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="裂"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63905" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="說"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63906" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="廉"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63907" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="念"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63908" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="捻"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63909" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="殮"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63910" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="簾"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63911" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="獵"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63912" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="令"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63913" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="囹"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63914" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="寧"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63915" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="嶺"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63916" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="怜"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63917" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="玲"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63918" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="瑩"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63919" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="羚"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63920" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="聆"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63921" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="鈴"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63922" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="零"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63923" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="靈"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63924" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="領"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63925" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="例"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63926" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="禮"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63927" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="醴"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63928" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="隸"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63929" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="惡"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63930" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="了"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63931" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="僚"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63932" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="寮"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63933" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="尿"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63934" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="料"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63935" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="樂"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63936" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="燎"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63937" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="療"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63938" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="蓼"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63939" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="遼"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63940" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="龍"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63941" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="暈"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63942" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="阮"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63943" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="劉"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63944" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="杻"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63945" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="柳"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63946" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="流"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63947" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="溜"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63948" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="琉"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63949" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="留"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63950" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="硫"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63951" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="紐"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63952" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="類"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63953" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="六"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63954" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="戮"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63955" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="陸"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63956" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="倫"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63957" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="崙"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63958" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="淪"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63959" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="輪"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63960" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="律"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63961" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="慄"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63962" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="栗"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63963" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="率"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63964" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="隆"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63965" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="利"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63966" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="吏"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63967" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="履"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63968" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="易"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63969" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="李"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63970" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="梨"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63971" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="泥"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63972" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="理"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63973" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="痢"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63974" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="罹"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63975" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="裏"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63976" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="裡"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63977" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="里"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63978" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="離"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63979" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="匿"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63980" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="溺"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63981" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="吝"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63982" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="燐"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63983" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="璘"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63984" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="藺"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63985" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="隣"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63986" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="鱗"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63987" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="麟"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63988" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="林"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63989" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="淋"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63990" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="臨"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63991" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="立"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63992" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="笠"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63993" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="粒"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63994" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="狀"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63995" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="炙"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63996" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="識"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63997" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="什"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63998" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="茶"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="63999" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="刺"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64000" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="切"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64001" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="度"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64002" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="拓"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64003" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="糖"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64004" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="宅"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64005" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="洞"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64006" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="暴"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64007" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="輻"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64008" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="行"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64009" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="降"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64010" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="見"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64011" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="廓"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64012" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="兀"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64013" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="嗀"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64014" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="﨎"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64015" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="﨏"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64016" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="塚"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64017" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="﨑"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64018" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="晴"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64019" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="﨓"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64020" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="﨔"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64021" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="凞"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64022" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="猪"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64023" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="益"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64024" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="礼"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64025" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="神"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64026" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="祥"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64027" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="福"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64028" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="靖"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64029" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="精"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64030" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="羽"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64031" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="﨟"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64032" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="蘒"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64033" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="﨡"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64034" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="諸"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64035" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="﨣"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64036" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="﨤"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64037" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="逸"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64038" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="都"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64039" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="﨧"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64040" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="﨨"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64041" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="﨩"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64042" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="飯"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64043" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="飼"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64044" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="館"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64045" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="鶴"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64046" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="郞"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64047" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="隷"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64048" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="侮"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64049" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="僧"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64050" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="免"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64051" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="勉"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64052" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="勤"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64053" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="卑"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64054" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="喝"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64055" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="嘆"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64056" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="器"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64057" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="塀"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64058" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="墨"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64059" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="層"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64060" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="屮"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64061" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="悔"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64062" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="慨"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64063" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="憎"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64064" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="懲"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64065" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="敏"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64066" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="既"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64067" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="暑"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64068" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="梅"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64069" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="海"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64070" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="渚"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64071" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="漢"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64072" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="煮"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64073" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="爫"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64074" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="琢"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64075" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="碑"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64076" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="社"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64077" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="祉"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64078" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="祈"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64079" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="祐"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64080" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="祖"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64081" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="祝"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64082" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="禍"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64083" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="禎"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64084" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="穀"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64085" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="突"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64086" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="節"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64087" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="練"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64088" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="縉"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64089" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="繁"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64090" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="署"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64091" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="者"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64092" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="臭"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64093" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="艹"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64094" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="艹"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64095" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="著"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64096" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="褐"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64097" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="視"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64098" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="謁"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64099" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="謹"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64100" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="賓"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64101" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="贈"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64102" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="辶"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64103" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="逸"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64104" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="難"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64105" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="響"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64106" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="頻"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64107" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="恵"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64108" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𤋮"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64109" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="舘"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64112" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="並"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64113" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="况"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64114" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="全"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64115" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="侀"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64116" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="充"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64117" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="冀"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64118" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="勇"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64119" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="勺"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64120" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="喝"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64121" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="啕"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64122" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="喙"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64123" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="嗢"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64124" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="塚"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64125" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="墳"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64126" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="奄"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64127" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="奔"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64128" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="婢"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64129" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="嬨"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64130" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="廒"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64131" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="廙"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64132" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="彩"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64133" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="徭"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64134" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="惘"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64135" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="慎"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64136" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="愈"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64137" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="憎"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64138" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="慠"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64139" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="懲"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64140" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="戴"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64141" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="揄"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64142" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="搜"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64143" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="摒"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64144" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="敖"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64145" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="晴"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64146" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="朗"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64147" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="望"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64148" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="杖"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64149" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="歹"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64150" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="殺"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64151" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="流"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64152" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="滛"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64153" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="滋"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64154" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="漢"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64155" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="瀞"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64156" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="煮"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64157" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="瞧"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64158" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="爵"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64159" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="犯"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64160" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="猪"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64161" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="瑱"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64162" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="甆"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64163" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="画"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64164" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="瘝"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64165" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="瘟"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64166" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="益"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64167" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="盛"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64168" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="直"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64169" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="睊"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64170" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="着"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64171" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="磌"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64172" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="窱"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64173" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="節"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64174" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="类"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64175" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="絛"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64176" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="練"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64177" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="缾"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64178" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="者"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64179" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="荒"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64180" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="華"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64181" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="蝹"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64182" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="襁"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64183" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="覆"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64184" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="視"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64185" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="調"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64186" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="諸"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64187" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="請"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64188" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="謁"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64189" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="諾"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64190" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="諭"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64191" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="謹"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64192" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="變"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64193" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="贈"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64194" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="輸"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64195" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="遲"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64196" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="醙"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64197" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="鉶"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64198" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="陼"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64199" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="難"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64200" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="靖"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64201" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="韛"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64202" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="響"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64203" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="頋"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64204" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="頻"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64205" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="鬒"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64206" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="龜"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64207" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𢡊"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64208" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𢡄"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64209" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𣏕"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64210" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㮝"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64211" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="䀘"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64212" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="䀹"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64213" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𥉉"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64214" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𥳐"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64215" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𧻓"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64216" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="齃"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+ <node id="64217" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="龎"/>
+  <tag k="group_name" v="cjk-compatibility-ideographs"/>
+ </node>
+</osm>

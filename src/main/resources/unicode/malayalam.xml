@@ -1,0 +1,475 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="unicode-range-generator">
+ <node id="3328" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ഀ"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3329" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ഁ"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3330" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ം"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3331" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ഃ"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3332" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ഄ"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3333" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="അ"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3334" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ആ"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3335" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ഇ"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3336" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ഈ"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3337" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ഉ"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3338" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ഊ"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3339" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ഋ"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3340" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ഌ"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3342" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="എ"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3343" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ഏ"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3344" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ഐ"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3346" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ഒ"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3347" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ഓ"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3348" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ഔ"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3349" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ക"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3350" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ഖ"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3351" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ഗ"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3352" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ഘ"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3353" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ങ"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3354" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ച"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3355" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ഛ"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3356" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ജ"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3357" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ഝ"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3358" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ഞ"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3359" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ട"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3360" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ഠ"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3361" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ഡ"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3362" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ഢ"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3363" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ണ"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3364" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ത"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3365" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ഥ"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3366" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ദ"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3367" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ധ"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3368" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ന"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3369" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ഩ"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3370" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="പ"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3371" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ഫ"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3372" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ബ"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3373" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ഭ"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3374" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="മ"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3375" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="യ"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3376" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ര"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3377" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="റ"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3378" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ല"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3379" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ള"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3380" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ഴ"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3381" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="വ"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3382" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ശ"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3383" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ഷ"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3384" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="സ"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3385" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ഹ"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3386" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ഺ"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3387" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="഻"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3388" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="഼"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3389" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ഽ"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3390" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ാ"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3391" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ി"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3392" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ീ"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3393" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ു"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3394" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ൂ"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3395" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ൃ"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3396" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ൄ"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3398" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="െ"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3399" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="േ"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3400" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ൈ"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3402" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ൊ"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3403" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ോ"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3404" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ൌ"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3405" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="്"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3406" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ൎ"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3407" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="൏"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3412" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ൔ"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3413" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ൕ"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3414" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ൖ"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3415" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ൗ"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3416" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="൘"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3417" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="൙"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3418" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="൚"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3419" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="൛"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3420" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="൜"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3421" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="൝"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3422" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="൞"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3423" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ൟ"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3424" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ൠ"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3425" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ൡ"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3426" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ൢ"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3427" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ൣ"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3430" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="൦"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3431" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="൧"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3432" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="൨"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3433" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="൩"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3434" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="൪"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3435" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="൫"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3436" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="൬"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3437" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="൭"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3438" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="൮"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3439" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="൯"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3440" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="൰"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3441" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="൱"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3442" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="൲"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3443" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="൳"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3444" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="൴"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3445" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="൵"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3446" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="൶"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3447" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="൷"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3448" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="൸"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3449" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="൹"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3450" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ൺ"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3451" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ൻ"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3452" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ർ"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3453" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ൽ"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3454" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ൾ"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+ <node id="3455" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ൿ"/>
+  <tag k="group_name" v="malayalam"/>
+ </node>
+</osm>

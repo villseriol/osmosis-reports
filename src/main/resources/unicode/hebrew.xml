@@ -1,0 +1,355 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="unicode-range-generator">
+ <node id="1425" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="֑"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1426" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="֒"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1427" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="֓"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1428" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="֔"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1429" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="֕"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1430" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="֖"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1431" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="֗"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1432" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="֘"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1433" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="֙"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1434" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="֚"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1435" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="֛"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1436" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="֜"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1437" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="֝"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1438" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="֞"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1439" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="֟"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1440" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="֠"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1441" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="֡"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1442" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="֢"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1443" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="֣"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1444" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="֤"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1445" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="֥"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1446" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="֦"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1447" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="֧"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1448" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="֨"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1449" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="֩"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1450" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="֪"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1451" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="֫"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1452" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="֬"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1453" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="֭"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1454" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="֮"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1455" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="֯"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1456" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ְ"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1457" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ֱ"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1458" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ֲ"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1459" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ֳ"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1460" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ִ"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1461" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ֵ"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1462" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ֶ"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1463" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ַ"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1464" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ָ"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1465" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ֹ"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1466" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ֺ"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1467" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ֻ"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1468" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ּ"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1469" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ֽ"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1470" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="־"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1471" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ֿ"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1472" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="׀"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1473" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ׁ"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1474" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ׂ"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1475" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="׃"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1476" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ׄ"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1477" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ׅ"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1478" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="׆"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1479" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ׇ"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1488" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="א"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1489" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ב"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1490" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ג"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1491" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ד"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1492" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ה"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1493" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ו"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1494" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ז"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1495" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ח"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1496" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ט"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1497" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="י"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1498" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ך"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1499" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="כ"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1500" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ל"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1501" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ם"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1502" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="מ"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1503" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ן"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1504" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="נ"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1505" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ס"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1506" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ע"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1507" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ף"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1508" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="פ"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1509" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ץ"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1510" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="צ"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1511" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ק"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1512" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ר"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1513" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ש"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1514" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ת"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1519" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ׯ"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1520" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="װ"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1521" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ױ"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1522" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ײ"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1523" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="׳"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+ <node id="1524" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="״"/>
+  <tag k="group_name" v="hebrew"/>
+ </node>
+</osm>

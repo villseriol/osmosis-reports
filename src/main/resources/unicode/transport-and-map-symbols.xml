@@ -1,0 +1,475 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="unicode-range-generator">
+ <node id="128640" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🚀"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128641" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🚁"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128642" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🚂"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128643" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🚃"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128644" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🚄"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128645" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🚅"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128646" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🚆"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128647" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🚇"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128648" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🚈"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128649" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🚉"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128650" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🚊"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128651" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🚋"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128652" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🚌"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128653" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🚍"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128654" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🚎"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128655" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🚏"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128656" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🚐"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128657" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🚑"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128658" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🚒"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128659" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🚓"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128660" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🚔"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128661" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🚕"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128662" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🚖"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128663" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🚗"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128664" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🚘"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128665" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🚙"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128666" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🚚"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128667" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🚛"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128668" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🚜"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128669" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🚝"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128670" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🚞"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128671" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🚟"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128672" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🚠"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128673" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🚡"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128674" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🚢"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128675" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🚣"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128676" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🚤"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128677" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🚥"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128678" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🚦"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128679" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🚧"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128680" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🚨"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128681" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🚩"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128682" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🚪"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128683" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🚫"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128684" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🚬"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128685" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🚭"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128686" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🚮"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128687" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🚯"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128688" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🚰"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128689" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🚱"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128690" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🚲"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128691" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🚳"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128692" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🚴"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128693" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🚵"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128694" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🚶"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128695" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🚷"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128696" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🚸"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128697" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🚹"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128698" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🚺"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128699" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🚻"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128700" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🚼"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128701" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🚽"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128702" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🚾"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128703" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🚿"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128704" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🛀"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128705" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🛁"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128706" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🛂"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128707" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🛃"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128708" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🛄"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128709" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🛅"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128710" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🛆"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128711" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🛇"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128712" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🛈"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128713" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🛉"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128714" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🛊"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128715" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🛋"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128716" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🛌"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128717" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🛍"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128718" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🛎"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128719" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🛏"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128720" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🛐"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128721" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🛑"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128722" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🛒"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128723" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🛓"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128724" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🛔"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128725" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🛕"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128726" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🛖"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128727" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🛗"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128732" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🛜"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128733" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🛝"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128734" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🛞"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128735" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🛟"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128736" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🛠"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128737" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🛡"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128738" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🛢"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128739" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🛣"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128740" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🛤"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128741" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🛥"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128742" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🛦"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128743" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🛧"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128744" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🛨"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128745" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🛩"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128746" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🛪"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128747" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🛫"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128748" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🛬"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128752" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🛰"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128753" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🛱"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128754" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🛲"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128755" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🛳"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128756" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🛴"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128757" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🛵"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128758" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🛶"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128759" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🛷"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128760" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🛸"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128761" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🛹"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128762" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🛺"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128763" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🛻"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+ <node id="128764" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🛼"/>
+  <tag k="group_name" v="transport-and-map-symbols"/>
+ </node>
+</osm>

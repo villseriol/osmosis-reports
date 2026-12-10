@@ -1,0 +1,515 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="unicode-range-generator">
+ <node id="10624" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⦀"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10625" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⦁"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10626" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⦂"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10627" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⦃"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10628" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⦄"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10629" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⦅"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10630" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⦆"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10631" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⦇"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10632" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⦈"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10633" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⦉"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10634" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⦊"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10635" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⦋"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10636" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⦌"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10637" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⦍"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10638" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⦎"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10639" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⦏"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10640" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⦐"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10641" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⦑"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10642" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⦒"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10643" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⦓"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10644" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⦔"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10645" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⦕"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10646" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⦖"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10647" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⦗"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10648" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⦘"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10649" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⦙"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10650" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⦚"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10651" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⦛"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10652" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⦜"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10653" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⦝"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10654" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⦞"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10655" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⦟"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10656" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⦠"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10657" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⦡"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10658" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⦢"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10659" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⦣"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10660" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⦤"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10661" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⦥"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10662" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⦦"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10663" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⦧"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10664" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⦨"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10665" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⦩"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10666" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⦪"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10667" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⦫"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10668" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⦬"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10669" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⦭"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10670" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⦮"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10671" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⦯"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10672" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⦰"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10673" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⦱"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10674" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⦲"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10675" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⦳"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10676" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⦴"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10677" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⦵"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10678" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⦶"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10679" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⦷"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10680" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⦸"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10681" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⦹"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10682" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⦺"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10683" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⦻"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10684" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⦼"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10685" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⦽"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10686" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⦾"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10687" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⦿"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10688" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⧀"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10689" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⧁"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10690" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⧂"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10691" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⧃"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10692" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⧄"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10693" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⧅"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10694" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⧆"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10695" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⧇"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10696" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⧈"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10697" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⧉"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10698" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⧊"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10699" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⧋"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10700" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⧌"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10701" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⧍"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10702" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⧎"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10703" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⧏"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10704" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⧐"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10705" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⧑"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10706" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⧒"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10707" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⧓"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10708" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⧔"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10709" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⧕"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10710" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⧖"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10711" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⧗"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10712" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⧘"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10713" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⧙"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10714" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⧚"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10715" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⧛"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10716" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⧜"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10717" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⧝"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10718" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⧞"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10719" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⧟"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10720" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⧠"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10721" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⧡"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10722" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⧢"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10723" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⧣"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10724" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⧤"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10725" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⧥"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10726" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⧦"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10727" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⧧"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10728" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⧨"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10729" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⧩"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10730" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⧪"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10731" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⧫"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10732" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⧬"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10733" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⧭"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10734" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⧮"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10735" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⧯"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10736" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⧰"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10737" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⧱"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10738" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⧲"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10739" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⧳"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10740" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⧴"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10741" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⧵"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10742" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⧶"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10743" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⧷"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10744" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⧸"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10745" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⧹"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10746" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⧺"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10747" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⧻"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10748" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⧼"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10749" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⧽"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10750" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⧾"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+ <node id="10751" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⧿"/>
+  <tag k="group_name" v="miscellaneous-math-symbols-b"/>
+ </node>
+</osm>

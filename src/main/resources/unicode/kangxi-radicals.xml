@@ -1,0 +1,859 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="unicode-range-generator">
+ <node id="12032" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⼀"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12033" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⼁"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12034" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⼂"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12035" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⼃"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12036" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⼄"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12037" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⼅"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12038" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⼆"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12039" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⼇"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12040" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⼈"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12041" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⼉"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12042" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⼊"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12043" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⼋"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12044" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⼌"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12045" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⼍"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12046" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⼎"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12047" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⼏"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12048" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⼐"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12049" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⼑"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12050" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⼒"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12051" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⼓"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12052" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⼔"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12053" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⼕"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12054" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⼖"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12055" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⼗"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12056" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⼘"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12057" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⼙"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12058" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⼚"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12059" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⼛"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12060" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⼜"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12061" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⼝"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12062" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⼞"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12063" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⼟"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12064" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⼠"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12065" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⼡"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12066" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⼢"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12067" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⼣"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12068" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⼤"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12069" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⼥"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12070" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⼦"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12071" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⼧"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12072" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⼨"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12073" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⼩"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12074" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⼪"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12075" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⼫"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12076" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⼬"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12077" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⼭"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12078" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⼮"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12079" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⼯"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12080" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⼰"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12081" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⼱"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12082" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⼲"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12083" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⼳"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12084" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⼴"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12085" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⼵"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12086" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⼶"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12087" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⼷"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12088" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⼸"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12089" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⼹"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12090" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⼺"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12091" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⼻"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12092" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⼼"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12093" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⼽"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12094" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⼾"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12095" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⼿"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12096" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⽀"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12097" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⽁"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12098" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⽂"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12099" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⽃"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12100" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⽄"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12101" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⽅"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12102" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⽆"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12103" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⽇"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12104" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⽈"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12105" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⽉"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12106" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⽊"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12107" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⽋"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12108" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⽌"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12109" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⽍"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12110" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⽎"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12111" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⽏"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12112" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⽐"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12113" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⽑"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12114" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⽒"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12115" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⽓"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12116" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⽔"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12117" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⽕"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12118" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⽖"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12119" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⽗"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12120" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⽘"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12121" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⽙"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12122" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⽚"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12123" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⽛"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12124" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⽜"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12125" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⽝"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12126" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⽞"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12127" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⽟"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12128" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⽠"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12129" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⽡"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12130" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⽢"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12131" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⽣"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12132" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⽤"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12133" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⽥"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12134" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⽦"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12135" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⽧"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12136" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⽨"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12137" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⽩"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12138" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⽪"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12139" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⽫"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12140" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⽬"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12141" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⽭"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12142" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⽮"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12143" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⽯"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12144" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⽰"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12145" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⽱"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12146" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⽲"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12147" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⽳"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12148" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⽴"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12149" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⽵"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12150" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⽶"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12151" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⽷"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12152" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⽸"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12153" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⽹"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12154" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⽺"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12155" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⽻"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12156" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⽼"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12157" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⽽"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12158" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⽾"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12159" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⽿"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12160" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⾀"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12161" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⾁"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12162" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⾂"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12163" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⾃"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12164" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⾄"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12165" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⾅"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12166" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⾆"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12167" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⾇"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12168" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⾈"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12169" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⾉"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12170" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⾊"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12171" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⾋"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12172" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⾌"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12173" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⾍"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12174" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⾎"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12175" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⾏"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12176" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⾐"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12177" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⾑"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12178" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⾒"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12179" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⾓"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12180" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⾔"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12181" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⾕"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12182" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⾖"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12183" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⾗"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12184" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⾘"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12185" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⾙"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12186" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⾚"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12187" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⾛"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12188" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⾜"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12189" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⾝"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12190" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⾞"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12191" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⾟"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12192" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⾠"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12193" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⾡"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12194" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⾢"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12195" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⾣"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12196" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⾤"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12197" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⾥"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12198" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⾦"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12199" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⾧"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12200" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⾨"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12201" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⾩"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12202" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⾪"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12203" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⾫"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12204" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⾬"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12205" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⾭"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12206" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⾮"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12207" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⾯"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12208" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⾰"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12209" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⾱"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12210" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⾲"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12211" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⾳"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12212" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⾴"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12213" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⾵"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12214" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⾶"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12215" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⾷"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12216" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⾸"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12217" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⾹"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12218" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⾺"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12219" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⾻"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12220" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⾼"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12221" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⾽"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12222" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⾾"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12223" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⾿"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12224" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⿀"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12225" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⿁"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12226" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⿂"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12227" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⿃"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12228" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⿄"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12229" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⿅"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12230" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⿆"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12231" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⿇"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12232" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⿈"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12233" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⿉"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12234" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⿊"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12235" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⿋"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12236" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⿌"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12237" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⿍"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12238" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⿎"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12239" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⿏"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12240" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⿐"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12241" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⿑"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12242" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⿒"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12243" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⿓"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12244" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⿔"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+ <node id="12245" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⿕"/>
+  <tag k="group_name" v="kangxi-radicals"/>
+ </node>
+</osm>

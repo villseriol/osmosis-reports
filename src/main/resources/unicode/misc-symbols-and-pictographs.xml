@@ -1,0 +1,3075 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="unicode-range-generator">
+ <node id="127744" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🌀"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127745" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🌁"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127746" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🌂"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127747" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🌃"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127748" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🌄"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127749" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🌅"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127750" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🌆"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127751" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🌇"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127752" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🌈"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127753" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🌉"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127754" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🌊"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127755" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🌋"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127756" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🌌"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127757" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🌍"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127758" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🌎"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127759" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🌏"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127760" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🌐"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127761" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🌑"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127762" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🌒"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127763" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🌓"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127764" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🌔"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127765" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🌕"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127766" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🌖"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127767" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🌗"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127768" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🌘"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127769" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🌙"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127770" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🌚"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127771" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🌛"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127772" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🌜"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127773" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🌝"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127774" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🌞"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127775" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🌟"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127776" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🌠"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127777" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🌡"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127778" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🌢"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127779" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🌣"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127780" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🌤"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127781" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🌥"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127782" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🌦"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127783" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🌧"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127784" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🌨"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127785" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🌩"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127786" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🌪"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127787" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🌫"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127788" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🌬"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127789" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🌭"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127790" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🌮"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127791" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🌯"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127792" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🌰"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127793" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🌱"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127794" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🌲"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127795" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🌳"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127796" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🌴"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127797" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🌵"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127798" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🌶"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127799" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🌷"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127800" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🌸"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127801" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🌹"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127802" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🌺"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127803" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🌻"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127804" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🌼"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127805" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🌽"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127806" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🌾"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127807" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🌿"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127808" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🍀"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127809" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🍁"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127810" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🍂"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127811" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🍃"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127812" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🍄"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127813" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🍅"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127814" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🍆"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127815" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🍇"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127816" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🍈"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127817" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🍉"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127818" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🍊"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127819" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🍋"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127820" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🍌"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127821" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🍍"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127822" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🍎"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127823" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🍏"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127824" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🍐"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127825" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🍑"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127826" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🍒"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127827" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🍓"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127828" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🍔"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127829" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🍕"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127830" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🍖"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127831" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🍗"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127832" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🍘"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127833" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🍙"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127834" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🍚"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127835" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🍛"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127836" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🍜"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127837" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🍝"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127838" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🍞"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127839" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🍟"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127840" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🍠"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127841" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🍡"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127842" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🍢"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127843" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🍣"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127844" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🍤"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127845" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🍥"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127846" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🍦"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127847" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🍧"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127848" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🍨"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127849" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🍩"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127850" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🍪"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127851" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🍫"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127852" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🍬"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127853" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🍭"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127854" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🍮"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127855" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🍯"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127856" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🍰"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127857" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🍱"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127858" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🍲"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127859" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🍳"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127860" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🍴"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127861" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🍵"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127862" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🍶"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127863" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🍷"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127864" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🍸"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127865" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🍹"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127866" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🍺"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127867" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🍻"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127868" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🍼"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127869" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🍽"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127870" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🍾"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127871" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🍿"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127872" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🎀"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127873" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🎁"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127874" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🎂"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127875" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🎃"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127876" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🎄"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127877" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🎅"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127878" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🎆"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127879" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🎇"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127880" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🎈"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127881" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🎉"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127882" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🎊"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127883" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🎋"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127884" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🎌"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127885" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🎍"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127886" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🎎"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127887" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🎏"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127888" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🎐"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127889" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🎑"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127890" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🎒"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127891" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🎓"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127892" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🎔"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127893" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🎕"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127894" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🎖"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127895" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🎗"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127896" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🎘"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127897" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🎙"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127898" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🎚"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127899" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🎛"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127900" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🎜"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127901" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🎝"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127902" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🎞"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127903" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🎟"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127904" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🎠"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127905" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🎡"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127906" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🎢"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127907" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🎣"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127908" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🎤"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127909" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🎥"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127910" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🎦"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127911" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🎧"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127912" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🎨"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127913" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🎩"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127914" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🎪"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127915" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🎫"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127916" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🎬"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127917" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🎭"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127918" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🎮"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127919" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🎯"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127920" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🎰"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127921" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🎱"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127922" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🎲"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127923" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🎳"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127924" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🎴"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127925" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🎵"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127926" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🎶"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127927" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🎷"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127928" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🎸"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127929" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🎹"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127930" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🎺"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127931" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🎻"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127932" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🎼"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127933" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🎽"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127934" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🎾"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127935" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🎿"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127936" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🏀"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127937" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🏁"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127938" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🏂"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127939" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🏃"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127940" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🏄"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127941" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🏅"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127942" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🏆"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127943" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🏇"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127944" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🏈"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127945" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🏉"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127946" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🏊"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127947" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🏋"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127948" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🏌"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127949" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🏍"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127950" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🏎"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127951" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🏏"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127952" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🏐"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127953" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🏑"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127954" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🏒"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127955" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🏓"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127956" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🏔"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127957" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🏕"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127958" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🏖"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127959" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🏗"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127960" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🏘"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127961" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🏙"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127962" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🏚"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127963" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🏛"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127964" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🏜"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127965" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🏝"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127966" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🏞"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127967" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🏟"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127968" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🏠"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127969" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🏡"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127970" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🏢"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127971" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🏣"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127972" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🏤"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127973" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🏥"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127974" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🏦"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127975" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🏧"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127976" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🏨"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127977" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🏩"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127978" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🏪"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127979" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🏫"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127980" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🏬"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127981" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🏭"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127982" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🏮"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127983" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🏯"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127984" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🏰"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127985" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🏱"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127986" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🏲"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127987" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🏳"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127988" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🏴"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127989" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🏵"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127990" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🏶"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127991" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🏷"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127992" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🏸"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127993" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🏹"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127994" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🏺"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127995" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🏻"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127996" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🏼"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127997" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🏽"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127998" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🏾"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="127999" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🏿"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128000" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🐀"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128001" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🐁"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128002" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🐂"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128003" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🐃"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128004" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🐄"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128005" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🐅"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128006" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🐆"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128007" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🐇"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128008" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🐈"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128009" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🐉"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128010" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🐊"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128011" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🐋"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128012" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🐌"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128013" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🐍"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128014" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🐎"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128015" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🐏"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128016" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🐐"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128017" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🐑"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128018" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🐒"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128019" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🐓"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128020" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🐔"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128021" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🐕"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128022" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🐖"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128023" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🐗"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128024" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🐘"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128025" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🐙"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128026" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🐚"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128027" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🐛"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128028" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🐜"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128029" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🐝"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128030" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🐞"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128031" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🐟"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128032" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🐠"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128033" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🐡"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128034" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🐢"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128035" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🐣"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128036" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🐤"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128037" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🐥"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128038" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🐦"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128039" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🐧"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128040" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🐨"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128041" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🐩"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128042" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🐪"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128043" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🐫"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128044" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🐬"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128045" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🐭"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128046" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🐮"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128047" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🐯"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128048" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🐰"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128049" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🐱"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128050" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🐲"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128051" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🐳"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128052" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🐴"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128053" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🐵"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128054" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🐶"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128055" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🐷"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128056" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🐸"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128057" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🐹"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128058" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🐺"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128059" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🐻"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128060" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🐼"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128061" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🐽"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128062" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🐾"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128063" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🐿"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128064" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="👀"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128065" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="👁"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128066" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="👂"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128067" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="👃"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128068" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="👄"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128069" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="👅"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128070" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="👆"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128071" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="👇"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128072" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="👈"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128073" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="👉"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128074" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="👊"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128075" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="👋"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128076" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="👌"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128077" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="👍"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128078" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="👎"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128079" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="👏"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128080" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="👐"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128081" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="👑"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128082" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="👒"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128083" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="👓"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128084" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="👔"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128085" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="👕"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128086" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="👖"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128087" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="👗"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128088" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="👘"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128089" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="👙"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128090" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="👚"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128091" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="👛"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128092" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="👜"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128093" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="👝"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128094" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="👞"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128095" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="👟"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128096" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="👠"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128097" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="👡"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128098" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="👢"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128099" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="👣"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128100" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="👤"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128101" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="👥"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128102" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="👦"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128103" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="👧"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128104" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="👨"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128105" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="👩"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128106" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="👪"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128107" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="👫"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128108" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="👬"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128109" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="👭"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128110" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="👮"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128111" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="👯"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128112" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="👰"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128113" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="👱"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128114" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="👲"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128115" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="👳"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128116" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="👴"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128117" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="👵"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128118" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="👶"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128119" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="👷"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128120" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="👸"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128121" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="👹"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128122" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="👺"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128123" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="👻"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128124" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="👼"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128125" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="👽"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128126" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="👾"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128127" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="👿"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128128" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="💀"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128129" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="💁"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128130" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="💂"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128131" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="💃"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128132" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="💄"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128133" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="💅"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128134" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="💆"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128135" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="💇"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128136" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="💈"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128137" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="💉"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128138" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="💊"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128139" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="💋"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128140" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="💌"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128141" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="💍"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128142" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="💎"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128143" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="💏"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128144" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="💐"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128145" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="💑"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128146" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="💒"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128147" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="💓"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128148" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="💔"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128149" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="💕"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128150" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="💖"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128151" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="💗"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128152" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="💘"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128153" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="💙"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128154" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="💚"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128155" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="💛"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128156" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="💜"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128157" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="💝"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128158" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="💞"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128159" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="💟"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128160" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="💠"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128161" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="💡"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128162" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="💢"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128163" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="💣"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128164" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="💤"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128165" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="💥"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128166" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="💦"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128167" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="💧"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128168" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="💨"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128169" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="💩"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128170" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="💪"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128171" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="💫"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128172" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="💬"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128173" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="💭"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128174" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="💮"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128175" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="💯"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128176" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="💰"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128177" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="💱"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128178" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="💲"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128179" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="💳"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128180" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="💴"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128181" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="💵"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128182" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="💶"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128183" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="💷"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128184" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="💸"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128185" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="💹"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128186" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="💺"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128187" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="💻"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128188" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="💼"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128189" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="💽"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128190" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="💾"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128191" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="💿"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128192" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="📀"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128193" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="📁"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128194" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="📂"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128195" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="📃"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128196" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="📄"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128197" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="📅"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128198" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="📆"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128199" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="📇"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128200" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="📈"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128201" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="📉"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128202" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="📊"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128203" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="📋"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128204" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="📌"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128205" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="📍"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128206" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="📎"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128207" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="📏"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128208" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="📐"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128209" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="📑"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128210" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="📒"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128211" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="📓"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128212" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="📔"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128213" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="📕"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128214" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="📖"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128215" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="📗"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128216" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="📘"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128217" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="📙"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128218" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="📚"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128219" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="📛"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128220" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="📜"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128221" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="📝"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128222" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="📞"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128223" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="📟"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128224" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="📠"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128225" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="📡"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128226" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="📢"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128227" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="📣"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128228" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="📤"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128229" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="📥"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128230" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="📦"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128231" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="📧"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128232" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="📨"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128233" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="📩"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128234" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="📪"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128235" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="📫"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128236" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="📬"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128237" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="📭"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128238" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="📮"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128239" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="📯"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128240" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="📰"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128241" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="📱"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128242" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="📲"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128243" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="📳"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128244" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="📴"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128245" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="📵"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128246" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="📶"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128247" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="📷"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128248" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="📸"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128249" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="📹"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128250" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="📺"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128251" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="📻"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128252" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="📼"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128253" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="📽"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128254" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="📾"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128255" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="📿"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128256" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🔀"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128257" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🔁"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128258" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🔂"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128259" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🔃"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128260" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🔄"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128261" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🔅"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128262" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🔆"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128263" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🔇"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128264" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🔈"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128265" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🔉"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128266" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🔊"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128267" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🔋"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128268" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🔌"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128269" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🔍"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128270" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🔎"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128271" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🔏"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128272" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🔐"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128273" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🔑"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128274" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🔒"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128275" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🔓"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128276" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🔔"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128277" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🔕"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128278" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🔖"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128279" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🔗"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128280" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🔘"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128281" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🔙"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128282" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🔚"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128283" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🔛"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128284" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🔜"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128285" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🔝"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128286" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🔞"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128287" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🔟"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128288" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🔠"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128289" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🔡"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128290" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🔢"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128291" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🔣"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128292" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🔤"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128293" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🔥"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128294" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🔦"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128295" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🔧"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128296" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🔨"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128297" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🔩"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128298" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🔪"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128299" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🔫"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128300" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🔬"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128301" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🔭"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128302" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🔮"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128303" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🔯"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128304" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🔰"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128305" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🔱"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128306" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🔲"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128307" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🔳"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128308" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🔴"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128309" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🔵"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128310" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🔶"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128311" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🔷"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128312" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🔸"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128313" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🔹"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128314" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🔺"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128315" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🔻"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128316" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🔼"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128317" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🔽"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128318" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🔾"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128319" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🔿"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128320" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🕀"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128321" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🕁"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128322" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🕂"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128323" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🕃"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128324" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🕄"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128325" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🕅"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128326" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🕆"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128327" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🕇"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128328" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🕈"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128329" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🕉"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128330" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🕊"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128331" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🕋"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128332" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🕌"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128333" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🕍"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128334" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🕎"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128335" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🕏"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128336" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🕐"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128337" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🕑"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128338" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🕒"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128339" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🕓"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128340" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🕔"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128341" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🕕"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128342" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🕖"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128343" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🕗"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128344" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🕘"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128345" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🕙"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128346" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🕚"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128347" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🕛"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128348" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🕜"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128349" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🕝"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128350" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🕞"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128351" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🕟"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128352" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🕠"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128353" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🕡"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128354" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🕢"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128355" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🕣"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128356" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🕤"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128357" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🕥"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128358" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🕦"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128359" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🕧"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128360" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🕨"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128361" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🕩"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128362" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🕪"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128363" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🕫"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128364" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🕬"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128365" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🕭"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128366" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🕮"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128367" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🕯"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128368" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🕰"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128369" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🕱"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128370" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🕲"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128371" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🕳"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128372" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🕴"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128373" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🕵"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128374" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🕶"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128375" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🕷"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128376" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🕸"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128377" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🕹"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128378" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🕺"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128379" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🕻"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128380" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🕼"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128381" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🕽"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128382" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🕾"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128383" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🕿"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128384" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🖀"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128385" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🖁"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128386" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🖂"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128387" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🖃"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128388" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🖄"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128389" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🖅"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128390" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🖆"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128391" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🖇"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128392" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🖈"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128393" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🖉"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128394" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🖊"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128395" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🖋"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128396" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🖌"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128397" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🖍"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128398" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🖎"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128399" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🖏"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128400" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🖐"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128401" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🖑"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128402" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🖒"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128403" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🖓"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128404" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🖔"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128405" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🖕"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128406" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🖖"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128407" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🖗"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128408" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🖘"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128409" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🖙"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128410" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🖚"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128411" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🖛"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128412" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🖜"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128413" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🖝"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128414" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🖞"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128415" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🖟"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128416" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🖠"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128417" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🖡"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128418" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🖢"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128419" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🖣"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128420" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🖤"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128421" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🖥"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128422" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🖦"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128423" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🖧"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128424" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🖨"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128425" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🖩"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128426" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🖪"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128427" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🖫"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128428" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🖬"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128429" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🖭"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128430" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🖮"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128431" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🖯"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128432" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🖰"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128433" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🖱"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128434" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🖲"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128435" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🖳"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128436" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🖴"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128437" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🖵"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128438" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🖶"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128439" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🖷"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128440" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🖸"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128441" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🖹"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128442" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🖺"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128443" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🖻"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128444" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🖼"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128445" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🖽"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128446" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🖾"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128447" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🖿"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128448" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🗀"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128449" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🗁"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128450" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🗂"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128451" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🗃"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128452" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🗄"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128453" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🗅"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128454" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🗆"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128455" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🗇"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128456" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🗈"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128457" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🗉"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128458" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🗊"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128459" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🗋"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128460" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🗌"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128461" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🗍"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128462" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🗎"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128463" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🗏"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128464" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🗐"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128465" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🗑"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128466" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🗒"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128467" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🗓"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128468" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🗔"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128469" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🗕"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128470" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🗖"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128471" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🗗"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128472" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🗘"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128473" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🗙"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128474" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🗚"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128475" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🗛"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128476" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🗜"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128477" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🗝"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128478" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🗞"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128479" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🗟"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128480" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🗠"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128481" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🗡"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128482" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🗢"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128483" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🗣"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128484" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🗤"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128485" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🗥"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128486" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🗦"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128487" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🗧"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128488" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🗨"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128489" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🗩"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128490" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🗪"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128491" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🗫"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128492" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🗬"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128493" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🗭"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128494" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🗮"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128495" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🗯"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128496" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🗰"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128497" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🗱"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128498" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🗲"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128499" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🗳"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128500" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🗴"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128501" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🗵"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128502" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🗶"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128503" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🗷"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128504" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🗸"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128505" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🗹"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128506" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🗺"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128507" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🗻"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128508" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🗼"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128509" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🗽"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128510" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🗾"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+ <node id="128511" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🗿"/>
+  <tag k="group_name" v="misc-symbols-and-pictographs"/>
+ </node>
+</osm>

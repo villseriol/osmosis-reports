@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="unicode-range-generator">
+ <node id="4992" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᎀ"/>
+  <tag k="group_name" v="ethiopic-supplement"/>
+ </node>
+ <node id="4993" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᎁ"/>
+  <tag k="group_name" v="ethiopic-supplement"/>
+ </node>
+ <node id="4994" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᎂ"/>
+  <tag k="group_name" v="ethiopic-supplement"/>
+ </node>
+ <node id="4995" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᎃ"/>
+  <tag k="group_name" v="ethiopic-supplement"/>
+ </node>
+ <node id="4996" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᎄ"/>
+  <tag k="group_name" v="ethiopic-supplement"/>
+ </node>
+ <node id="4997" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᎅ"/>
+  <tag k="group_name" v="ethiopic-supplement"/>
+ </node>
+ <node id="4998" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᎆ"/>
+  <tag k="group_name" v="ethiopic-supplement"/>
+ </node>
+ <node id="4999" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᎇ"/>
+  <tag k="group_name" v="ethiopic-supplement"/>
+ </node>
+ <node id="5000" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᎈ"/>
+  <tag k="group_name" v="ethiopic-supplement"/>
+ </node>
+ <node id="5001" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᎉ"/>
+  <tag k="group_name" v="ethiopic-supplement"/>
+ </node>
+ <node id="5002" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᎊ"/>
+  <tag k="group_name" v="ethiopic-supplement"/>
+ </node>
+ <node id="5003" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᎋ"/>
+  <tag k="group_name" v="ethiopic-supplement"/>
+ </node>
+ <node id="5004" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᎌ"/>
+  <tag k="group_name" v="ethiopic-supplement"/>
+ </node>
+ <node id="5005" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᎍ"/>
+  <tag k="group_name" v="ethiopic-supplement"/>
+ </node>
+ <node id="5006" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᎎ"/>
+  <tag k="group_name" v="ethiopic-supplement"/>
+ </node>
+ <node id="5007" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᎏ"/>
+  <tag k="group_name" v="ethiopic-supplement"/>
+ </node>
+ <node id="5008" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="᎐"/>
+  <tag k="group_name" v="ethiopic-supplement"/>
+ </node>
+ <node id="5009" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="᎑"/>
+  <tag k="group_name" v="ethiopic-supplement"/>
+ </node>
+ <node id="5010" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="᎒"/>
+  <tag k="group_name" v="ethiopic-supplement"/>
+ </node>
+ <node id="5011" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="᎓"/>
+  <tag k="group_name" v="ethiopic-supplement"/>
+ </node>
+ <node id="5012" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="᎔"/>
+  <tag k="group_name" v="ethiopic-supplement"/>
+ </node>
+ <node id="5013" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="᎕"/>
+  <tag k="group_name" v="ethiopic-supplement"/>
+ </node>
+ <node id="5014" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="᎖"/>
+  <tag k="group_name" v="ethiopic-supplement"/>
+ </node>
+ <node id="5015" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="᎗"/>
+  <tag k="group_name" v="ethiopic-supplement"/>
+ </node>
+ <node id="5016" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="᎘"/>
+  <tag k="group_name" v="ethiopic-supplement"/>
+ </node>
+ <node id="5017" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="᎙"/>
+  <tag k="group_name" v="ethiopic-supplement"/>
+ </node>
+</osm>

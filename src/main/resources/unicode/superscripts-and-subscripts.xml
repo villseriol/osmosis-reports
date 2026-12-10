@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="unicode-range-generator">
+ <node id="8304" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⁰"/>
+  <tag k="group_name" v="superscripts-and-subscripts"/>
+ </node>
+ <node id="8305" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ⁱ"/>
+  <tag k="group_name" v="superscripts-and-subscripts"/>
+ </node>
+ <node id="8308" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⁴"/>
+  <tag k="group_name" v="superscripts-and-subscripts"/>
+ </node>
+ <node id="8309" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⁵"/>
+  <tag k="group_name" v="superscripts-and-subscripts"/>
+ </node>
+ <node id="8310" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⁶"/>
+  <tag k="group_name" v="superscripts-and-subscripts"/>
+ </node>
+ <node id="8311" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⁷"/>
+  <tag k="group_name" v="superscripts-and-subscripts"/>
+ </node>
+ <node id="8312" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⁸"/>
+  <tag k="group_name" v="superscripts-and-subscripts"/>
+ </node>
+ <node id="8313" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⁹"/>
+  <tag k="group_name" v="superscripts-and-subscripts"/>
+ </node>
+ <node id="8314" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⁺"/>
+  <tag k="group_name" v="superscripts-and-subscripts"/>
+ </node>
+ <node id="8315" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⁻"/>
+  <tag k="group_name" v="superscripts-and-subscripts"/>
+ </node>
+ <node id="8316" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⁼"/>
+  <tag k="group_name" v="superscripts-and-subscripts"/>
+ </node>
+ <node id="8317" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⁽"/>
+  <tag k="group_name" v="superscripts-and-subscripts"/>
+ </node>
+ <node id="8318" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⁾"/>
+  <tag k="group_name" v="superscripts-and-subscripts"/>
+ </node>
+ <node id="8319" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ⁿ"/>
+  <tag k="group_name" v="superscripts-and-subscripts"/>
+ </node>
+ <node id="8320" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="₀"/>
+  <tag k="group_name" v="superscripts-and-subscripts"/>
+ </node>
+ <node id="8321" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="₁"/>
+  <tag k="group_name" v="superscripts-and-subscripts"/>
+ </node>
+ <node id="8322" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="₂"/>
+  <tag k="group_name" v="superscripts-and-subscripts"/>
+ </node>
+ <node id="8323" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="₃"/>
+  <tag k="group_name" v="superscripts-and-subscripts"/>
+ </node>
+ <node id="8324" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="₄"/>
+  <tag k="group_name" v="superscripts-and-subscripts"/>
+ </node>
+ <node id="8325" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="₅"/>
+  <tag k="group_name" v="superscripts-and-subscripts"/>
+ </node>
+ <node id="8326" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="₆"/>
+  <tag k="group_name" v="superscripts-and-subscripts"/>
+ </node>
+ <node id="8327" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="₇"/>
+  <tag k="group_name" v="superscripts-and-subscripts"/>
+ </node>
+ <node id="8328" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="₈"/>
+  <tag k="group_name" v="superscripts-and-subscripts"/>
+ </node>
+ <node id="8329" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="₉"/>
+  <tag k="group_name" v="superscripts-and-subscripts"/>
+ </node>
+ <node id="8330" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="₊"/>
+  <tag k="group_name" v="superscripts-and-subscripts"/>
+ </node>
+ <node id="8331" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="₋"/>
+  <tag k="group_name" v="superscripts-and-subscripts"/>
+ </node>
+ <node id="8332" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="₌"/>
+  <tag k="group_name" v="superscripts-and-subscripts"/>
+ </node>
+ <node id="8333" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="₍"/>
+  <tag k="group_name" v="superscripts-and-subscripts"/>
+ </node>
+ <node id="8334" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="₎"/>
+  <tag k="group_name" v="superscripts-and-subscripts"/>
+ </node>
+ <node id="8336" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ₐ"/>
+  <tag k="group_name" v="superscripts-and-subscripts"/>
+ </node>
+ <node id="8337" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ₑ"/>
+  <tag k="group_name" v="superscripts-and-subscripts"/>
+ </node>
+ <node id="8338" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ₒ"/>
+  <tag k="group_name" v="superscripts-and-subscripts"/>
+ </node>
+ <node id="8339" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ₓ"/>
+  <tag k="group_name" v="superscripts-and-subscripts"/>
+ </node>
+ <node id="8340" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ₔ"/>
+  <tag k="group_name" v="superscripts-and-subscripts"/>
+ </node>
+ <node id="8341" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ₕ"/>
+  <tag k="group_name" v="superscripts-and-subscripts"/>
+ </node>
+ <node id="8342" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ₖ"/>
+  <tag k="group_name" v="superscripts-and-subscripts"/>
+ </node>
+ <node id="8343" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ₗ"/>
+  <tag k="group_name" v="superscripts-and-subscripts"/>
+ </node>
+ <node id="8344" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ₘ"/>
+  <tag k="group_name" v="superscripts-and-subscripts"/>
+ </node>
+ <node id="8345" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ₙ"/>
+  <tag k="group_name" v="superscripts-and-subscripts"/>
+ </node>
+ <node id="8346" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ₚ"/>
+  <tag k="group_name" v="superscripts-and-subscripts"/>
+ </node>
+ <node id="8347" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ₛ"/>
+  <tag k="group_name" v="superscripts-and-subscripts"/>
+ </node>
+ <node id="8348" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ₜ"/>
+  <tag k="group_name" v="superscripts-and-subscripts"/>
+ </node>
+</osm>
