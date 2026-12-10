@@ -17,7 +17,7 @@ import io.github.villseriol.osmosis.reports.v2.v0_6.shared.WhitelistedTags;
 
 /**
  * Passes on only the entities the training data report can use: those with a
- * non-blank name, determinant and reading tag. Bounds are always passed on.
+ * non-blank name, determinant and reading tag. Bounds are dropped.
  */
 public class AiTrainingDataReportFilterTask implements SinkSource {
     private static final Logger LOG = Logger.getLogger(AiTrainingDataReportFilterTask.class.getName());
@@ -80,14 +80,14 @@ public class AiTrainingDataReportFilterTask implements SinkSource {
         Entity entity = entityContainer.getEntity();
 
         if (entity instanceof Bound) {
-            sink.process(entityContainer);
-        } else {
-            totalEntities++;
+            return;
+        }
 
-            if (test(entity)) {
-                totalEntitiesPassed++;
-                sink.process(entityContainer);
-            }
+        totalEntities++;
+
+        if (test(entity)) {
+            totalEntitiesPassed++;
+            sink.process(entityContainer);
         }
     }
 
