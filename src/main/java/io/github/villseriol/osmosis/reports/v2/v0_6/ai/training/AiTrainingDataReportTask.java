@@ -14,6 +14,7 @@ import org.openstreetmap.osmosis.core.domain.v0_6.Tag;
 import org.openstreetmap.osmosis.core.task.v0_6.Sink;
 
 import io.github.villseriol.osmosis.reports.v2.v0_6.ai.training.util.OsmosisRomanizeUtil;
+import io.github.villseriol.osmosis.reports.v2.v0_6.ai.training.util.OsmosisTagUtil;
 import io.github.villseriol.osmosis.reports.v2.v0_6.ai.training.writer.AiTrainingDataReportCsv;
 import io.github.villseriol.osmosis.reports.v2.v0_6.ai.training.writer.AiTrainingDataReportJson;
 import io.github.villseriol.osmosis.reports.v2.v0_6.ai.training.writer.AiTrainingDataReportXlsx;
@@ -74,11 +75,7 @@ public class AiTrainingDataReportTask implements Sink {
         case Bound -> "B";
         };
 
-        Tag determinant = findFirstMatch(entity, determinantTags);
-
-        if (determinant == null || determinant.getValue().isBlank()) {
-            return;
-        }
+        Tag determinant = OsmosisTagUtil.findFirstMatch(entity, determinantTags);
 
         String name = entity.getTags().stream().filter(tag -> "name".equals(tag.getKey())).map(Tag::getValue)
                 .findFirst().orElse(null);
@@ -87,11 +84,7 @@ public class AiTrainingDataReportTask implements Sink {
             return;
         }
 
-        Tag reading = findFirstMatch(entity, readingTags);
-
-        if (reading == null || reading.getValue().isBlank()) {
-            return;
-        }
+        Tag reading = OsmosisTagUtil.findFirstMatch(entity, readingTags);
 
         String prediction = transliteration.action(name);
 
@@ -101,31 +94,6 @@ public class AiTrainingDataReportTask implements Sink {
                 reading.getValue(), prediction);
 
         model.addRecord(record);
-    }
-
-
-    /**
-     * Finds the entity's tag that comes first in the whitelist order. When two
-     * tags share an order, the first in the entity's tag list wins.
-     *
-     * @param entity the entity to search
-     * @param whitelist the tags to look for, in priority order
-     * @return the matching tag, or null if none is whitelisted
-     */
-    private static Tag findFirstMatch(Entity entity, WhitelistedTags whitelist) {
-        Tag match = null;
-        int matchOrder = Integer.MAX_VALUE;
-
-        for (Tag tag : entity.getTags()) {
-            int order = whitelist.getMatchOrder(tag.getKey());
-
-            if (order >= 0 && order < matchOrder) {
-                match = tag;
-                matchOrder = order;
-            }
-        }
-
-        return match;
     }
 
 
