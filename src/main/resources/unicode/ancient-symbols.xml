@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="unicode-range-generator">
+ <node id="65936" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐆐"/>
+  <tag k="group_name" v="ancient-symbols"/>
+ </node>
+ <node id="65937" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐆑"/>
+  <tag k="group_name" v="ancient-symbols"/>
+ </node>
+ <node id="65938" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐆒"/>
+  <tag k="group_name" v="ancient-symbols"/>
+ </node>
+ <node id="65939" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐆓"/>
+  <tag k="group_name" v="ancient-symbols"/>
+ </node>
+ <node id="65940" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐆔"/>
+  <tag k="group_name" v="ancient-symbols"/>
+ </node>
+ <node id="65941" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐆕"/>
+  <tag k="group_name" v="ancient-symbols"/>
+ </node>
+ <node id="65942" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐆖"/>
+  <tag k="group_name" v="ancient-symbols"/>
+ </node>
+ <node id="65943" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐆗"/>
+  <tag k="group_name" v="ancient-symbols"/>
+ </node>
+ <node id="65944" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐆘"/>
+  <tag k="group_name" v="ancient-symbols"/>
+ </node>
+ <node id="65945" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐆙"/>
+  <tag k="group_name" v="ancient-symbols"/>
+ </node>
+ <node id="65946" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐆚"/>
+  <tag k="group_name" v="ancient-symbols"/>
+ </node>
+ <node id="65947" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐆛"/>
+  <tag k="group_name" v="ancient-symbols"/>
+ </node>
+ <node id="65948" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐆜"/>
+  <tag k="group_name" v="ancient-symbols"/>
+ </node>
+ <node id="65952" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐆠"/>
+  <tag k="group_name" v="ancient-symbols"/>
+ </node>
+</osm>

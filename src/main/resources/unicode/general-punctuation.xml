@@ -1,0 +1,447 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="unicode-range-generator">
+ <node id="8192" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v=" "/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8193" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v=" "/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8194" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v=" "/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8195" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v=" "/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8196" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v=" "/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8197" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v=" "/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8198" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v=" "/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8199" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v=" "/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8200" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v=" "/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8201" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v=" "/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8202" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v=" "/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8203" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="​"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8204" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="‌"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8205" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="‍"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8206" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="‎"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8207" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="‏"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8208" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="‐"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8209" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="‑"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8210" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="‒"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8211" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="–"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8212" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="—"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8213" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="―"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8214" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="‖"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8215" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="‗"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8216" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="‘"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8217" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="’"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8218" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="‚"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8219" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="‛"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8220" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="“"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8221" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="”"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8222" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="„"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8223" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="‟"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8224" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="†"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8225" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="‡"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8226" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="•"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8227" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="‣"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8228" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="․"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8229" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="‥"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8230" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="…"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8231" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="‧"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8232" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v=" "/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8233" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v=" "/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8234" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="‪"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8235" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="‫"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8236" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="‬"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8237" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="‭"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8238" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="‮"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8239" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v=" "/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8240" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="‰"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8241" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="‱"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8242" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="′"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8243" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="″"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8244" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="‴"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8245" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="‵"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8246" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="‶"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8247" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="‷"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8248" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="‸"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8249" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="‹"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8250" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="›"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8251" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="※"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8252" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="‼"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8253" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="‽"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8254" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="‾"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8255" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="‿"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8256" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⁀"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8257" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⁁"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8258" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⁂"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8259" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⁃"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8260" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⁄"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8261" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⁅"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8262" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⁆"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8263" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⁇"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8264" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⁈"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8265" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⁉"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8266" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⁊"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8267" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⁋"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8268" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⁌"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8269" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⁍"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8270" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⁎"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8271" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⁏"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8272" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⁐"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8273" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⁑"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8274" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⁒"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8275" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⁓"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8276" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⁔"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8277" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⁕"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8278" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⁖"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8279" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⁗"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8280" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⁘"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8281" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⁙"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8282" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⁚"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8283" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⁛"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8284" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⁜"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8285" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⁝"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8286" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⁞"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8287" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v=" "/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8288" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⁠"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8289" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⁡"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8290" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⁢"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8291" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⁣"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8292" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⁤"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8294" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⁦"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8295" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⁧"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8296" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⁨"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8297" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⁩"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8298" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⁪"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8299" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⁫"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8300" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⁬"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8301" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⁭"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8302" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⁮"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+ <node id="8303" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⁯"/>
+  <tag k="group_name" v="general-punctuation"/>
+ </node>
+</osm>

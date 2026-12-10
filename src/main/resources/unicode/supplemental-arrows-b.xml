@@ -1,0 +1,515 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="unicode-range-generator">
+ <node id="10496" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⤀"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10497" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⤁"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10498" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⤂"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10499" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⤃"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10500" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⤄"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10501" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⤅"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10502" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⤆"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10503" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⤇"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10504" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⤈"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10505" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⤉"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10506" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⤊"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10507" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⤋"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10508" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⤌"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10509" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⤍"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10510" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⤎"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10511" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⤏"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10512" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⤐"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10513" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⤑"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10514" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⤒"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10515" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⤓"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10516" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⤔"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10517" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⤕"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10518" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⤖"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10519" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⤗"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10520" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⤘"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10521" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⤙"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10522" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⤚"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10523" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⤛"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10524" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⤜"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10525" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⤝"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10526" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⤞"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10527" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⤟"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10528" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⤠"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10529" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⤡"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10530" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⤢"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10531" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⤣"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10532" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⤤"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10533" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⤥"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10534" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⤦"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10535" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⤧"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10536" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⤨"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10537" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⤩"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10538" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⤪"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10539" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⤫"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10540" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⤬"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10541" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⤭"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10542" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⤮"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10543" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⤯"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10544" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⤰"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10545" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⤱"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10546" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⤲"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10547" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⤳"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10548" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⤴"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10549" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⤵"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10550" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⤶"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10551" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⤷"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10552" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⤸"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10553" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⤹"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10554" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⤺"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10555" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⤻"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10556" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⤼"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10557" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⤽"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10558" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⤾"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10559" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⤿"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10560" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⥀"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10561" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⥁"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10562" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⥂"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10563" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⥃"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10564" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⥄"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10565" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⥅"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10566" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⥆"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10567" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⥇"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10568" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⥈"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10569" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⥉"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10570" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⥊"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10571" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⥋"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10572" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⥌"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10573" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⥍"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10574" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⥎"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10575" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⥏"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10576" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⥐"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10577" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⥑"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10578" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⥒"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10579" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⥓"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10580" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⥔"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10581" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⥕"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10582" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⥖"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10583" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⥗"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10584" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⥘"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10585" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⥙"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10586" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⥚"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10587" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⥛"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10588" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⥜"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10589" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⥝"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10590" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⥞"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10591" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⥟"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10592" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⥠"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10593" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⥡"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10594" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⥢"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10595" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⥣"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10596" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⥤"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10597" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⥥"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10598" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⥦"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10599" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⥧"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10600" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⥨"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10601" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⥩"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10602" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⥪"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10603" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⥫"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10604" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⥬"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10605" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⥭"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10606" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⥮"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10607" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⥯"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10608" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⥰"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10609" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⥱"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10610" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⥲"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10611" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⥳"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10612" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⥴"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10613" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⥵"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10614" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⥶"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10615" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⥷"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10616" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⥸"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10617" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⥹"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10618" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⥺"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10619" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⥻"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10620" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⥼"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10621" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⥽"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10622" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⥾"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+ <node id="10623" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⥿"/>
+  <tag k="group_name" v="supplemental-arrows-b"/>
+ </node>
+</osm>

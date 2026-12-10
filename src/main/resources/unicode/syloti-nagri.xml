@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="unicode-range-generator">
+ <node id="43008" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ꠀ"/>
+  <tag k="group_name" v="syloti-nagri"/>
+ </node>
+ <node id="43009" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ꠁ"/>
+  <tag k="group_name" v="syloti-nagri"/>
+ </node>
+ <node id="43010" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ꠂ"/>
+  <tag k="group_name" v="syloti-nagri"/>
+ </node>
+ <node id="43011" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ꠃ"/>
+  <tag k="group_name" v="syloti-nagri"/>
+ </node>
+ <node id="43012" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ꠄ"/>
+  <tag k="group_name" v="syloti-nagri"/>
+ </node>
+ <node id="43013" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ꠅ"/>
+  <tag k="group_name" v="syloti-nagri"/>
+ </node>
+ <node id="43014" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="꠆"/>
+  <tag k="group_name" v="syloti-nagri"/>
+ </node>
+ <node id="43015" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ꠇ"/>
+  <tag k="group_name" v="syloti-nagri"/>
+ </node>
+ <node id="43016" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ꠈ"/>
+  <tag k="group_name" v="syloti-nagri"/>
+ </node>
+ <node id="43017" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ꠉ"/>
+  <tag k="group_name" v="syloti-nagri"/>
+ </node>
+ <node id="43018" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ꠊ"/>
+  <tag k="group_name" v="syloti-nagri"/>
+ </node>
+ <node id="43019" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ꠋ"/>
+  <tag k="group_name" v="syloti-nagri"/>
+ </node>
+ <node id="43020" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ꠌ"/>
+  <tag k="group_name" v="syloti-nagri"/>
+ </node>
+ <node id="43021" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ꠍ"/>
+  <tag k="group_name" v="syloti-nagri"/>
+ </node>
+ <node id="43022" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ꠎ"/>
+  <tag k="group_name" v="syloti-nagri"/>
+ </node>
+ <node id="43023" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ꠏ"/>
+  <tag k="group_name" v="syloti-nagri"/>
+ </node>
+ <node id="43024" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ꠐ"/>
+  <tag k="group_name" v="syloti-nagri"/>
+ </node>
+ <node id="43025" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ꠑ"/>
+  <tag k="group_name" v="syloti-nagri"/>
+ </node>
+ <node id="43026" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ꠒ"/>
+  <tag k="group_name" v="syloti-nagri"/>
+ </node>
+ <node id="43027" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ꠓ"/>
+  <tag k="group_name" v="syloti-nagri"/>
+ </node>
+ <node id="43028" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ꠔ"/>
+  <tag k="group_name" v="syloti-nagri"/>
+ </node>
+ <node id="43029" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ꠕ"/>
+  <tag k="group_name" v="syloti-nagri"/>
+ </node>
+ <node id="43030" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ꠖ"/>
+  <tag k="group_name" v="syloti-nagri"/>
+ </node>
+ <node id="43031" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ꠗ"/>
+  <tag k="group_name" v="syloti-nagri"/>
+ </node>
+ <node id="43032" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ꠘ"/>
+  <tag k="group_name" v="syloti-nagri"/>
+ </node>
+ <node id="43033" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ꠙ"/>
+  <tag k="group_name" v="syloti-nagri"/>
+ </node>
+ <node id="43034" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ꠚ"/>
+  <tag k="group_name" v="syloti-nagri"/>
+ </node>
+ <node id="43035" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ꠛ"/>
+  <tag k="group_name" v="syloti-nagri"/>
+ </node>
+ <node id="43036" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ꠜ"/>
+  <tag k="group_name" v="syloti-nagri"/>
+ </node>
+ <node id="43037" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ꠝ"/>
+  <tag k="group_name" v="syloti-nagri"/>
+ </node>
+ <node id="43038" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ꠞ"/>
+  <tag k="group_name" v="syloti-nagri"/>
+ </node>
+ <node id="43039" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ꠟ"/>
+  <tag k="group_name" v="syloti-nagri"/>
+ </node>
+ <node id="43040" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ꠠ"/>
+  <tag k="group_name" v="syloti-nagri"/>
+ </node>
+ <node id="43041" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ꠡ"/>
+  <tag k="group_name" v="syloti-nagri"/>
+ </node>
+ <node id="43042" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ꠢ"/>
+  <tag k="group_name" v="syloti-nagri"/>
+ </node>
+ <node id="43043" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ꠣ"/>
+  <tag k="group_name" v="syloti-nagri"/>
+ </node>
+ <node id="43044" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ꠤ"/>
+  <tag k="group_name" v="syloti-nagri"/>
+ </node>
+ <node id="43045" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ꠥ"/>
+  <tag k="group_name" v="syloti-nagri"/>
+ </node>
+ <node id="43046" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ꠦ"/>
+  <tag k="group_name" v="syloti-nagri"/>
+ </node>
+ <node id="43047" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ꠧ"/>
+  <tag k="group_name" v="syloti-nagri"/>
+ </node>
+ <node id="43048" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="꠨"/>
+  <tag k="group_name" v="syloti-nagri"/>
+ </node>
+ <node id="43049" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="꠩"/>
+  <tag k="group_name" v="syloti-nagri"/>
+ </node>
+ <node id="43050" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="꠪"/>
+  <tag k="group_name" v="syloti-nagri"/>
+ </node>
+ <node id="43051" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="꠫"/>
+  <tag k="group_name" v="syloti-nagri"/>
+ </node>
+ <node id="43052" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="꠬"/>
+  <tag k="group_name" v="syloti-nagri"/>
+ </node>
+</osm>

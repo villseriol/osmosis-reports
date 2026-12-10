@@ -1,0 +1,643 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="unicode-range-generator">
+ <node id="4096" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="က"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4097" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ခ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4098" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ဂ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4099" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ဃ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4100" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="င"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4101" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="စ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4102" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ဆ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4103" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ဇ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4104" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ဈ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4105" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ဉ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4106" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ည"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4107" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ဋ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4108" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ဌ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4109" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ဍ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4110" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ဎ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4111" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ဏ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4112" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="တ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4113" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ထ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4114" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ဒ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4115" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ဓ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4116" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="န"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4117" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ပ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4118" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ဖ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4119" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ဗ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4120" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ဘ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4121" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="မ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4122" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ယ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4123" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ရ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4124" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="လ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4125" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ဝ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4126" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="သ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4127" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ဟ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4128" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ဠ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4129" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="အ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4130" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ဢ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4131" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ဣ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4132" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ဤ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4133" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ဥ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4134" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ဦ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4135" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ဧ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4136" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ဨ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4137" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ဩ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4138" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ဪ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4139" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ါ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4140" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ာ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4141" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ိ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4142" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ီ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4143" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ု"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4144" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ူ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4145" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ေ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4146" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ဲ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4147" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ဳ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4148" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ဴ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4149" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ဵ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4150" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ံ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4151" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="့"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4152" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="း"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4153" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="္"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4154" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="်"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4155" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ျ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4156" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ြ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4157" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ွ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4158" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ှ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4159" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ဿ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4160" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="၀"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4161" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="၁"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4162" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="၂"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4163" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="၃"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4164" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="၄"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4165" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="၅"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4166" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="၆"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4167" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="၇"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4168" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="၈"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4169" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="၉"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4170" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="၊"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4171" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="။"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4172" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="၌"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4173" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="၍"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4174" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="၎"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4175" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="၏"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4176" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ၐ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4177" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ၑ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4178" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ၒ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4179" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ၓ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4180" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ၔ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4181" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ၕ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4182" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ၖ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4183" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ၗ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4184" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ၘ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4185" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ၙ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4186" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ၚ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4187" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ၛ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4188" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ၜ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4189" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ၝ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4190" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ၞ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4191" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ၟ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4192" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ၠ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4193" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ၡ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4194" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ၢ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4195" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ၣ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4196" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ၤ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4197" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ၥ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4198" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ၦ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4199" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ၧ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4200" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ၨ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4201" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ၩ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4202" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ၪ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4203" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ၫ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4204" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ၬ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4205" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ၭ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4206" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ၮ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4207" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ၯ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4208" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ၰ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4209" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ၱ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4210" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ၲ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4211" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ၳ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4212" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ၴ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4213" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ၵ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4214" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ၶ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4215" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ၷ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4216" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ၸ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4217" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ၹ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4218" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ၺ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4219" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ၻ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4220" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ၼ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4221" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ၽ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4222" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ၾ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4223" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ၿ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4224" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ႀ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4225" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ႁ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4226" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ႂ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4227" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ႃ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4228" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ႄ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4229" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ႅ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4230" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ႆ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4231" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ႇ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4232" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ႈ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4233" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ႉ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4234" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ႊ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4235" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ႋ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4236" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ႌ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4237" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ႍ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4238" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ႎ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4239" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ႏ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4240" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="႐"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4241" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="႑"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4242" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="႒"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4243" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="႓"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4244" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="႔"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4245" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="႕"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4246" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="႖"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4247" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="႗"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4248" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="႘"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4249" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="႙"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4250" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ႚ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4251" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ႛ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4252" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ႜ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4253" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ႝ"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4254" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="႞"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+ <node id="4255" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="႟"/>
+  <tag k="group_name" v="myanmar"/>
+ </node>
+</osm>

@@ -1,0 +1,379 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="unicode-range-generator">
+ <node id="11776" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⸀"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11777" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⸁"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11778" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⸂"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11779" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⸃"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11780" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⸄"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11781" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⸅"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11782" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⸆"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11783" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⸇"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11784" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⸈"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11785" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⸉"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11786" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⸊"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11787" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⸋"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11788" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⸌"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11789" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⸍"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11790" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⸎"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11791" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⸏"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11792" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⸐"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11793" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⸑"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11794" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⸒"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11795" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⸓"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11796" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⸔"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11797" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⸕"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11798" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⸖"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11799" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⸗"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11800" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⸘"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11801" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⸙"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11802" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⸚"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11803" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⸛"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11804" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⸜"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11805" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⸝"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11806" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⸞"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11807" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⸟"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11808" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⸠"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11809" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⸡"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11810" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⸢"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11811" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⸣"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11812" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⸤"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11813" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⸥"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11814" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⸦"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11815" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⸧"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11816" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⸨"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11817" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⸩"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11818" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⸪"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11819" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⸫"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11820" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⸬"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11821" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⸭"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11822" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⸮"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11823" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ⸯ"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11824" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⸰"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11825" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⸱"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11826" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⸲"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11827" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⸳"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11828" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⸴"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11829" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⸵"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11830" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⸶"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11831" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⸷"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11832" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⸸"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11833" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⸹"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11834" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⸺"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11835" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⸻"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11836" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⸼"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11837" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⸽"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11838" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⸾"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11839" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⸿"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11840" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⹀"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11841" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⹁"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11842" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⹂"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11843" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⹃"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11844" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⹄"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11845" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⹅"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11846" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⹆"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11847" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⹇"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11848" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⹈"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11849" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⹉"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11850" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⹊"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11851" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⹋"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11852" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⹌"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11853" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⹍"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11854" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⹎"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11855" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⹏"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11856" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⹐"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11857" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⹑"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11858" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⹒"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11859" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⹓"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11860" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⹔"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11861" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⹕"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11862" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⹖"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11863" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⹗"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11864" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⹘"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11865" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⹙"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11866" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⹚"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11867" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⹛"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11868" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⹜"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+ <node id="11869" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⹝"/>
+  <tag k="group_name" v="supplemental-punctuation"/>
+ </node>
+</osm>

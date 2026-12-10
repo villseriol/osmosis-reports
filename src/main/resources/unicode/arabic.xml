@@ -1,0 +1,1027 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="unicode-range-generator">
+ <node id="1536" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="؀"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1537" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="؁"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1538" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="؂"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1539" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="؃"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1540" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="؄"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1541" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="؅"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1542" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="؆"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1543" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="؇"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1544" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="؈"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1545" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="؉"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1546" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="؊"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1547" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="؋"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1548" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="،"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1549" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="؍"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1550" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="؎"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1551" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="؏"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1552" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ؐ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1553" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ؑ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1554" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ؒ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1555" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ؓ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1556" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ؔ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1557" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ؕ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1558" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ؖ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1559" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ؗ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1560" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ؘ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1561" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ؙ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1562" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ؚ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1563" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="؛"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1564" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="؜"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1565" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="؝"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1566" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="؞"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1567" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="؟"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1568" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ؠ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1569" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ء"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1570" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="آ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1571" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="أ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1572" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ؤ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1573" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="إ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1574" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ئ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1575" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ا"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1576" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ب"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1577" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ة"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1578" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ت"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1579" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ث"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1580" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ج"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1581" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ح"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1582" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="خ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1583" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="د"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1584" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ذ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1585" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ر"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1586" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ز"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1587" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="س"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1588" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ش"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1589" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ص"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1590" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ض"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1591" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ط"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1592" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ظ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1593" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ع"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1594" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="غ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1595" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ػ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1596" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ؼ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1597" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ؽ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1598" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ؾ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1599" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ؿ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1600" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ـ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1601" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ف"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1602" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ق"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1603" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ك"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1604" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ل"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1605" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="م"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1606" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ن"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1607" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ه"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1608" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="و"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1609" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ى"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1610" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ي"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1611" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ً"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1612" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ٌ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1613" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ٍ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1614" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="َ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1615" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ُ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1616" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ِ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1617" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ّ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1618" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ْ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1619" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ٓ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1620" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ٔ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1621" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ٕ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1622" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ٖ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1623" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ٗ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1624" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="٘"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1625" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ٙ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1626" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ٚ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1627" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ٛ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1628" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ٜ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1629" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ٝ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1630" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ٞ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1631" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ٟ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1632" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="٠"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1633" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="١"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1634" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="٢"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1635" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="٣"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1636" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="٤"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1637" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="٥"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1638" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="٦"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1639" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="٧"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1640" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="٨"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1641" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="٩"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1642" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="٪"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1643" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="٫"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1644" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="٬"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1645" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="٭"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1646" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ٮ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1647" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ٯ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1648" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ٰ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1649" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ٱ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1650" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ٲ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1651" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ٳ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1652" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ٴ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1653" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ٵ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1654" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ٶ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1655" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ٷ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1656" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ٸ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1657" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ٹ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1658" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ٺ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1659" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ٻ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1660" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ټ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1661" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ٽ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1662" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="پ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1663" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ٿ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1664" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ڀ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1665" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ځ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1666" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ڂ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1667" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ڃ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1668" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ڄ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1669" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="څ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1670" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="چ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1671" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ڇ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1672" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ڈ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1673" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ډ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1674" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ڊ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1675" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ڋ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1676" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ڌ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1677" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ڍ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1678" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ڎ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1679" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ڏ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1680" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ڐ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1681" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ڑ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1682" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ڒ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1683" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ړ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1684" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ڔ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1685" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ڕ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1686" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ږ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1687" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ڗ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1688" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ژ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1689" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ڙ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1690" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ښ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1691" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ڛ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1692" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ڜ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1693" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ڝ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1694" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ڞ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1695" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ڟ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1696" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ڠ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1697" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ڡ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1698" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ڢ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1699" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ڣ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1700" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ڤ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1701" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ڥ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1702" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ڦ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1703" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ڧ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1704" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ڨ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1705" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ک"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1706" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ڪ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1707" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ګ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1708" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ڬ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1709" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ڭ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1710" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ڮ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1711" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="گ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1712" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ڰ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1713" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ڱ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1714" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ڲ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1715" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ڳ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1716" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ڴ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1717" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ڵ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1718" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ڶ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1719" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ڷ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1720" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ڸ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1721" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ڹ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1722" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ں"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1723" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ڻ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1724" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ڼ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1725" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ڽ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1726" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ھ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1727" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ڿ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1728" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ۀ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1729" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ہ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1730" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ۂ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1731" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ۃ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1732" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ۄ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1733" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ۅ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1734" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ۆ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1735" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ۇ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1736" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ۈ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1737" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ۉ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1738" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ۊ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1739" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ۋ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1740" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ی"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1741" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ۍ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1742" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ێ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1743" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ۏ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1744" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ې"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1745" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ۑ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1746" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ے"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1747" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ۓ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1748" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="۔"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1749" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ە"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1750" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ۖ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1751" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ۗ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1752" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ۘ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1753" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ۙ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1754" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ۚ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1755" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ۛ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1756" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ۜ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1757" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="۝"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1758" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="۞"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1759" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="۟"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1760" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="۠"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1761" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ۡ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1762" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ۢ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1763" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ۣ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1764" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ۤ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1765" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ۥ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1766" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ۦ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1767" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ۧ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1768" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ۨ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1769" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="۩"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1770" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="۪"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1771" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="۫"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1772" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="۬"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1773" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ۭ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1774" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ۮ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1775" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ۯ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1776" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="۰"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1777" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="۱"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1778" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="۲"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1779" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="۳"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1780" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="۴"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1781" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="۵"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1782" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="۶"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1783" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="۷"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1784" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="۸"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1785" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="۹"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1786" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ۺ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1787" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ۻ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1788" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ۼ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1789" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="۽"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1790" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="۾"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+ <node id="1791" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ۿ"/>
+  <tag k="group_name" v="arabic"/>
+ </node>
+</osm>

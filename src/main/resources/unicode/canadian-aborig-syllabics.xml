@@ -1,0 +1,2563 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="unicode-range-generator">
+ <node id="5120" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="᐀"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5121" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᐁ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5122" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᐂ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5123" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᐃ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5124" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᐄ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5125" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᐅ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5126" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᐆ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5127" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᐇ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5128" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᐈ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5129" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᐉ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5130" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᐊ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5131" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᐋ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5132" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᐌ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5133" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᐍ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5134" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᐎ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5135" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᐏ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5136" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᐐ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5137" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᐑ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5138" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᐒ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5139" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᐓ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5140" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᐔ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5141" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᐕ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5142" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᐖ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5143" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᐗ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5144" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᐘ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5145" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᐙ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5146" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᐚ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5147" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᐛ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5148" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᐜ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5149" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᐝ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5150" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᐞ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5151" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᐟ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5152" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᐠ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5153" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᐡ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5154" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᐢ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5155" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᐣ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5156" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᐤ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5157" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᐥ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5158" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᐦ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5159" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᐧ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5160" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᐨ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5161" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᐩ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5162" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᐪ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5163" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᐫ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5164" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᐬ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5165" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᐭ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5166" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᐮ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5167" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᐯ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5168" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᐰ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5169" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᐱ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5170" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᐲ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5171" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᐳ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5172" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᐴ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5173" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᐵ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5174" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᐶ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5175" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᐷ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5176" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᐸ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5177" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᐹ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5178" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᐺ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5179" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᐻ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5180" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᐼ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5181" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᐽ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5182" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᐾ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5183" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᐿ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5184" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᑀ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5185" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᑁ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5186" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᑂ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5187" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᑃ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5188" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᑄ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5189" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᑅ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5190" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᑆ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5191" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᑇ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5192" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᑈ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5193" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᑉ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5194" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᑊ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5195" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᑋ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5196" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᑌ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5197" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᑍ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5198" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᑎ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5199" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᑏ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5200" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᑐ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5201" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᑑ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5202" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᑒ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5203" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᑓ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5204" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᑔ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5205" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᑕ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5206" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᑖ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5207" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᑗ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5208" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᑘ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5209" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᑙ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5210" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᑚ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5211" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᑛ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5212" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᑜ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5213" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᑝ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5214" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᑞ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5215" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᑟ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5216" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᑠ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5217" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᑡ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5218" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᑢ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5219" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᑣ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5220" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᑤ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5221" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᑥ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5222" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᑦ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5223" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᑧ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5224" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᑨ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5225" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᑩ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5226" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᑪ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5227" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᑫ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5228" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᑬ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5229" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᑭ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5230" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᑮ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5231" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᑯ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5232" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᑰ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5233" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᑱ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5234" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᑲ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5235" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᑳ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5236" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᑴ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5237" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᑵ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5238" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᑶ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5239" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᑷ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5240" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᑸ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5241" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᑹ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5242" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᑺ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5243" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᑻ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5244" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᑼ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5245" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᑽ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5246" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᑾ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5247" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᑿ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5248" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᒀ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5249" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᒁ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5250" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᒂ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5251" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᒃ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5252" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᒄ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5253" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᒅ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5254" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᒆ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5255" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᒇ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5256" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᒈ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5257" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᒉ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5258" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᒊ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5259" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᒋ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5260" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᒌ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5261" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᒍ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5262" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᒎ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5263" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᒏ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5264" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᒐ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5265" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᒑ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5266" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᒒ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5267" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᒓ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5268" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᒔ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5269" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᒕ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5270" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᒖ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5271" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᒗ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5272" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᒘ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5273" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᒙ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5274" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᒚ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5275" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᒛ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5276" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᒜ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5277" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᒝ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5278" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᒞ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5279" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᒟ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5280" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᒠ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5281" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᒡ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5282" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᒢ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5283" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᒣ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5284" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᒤ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5285" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᒥ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5286" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᒦ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5287" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᒧ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5288" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᒨ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5289" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᒩ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5290" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᒪ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5291" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᒫ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5292" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᒬ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5293" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᒭ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5294" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᒮ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5295" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᒯ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5296" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᒰ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5297" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᒱ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5298" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᒲ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5299" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᒳ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5300" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᒴ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5301" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᒵ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5302" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᒶ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5303" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᒷ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5304" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᒸ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5305" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᒹ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5306" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᒺ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5307" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᒻ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5308" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᒼ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5309" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᒽ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5310" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᒾ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5311" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᒿ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5312" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᓀ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5313" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᓁ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5314" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᓂ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5315" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᓃ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5316" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᓄ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5317" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᓅ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5318" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᓆ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5319" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᓇ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5320" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᓈ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5321" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᓉ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5322" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᓊ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5323" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᓋ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5324" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᓌ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5325" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᓍ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5326" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᓎ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5327" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᓏ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5328" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᓐ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5329" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᓑ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5330" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᓒ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5331" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᓓ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5332" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᓔ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5333" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᓕ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5334" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᓖ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5335" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᓗ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5336" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᓘ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5337" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᓙ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5338" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᓚ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5339" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᓛ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5340" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᓜ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5341" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᓝ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5342" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᓞ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5343" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᓟ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5344" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᓠ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5345" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᓡ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5346" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᓢ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5347" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᓣ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5348" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᓤ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5349" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᓥ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5350" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᓦ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5351" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᓧ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5352" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᓨ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5353" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᓩ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5354" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᓪ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5355" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᓫ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5356" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᓬ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5357" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᓭ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5358" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᓮ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5359" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᓯ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5360" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᓰ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5361" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᓱ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5362" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᓲ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5363" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᓳ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5364" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᓴ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5365" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᓵ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5366" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᓶ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5367" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᓷ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5368" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᓸ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5369" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᓹ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5370" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᓺ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5371" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᓻ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5372" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᓼ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5373" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᓽ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5374" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᓾ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5375" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᓿ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5376" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᔀ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5377" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᔁ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5378" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᔂ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5379" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᔃ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5380" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᔄ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5381" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᔅ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5382" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᔆ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5383" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᔇ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5384" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᔈ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5385" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᔉ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5386" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᔊ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5387" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᔋ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5388" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᔌ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5389" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᔍ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5390" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᔎ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5391" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᔏ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5392" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᔐ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5393" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᔑ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5394" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᔒ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5395" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᔓ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5396" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᔔ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5397" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᔕ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5398" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᔖ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5399" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᔗ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5400" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᔘ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5401" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᔙ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5402" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᔚ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5403" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᔛ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5404" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᔜ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5405" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᔝ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5406" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᔞ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5407" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᔟ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5408" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᔠ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5409" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᔡ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5410" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᔢ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5411" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᔣ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5412" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᔤ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5413" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᔥ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5414" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᔦ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5415" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᔧ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5416" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᔨ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5417" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᔩ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5418" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᔪ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5419" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᔫ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5420" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᔬ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5421" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᔭ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5422" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᔮ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5423" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᔯ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5424" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᔰ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5425" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᔱ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5426" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᔲ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5427" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᔳ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5428" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᔴ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5429" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᔵ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5430" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᔶ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5431" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᔷ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5432" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᔸ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5433" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᔹ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5434" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᔺ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5435" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᔻ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5436" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᔼ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5437" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᔽ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5438" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᔾ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5439" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᔿ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5440" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᕀ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5441" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᕁ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5442" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᕂ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5443" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᕃ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5444" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᕄ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5445" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᕅ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5446" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᕆ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5447" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᕇ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5448" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᕈ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5449" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᕉ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5450" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᕊ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5451" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᕋ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5452" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᕌ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5453" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᕍ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5454" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᕎ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5455" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᕏ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5456" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᕐ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5457" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᕑ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5458" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᕒ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5459" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᕓ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5460" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᕔ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5461" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᕕ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5462" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᕖ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5463" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᕗ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5464" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᕘ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5465" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᕙ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5466" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᕚ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5467" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᕛ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5468" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᕜ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5469" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᕝ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5470" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᕞ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5471" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᕟ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5472" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᕠ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5473" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᕡ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5474" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᕢ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5475" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᕣ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5476" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᕤ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5477" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᕥ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5478" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᕦ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5479" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᕧ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5480" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᕨ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5481" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᕩ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5482" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᕪ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5483" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᕫ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5484" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᕬ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5485" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᕭ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5486" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᕮ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5487" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᕯ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5488" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᕰ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5489" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᕱ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5490" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᕲ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5491" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᕳ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5492" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᕴ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5493" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᕵ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5494" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᕶ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5495" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᕷ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5496" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᕸ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5497" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᕹ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5498" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᕺ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5499" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᕻ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5500" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᕼ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5501" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᕽ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5502" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᕾ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5503" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᕿ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5504" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᖀ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5505" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᖁ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5506" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᖂ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5507" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᖃ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5508" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᖄ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5509" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᖅ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5510" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᖆ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5511" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᖇ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5512" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᖈ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5513" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᖉ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5514" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᖊ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5515" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᖋ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5516" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᖌ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5517" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᖍ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5518" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᖎ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5519" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᖏ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5520" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᖐ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5521" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᖑ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5522" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᖒ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5523" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᖓ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5524" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᖔ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5525" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᖕ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5526" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᖖ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5527" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᖗ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5528" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᖘ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5529" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᖙ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5530" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᖚ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5531" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᖛ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5532" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᖜ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5533" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᖝ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5534" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᖞ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5535" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᖟ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5536" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᖠ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5537" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᖡ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5538" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᖢ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5539" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᖣ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5540" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᖤ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5541" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᖥ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5542" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᖦ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5543" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᖧ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5544" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᖨ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5545" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᖩ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5546" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᖪ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5547" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᖫ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5548" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᖬ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5549" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᖭ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5550" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᖮ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5551" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᖯ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5552" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᖰ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5553" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᖱ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5554" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᖲ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5555" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᖳ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5556" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᖴ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5557" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᖵ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5558" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᖶ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5559" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᖷ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5560" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᖸ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5561" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᖹ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5562" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᖺ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5563" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᖻ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5564" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᖼ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5565" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᖽ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5566" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᖾ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5567" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᖿ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5568" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᗀ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5569" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᗁ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5570" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᗂ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5571" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᗃ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5572" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᗄ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5573" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᗅ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5574" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᗆ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5575" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᗇ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5576" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᗈ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5577" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᗉ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5578" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᗊ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5579" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᗋ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5580" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᗌ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5581" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᗍ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5582" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᗎ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5583" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᗏ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5584" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᗐ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5585" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᗑ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5586" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᗒ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5587" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᗓ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5588" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᗔ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5589" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᗕ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5590" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᗖ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5591" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᗗ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5592" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᗘ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5593" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᗙ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5594" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᗚ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5595" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᗛ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5596" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᗜ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5597" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᗝ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5598" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᗞ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5599" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᗟ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5600" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᗠ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5601" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᗡ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5602" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᗢ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5603" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᗣ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5604" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᗤ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5605" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᗥ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5606" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᗦ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5607" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᗧ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5608" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᗨ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5609" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᗩ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5610" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᗪ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5611" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᗫ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5612" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᗬ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5613" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᗭ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5614" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᗮ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5615" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᗯ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5616" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᗰ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5617" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᗱ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5618" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᗲ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5619" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᗳ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5620" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᗴ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5621" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᗵ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5622" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᗶ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5623" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᗷ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5624" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᗸ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5625" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᗹ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5626" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᗺ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5627" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᗻ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5628" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᗼ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5629" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᗽ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5630" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᗾ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5631" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᗿ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5632" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᘀ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5633" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᘁ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5634" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᘂ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5635" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᘃ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5636" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᘄ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5637" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᘅ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5638" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᘆ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5639" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᘇ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5640" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᘈ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5641" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᘉ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5642" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᘊ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5643" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᘋ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5644" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᘌ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5645" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᘍ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5646" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᘎ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5647" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᘏ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5648" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᘐ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5649" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᘑ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5650" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᘒ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5651" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᘓ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5652" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᘔ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5653" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᘕ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5654" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᘖ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5655" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᘗ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5656" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᘘ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5657" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᘙ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5658" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᘚ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5659" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᘛ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5660" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᘜ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5661" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᘝ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5662" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᘞ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5663" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᘟ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5664" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᘠ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5665" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᘡ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5666" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᘢ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5667" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᘣ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5668" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᘤ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5669" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᘥ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5670" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᘦ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5671" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᘧ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5672" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᘨ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5673" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᘩ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5674" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᘪ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5675" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᘫ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5676" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᘬ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5677" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᘭ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5678" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᘮ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5679" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᘯ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5680" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᘰ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5681" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᘱ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5682" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᘲ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5683" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᘳ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5684" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᘴ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5685" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᘵ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5686" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᘶ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5687" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᘷ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5688" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᘸ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5689" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᘹ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5690" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᘺ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5691" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᘻ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5692" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᘼ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5693" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᘽ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5694" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᘾ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5695" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᘿ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5696" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᙀ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5697" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᙁ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5698" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᙂ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5699" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᙃ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5700" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᙄ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5701" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᙅ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5702" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᙆ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5703" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᙇ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5704" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᙈ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5705" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᙉ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5706" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᙊ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5707" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᙋ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5708" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᙌ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5709" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᙍ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5710" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᙎ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5711" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᙏ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5712" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᙐ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5713" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᙑ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5714" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᙒ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5715" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᙓ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5716" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᙔ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5717" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᙕ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5718" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᙖ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5719" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᙗ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5720" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᙘ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5721" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᙙ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5722" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᙚ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5723" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᙛ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5724" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᙜ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5725" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᙝ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5726" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᙞ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5727" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᙟ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5728" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᙠ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5729" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᙡ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5730" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᙢ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5731" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᙣ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5732" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᙤ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5733" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᙥ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5734" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᙦ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5735" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᙧ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5736" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᙨ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5737" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᙩ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5738" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᙪ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5739" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᙫ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5740" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᙬ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5741" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="᙭"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5742" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="᙮"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5743" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᙯ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5744" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᙰ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5745" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᙱ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5746" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᙲ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5747" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᙳ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5748" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᙴ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5749" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᙵ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5750" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᙶ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5751" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᙷ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5752" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᙸ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5753" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᙹ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5754" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᙺ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5755" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᙻ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5756" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᙼ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5757" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᙽ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5758" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᙾ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+ <node id="5759" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᙿ"/>
+  <tag k="group_name" v="canadian-aborig-syllabics"/>
+ </node>
+</osm>

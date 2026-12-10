@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="unicode-range-generator">
+ <node id="43360" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ꥠ"/>
+  <tag k="group_name" v="hangul-jamo-extended-a"/>
+ </node>
+ <node id="43361" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ꥡ"/>
+  <tag k="group_name" v="hangul-jamo-extended-a"/>
+ </node>
+ <node id="43362" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ꥢ"/>
+  <tag k="group_name" v="hangul-jamo-extended-a"/>
+ </node>
+ <node id="43363" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ꥣ"/>
+  <tag k="group_name" v="hangul-jamo-extended-a"/>
+ </node>
+ <node id="43364" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ꥤ"/>
+  <tag k="group_name" v="hangul-jamo-extended-a"/>
+ </node>
+ <node id="43365" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ꥥ"/>
+  <tag k="group_name" v="hangul-jamo-extended-a"/>
+ </node>
+ <node id="43366" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ꥦ"/>
+  <tag k="group_name" v="hangul-jamo-extended-a"/>
+ </node>
+ <node id="43367" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ꥧ"/>
+  <tag k="group_name" v="hangul-jamo-extended-a"/>
+ </node>
+ <node id="43368" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ꥨ"/>
+  <tag k="group_name" v="hangul-jamo-extended-a"/>
+ </node>
+ <node id="43369" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ꥩ"/>
+  <tag k="group_name" v="hangul-jamo-extended-a"/>
+ </node>
+ <node id="43370" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ꥪ"/>
+  <tag k="group_name" v="hangul-jamo-extended-a"/>
+ </node>
+ <node id="43371" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ꥫ"/>
+  <tag k="group_name" v="hangul-jamo-extended-a"/>
+ </node>
+ <node id="43372" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ꥬ"/>
+  <tag k="group_name" v="hangul-jamo-extended-a"/>
+ </node>
+ <node id="43373" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ꥭ"/>
+  <tag k="group_name" v="hangul-jamo-extended-a"/>
+ </node>
+ <node id="43374" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ꥮ"/>
+  <tag k="group_name" v="hangul-jamo-extended-a"/>
+ </node>
+ <node id="43375" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ꥯ"/>
+  <tag k="group_name" v="hangul-jamo-extended-a"/>
+ </node>
+ <node id="43376" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ꥰ"/>
+  <tag k="group_name" v="hangul-jamo-extended-a"/>
+ </node>
+ <node id="43377" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ꥱ"/>
+  <tag k="group_name" v="hangul-jamo-extended-a"/>
+ </node>
+ <node id="43378" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ꥲ"/>
+  <tag k="group_name" v="hangul-jamo-extended-a"/>
+ </node>
+ <node id="43379" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ꥳ"/>
+  <tag k="group_name" v="hangul-jamo-extended-a"/>
+ </node>
+ <node id="43380" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ꥴ"/>
+  <tag k="group_name" v="hangul-jamo-extended-a"/>
+ </node>
+ <node id="43381" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ꥵ"/>
+  <tag k="group_name" v="hangul-jamo-extended-a"/>
+ </node>
+ <node id="43382" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ꥶ"/>
+  <tag k="group_name" v="hangul-jamo-extended-a"/>
+ </node>
+ <node id="43383" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ꥷ"/>
+  <tag k="group_name" v="hangul-jamo-extended-a"/>
+ </node>
+ <node id="43384" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ꥸ"/>
+  <tag k="group_name" v="hangul-jamo-extended-a"/>
+ </node>
+ <node id="43385" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ꥹ"/>
+  <tag k="group_name" v="hangul-jamo-extended-a"/>
+ </node>
+ <node id="43386" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ꥺ"/>
+  <tag k="group_name" v="hangul-jamo-extended-a"/>
+ </node>
+ <node id="43387" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ꥻ"/>
+  <tag k="group_name" v="hangul-jamo-extended-a"/>
+ </node>
+ <node id="43388" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ꥼ"/>
+  <tag k="group_name" v="hangul-jamo-extended-a"/>
+ </node>
+</osm>

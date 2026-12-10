@@ -1,0 +1,387 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="unicode-range-generator">
+ <node id="9632" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="■"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9633" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="□"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9634" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="▢"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9635" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="▣"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9636" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="▤"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9637" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="▥"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9638" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="▦"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9639" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="▧"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9640" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="▨"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9641" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="▩"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9642" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="▪"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9643" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="▫"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9644" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="▬"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9645" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="▭"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9646" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="▮"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9647" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="▯"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9648" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="▰"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9649" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="▱"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9650" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="▲"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9651" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="△"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9652" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="▴"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9653" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="▵"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9654" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="▶"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9655" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="▷"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9656" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="▸"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9657" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="▹"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9658" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="►"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9659" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="▻"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9660" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="▼"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9661" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="▽"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9662" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="▾"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9663" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="▿"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9664" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="◀"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9665" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="◁"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9666" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="◂"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9667" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="◃"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9668" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="◄"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9669" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="◅"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9670" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="◆"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9671" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="◇"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9672" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="◈"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9673" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="◉"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9674" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="◊"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9675" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="○"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9676" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="◌"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9677" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="◍"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9678" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="◎"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9679" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="●"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9680" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="◐"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9681" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="◑"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9682" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="◒"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9683" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="◓"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9684" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="◔"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9685" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="◕"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9686" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="◖"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9687" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="◗"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9688" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="◘"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9689" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="◙"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9690" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="◚"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9691" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="◛"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9692" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="◜"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9693" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="◝"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9694" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="◞"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9695" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="◟"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9696" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="◠"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9697" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="◡"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9698" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="◢"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9699" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="◣"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9700" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="◤"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9701" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="◥"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9702" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="◦"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9703" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="◧"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9704" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="◨"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9705" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="◩"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9706" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="◪"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9707" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="◫"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9708" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="◬"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9709" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="◭"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9710" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="◮"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9711" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="◯"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9712" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="◰"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9713" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="◱"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9714" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="◲"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9715" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="◳"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9716" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="◴"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9717" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="◵"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9718" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="◶"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9719" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="◷"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9720" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="◸"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9721" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="◹"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9722" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="◺"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9723" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="◻"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9724" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="◼"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9725" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="◽"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9726" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="◾"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+ <node id="9727" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="◿"/>
+  <tag k="group_name" v="geometric-shapes"/>
+ </node>
+</osm>

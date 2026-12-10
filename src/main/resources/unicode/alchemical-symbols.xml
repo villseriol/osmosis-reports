@@ -1,0 +1,499 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="unicode-range-generator">
+ <node id="128768" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🜀"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128769" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🜁"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128770" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🜂"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128771" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🜃"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128772" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🜄"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128773" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🜅"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128774" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🜆"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128775" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🜇"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128776" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🜈"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128777" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🜉"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128778" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🜊"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128779" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🜋"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128780" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🜌"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128781" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🜍"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128782" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🜎"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128783" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🜏"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128784" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🜐"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128785" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🜑"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128786" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🜒"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128787" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🜓"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128788" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🜔"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128789" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🜕"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128790" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🜖"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128791" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🜗"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128792" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🜘"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128793" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🜙"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128794" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🜚"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128795" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🜛"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128796" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🜜"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128797" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🜝"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128798" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🜞"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128799" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🜟"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128800" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🜠"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128801" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🜡"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128802" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🜢"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128803" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🜣"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128804" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🜤"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128805" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🜥"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128806" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🜦"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128807" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🜧"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128808" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🜨"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128809" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🜩"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128810" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🜪"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128811" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🜫"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128812" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🜬"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128813" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🜭"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128814" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🜮"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128815" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🜯"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128816" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🜰"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128817" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🜱"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128818" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🜲"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128819" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🜳"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128820" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🜴"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128821" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🜵"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128822" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🜶"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128823" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🜷"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128824" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🜸"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128825" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🜹"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128826" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🜺"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128827" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🜻"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128828" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🜼"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128829" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🜽"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128830" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🜾"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128831" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🜿"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128832" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🝀"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128833" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🝁"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128834" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🝂"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128835" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🝃"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128836" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🝄"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128837" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🝅"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128838" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🝆"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128839" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🝇"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128840" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🝈"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128841" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🝉"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128842" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🝊"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128843" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🝋"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128844" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🝌"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128845" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🝍"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128846" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🝎"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128847" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🝏"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128848" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🝐"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128849" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🝑"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128850" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🝒"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128851" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🝓"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128852" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🝔"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128853" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🝕"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128854" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🝖"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128855" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🝗"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128856" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🝘"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128857" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🝙"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128858" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🝚"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128859" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🝛"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128860" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🝜"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128861" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🝝"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128862" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🝞"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128863" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🝟"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128864" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🝠"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128865" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🝡"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128866" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🝢"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128867" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🝣"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128868" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🝤"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128869" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🝥"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128870" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🝦"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128871" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🝧"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128872" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🝨"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128873" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🝩"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128874" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🝪"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128875" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🝫"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128876" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🝬"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128877" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🝭"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128878" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🝮"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128879" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🝯"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128880" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🝰"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128881" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🝱"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128882" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🝲"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128883" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🝳"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128884" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🝴"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128885" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🝵"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128886" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🝶"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128891" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🝻"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128892" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🝼"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128893" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🝽"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128894" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🝾"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+ <node id="128895" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="🝿"/>
+  <tag k="group_name" v="alchemical-symbols"/>
+ </node>
+</osm>

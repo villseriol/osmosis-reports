@@ -1,0 +1,515 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="unicode-range-generator">
+ <node id="2304" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ऀ"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2305" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ँ"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2306" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ं"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2307" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ः"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2308" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ऄ"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2309" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="अ"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2310" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="आ"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2311" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="इ"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2312" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ई"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2313" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="उ"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2314" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ऊ"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2315" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ऋ"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2316" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ऌ"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2317" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ऍ"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2318" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ऎ"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2319" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ए"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2320" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ऐ"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2321" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ऑ"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2322" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ऒ"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2323" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ओ"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2324" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="औ"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2325" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="क"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2326" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ख"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2327" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ग"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2328" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="घ"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2329" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ङ"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2330" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="च"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2331" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="छ"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2332" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ज"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2333" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="झ"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2334" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ञ"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2335" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ट"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2336" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ठ"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2337" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ड"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2338" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ढ"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2339" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ण"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2340" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="त"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2341" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="थ"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2342" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="द"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2343" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ध"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2344" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="न"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2345" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ऩ"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2346" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="प"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2347" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="फ"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2348" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ब"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2349" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="भ"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2350" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="म"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2351" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="य"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2352" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="र"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2353" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ऱ"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2354" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ल"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2355" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ळ"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2356" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ऴ"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2357" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="व"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2358" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="श"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2359" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ष"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2360" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="स"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2361" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ह"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2362" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ऺ"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2363" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ऻ"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2364" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="़"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2365" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ऽ"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2366" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ा"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2367" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ि"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2368" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ी"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2369" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ु"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2370" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ू"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2371" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ृ"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2372" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ॄ"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2373" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ॅ"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2374" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ॆ"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2375" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="े"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2376" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ै"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2377" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ॉ"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2378" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ॊ"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2379" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ो"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2380" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ौ"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2381" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="्"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2382" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ॎ"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2383" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ॏ"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2384" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ॐ"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2385" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="॑"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2386" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="॒"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2387" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="॓"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2388" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="॔"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2389" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ॕ"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2390" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ॖ"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2391" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ॗ"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2392" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="क़"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2393" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ख़"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2394" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ग़"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2395" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ज़"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2396" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ड़"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2397" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ढ़"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2398" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="फ़"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2399" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="य़"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2400" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ॠ"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2401" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ॡ"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2402" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ॢ"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2403" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ॣ"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2404" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="।"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2405" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="॥"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2406" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="०"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2407" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="१"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2408" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="२"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2409" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="३"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2410" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="४"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2411" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="५"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2412" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="६"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2413" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="७"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2414" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="८"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2415" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="९"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2416" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="॰"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2417" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ॱ"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2418" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ॲ"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2419" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ॳ"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2420" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ॴ"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2421" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ॵ"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2422" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ॶ"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2423" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ॷ"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2424" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ॸ"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2425" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ॹ"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2426" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ॺ"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2427" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ॻ"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2428" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ॼ"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2429" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ॽ"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2430" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ॾ"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+ <node id="2431" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ॿ"/>
+  <tag k="group_name" v="devanagari"/>
+ </node>
+</osm>

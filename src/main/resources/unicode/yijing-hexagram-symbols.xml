@@ -1,0 +1,259 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="unicode-range-generator">
+ <node id="19904" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="䷀"/>
+  <tag k="group_name" v="yijing-hexagram-symbols"/>
+ </node>
+ <node id="19905" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="䷁"/>
+  <tag k="group_name" v="yijing-hexagram-symbols"/>
+ </node>
+ <node id="19906" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="䷂"/>
+  <tag k="group_name" v="yijing-hexagram-symbols"/>
+ </node>
+ <node id="19907" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="䷃"/>
+  <tag k="group_name" v="yijing-hexagram-symbols"/>
+ </node>
+ <node id="19908" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="䷄"/>
+  <tag k="group_name" v="yijing-hexagram-symbols"/>
+ </node>
+ <node id="19909" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="䷅"/>
+  <tag k="group_name" v="yijing-hexagram-symbols"/>
+ </node>
+ <node id="19910" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="䷆"/>
+  <tag k="group_name" v="yijing-hexagram-symbols"/>
+ </node>
+ <node id="19911" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="䷇"/>
+  <tag k="group_name" v="yijing-hexagram-symbols"/>
+ </node>
+ <node id="19912" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="䷈"/>
+  <tag k="group_name" v="yijing-hexagram-symbols"/>
+ </node>
+ <node id="19913" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="䷉"/>
+  <tag k="group_name" v="yijing-hexagram-symbols"/>
+ </node>
+ <node id="19914" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="䷊"/>
+  <tag k="group_name" v="yijing-hexagram-symbols"/>
+ </node>
+ <node id="19915" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="䷋"/>
+  <tag k="group_name" v="yijing-hexagram-symbols"/>
+ </node>
+ <node id="19916" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="䷌"/>
+  <tag k="group_name" v="yijing-hexagram-symbols"/>
+ </node>
+ <node id="19917" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="䷍"/>
+  <tag k="group_name" v="yijing-hexagram-symbols"/>
+ </node>
+ <node id="19918" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="䷎"/>
+  <tag k="group_name" v="yijing-hexagram-symbols"/>
+ </node>
+ <node id="19919" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="䷏"/>
+  <tag k="group_name" v="yijing-hexagram-symbols"/>
+ </node>
+ <node id="19920" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="䷐"/>
+  <tag k="group_name" v="yijing-hexagram-symbols"/>
+ </node>
+ <node id="19921" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="䷑"/>
+  <tag k="group_name" v="yijing-hexagram-symbols"/>
+ </node>
+ <node id="19922" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="䷒"/>
+  <tag k="group_name" v="yijing-hexagram-symbols"/>
+ </node>
+ <node id="19923" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="䷓"/>
+  <tag k="group_name" v="yijing-hexagram-symbols"/>
+ </node>
+ <node id="19924" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="䷔"/>
+  <tag k="group_name" v="yijing-hexagram-symbols"/>
+ </node>
+ <node id="19925" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="䷕"/>
+  <tag k="group_name" v="yijing-hexagram-symbols"/>
+ </node>
+ <node id="19926" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="䷖"/>
+  <tag k="group_name" v="yijing-hexagram-symbols"/>
+ </node>
+ <node id="19927" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="䷗"/>
+  <tag k="group_name" v="yijing-hexagram-symbols"/>
+ </node>
+ <node id="19928" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="䷘"/>
+  <tag k="group_name" v="yijing-hexagram-symbols"/>
+ </node>
+ <node id="19929" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="䷙"/>
+  <tag k="group_name" v="yijing-hexagram-symbols"/>
+ </node>
+ <node id="19930" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="䷚"/>
+  <tag k="group_name" v="yijing-hexagram-symbols"/>
+ </node>
+ <node id="19931" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="䷛"/>
+  <tag k="group_name" v="yijing-hexagram-symbols"/>
+ </node>
+ <node id="19932" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="䷜"/>
+  <tag k="group_name" v="yijing-hexagram-symbols"/>
+ </node>
+ <node id="19933" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="䷝"/>
+  <tag k="group_name" v="yijing-hexagram-symbols"/>
+ </node>
+ <node id="19934" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="䷞"/>
+  <tag k="group_name" v="yijing-hexagram-symbols"/>
+ </node>
+ <node id="19935" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="䷟"/>
+  <tag k="group_name" v="yijing-hexagram-symbols"/>
+ </node>
+ <node id="19936" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="䷠"/>
+  <tag k="group_name" v="yijing-hexagram-symbols"/>
+ </node>
+ <node id="19937" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="䷡"/>
+  <tag k="group_name" v="yijing-hexagram-symbols"/>
+ </node>
+ <node id="19938" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="䷢"/>
+  <tag k="group_name" v="yijing-hexagram-symbols"/>
+ </node>
+ <node id="19939" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="䷣"/>
+  <tag k="group_name" v="yijing-hexagram-symbols"/>
+ </node>
+ <node id="19940" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="䷤"/>
+  <tag k="group_name" v="yijing-hexagram-symbols"/>
+ </node>
+ <node id="19941" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="䷥"/>
+  <tag k="group_name" v="yijing-hexagram-symbols"/>
+ </node>
+ <node id="19942" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="䷦"/>
+  <tag k="group_name" v="yijing-hexagram-symbols"/>
+ </node>
+ <node id="19943" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="䷧"/>
+  <tag k="group_name" v="yijing-hexagram-symbols"/>
+ </node>
+ <node id="19944" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="䷨"/>
+  <tag k="group_name" v="yijing-hexagram-symbols"/>
+ </node>
+ <node id="19945" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="䷩"/>
+  <tag k="group_name" v="yijing-hexagram-symbols"/>
+ </node>
+ <node id="19946" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="䷪"/>
+  <tag k="group_name" v="yijing-hexagram-symbols"/>
+ </node>
+ <node id="19947" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="䷫"/>
+  <tag k="group_name" v="yijing-hexagram-symbols"/>
+ </node>
+ <node id="19948" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="䷬"/>
+  <tag k="group_name" v="yijing-hexagram-symbols"/>
+ </node>
+ <node id="19949" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="䷭"/>
+  <tag k="group_name" v="yijing-hexagram-symbols"/>
+ </node>
+ <node id="19950" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="䷮"/>
+  <tag k="group_name" v="yijing-hexagram-symbols"/>
+ </node>
+ <node id="19951" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="䷯"/>
+  <tag k="group_name" v="yijing-hexagram-symbols"/>
+ </node>
+ <node id="19952" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="䷰"/>
+  <tag k="group_name" v="yijing-hexagram-symbols"/>
+ </node>
+ <node id="19953" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="䷱"/>
+  <tag k="group_name" v="yijing-hexagram-symbols"/>
+ </node>
+ <node id="19954" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="䷲"/>
+  <tag k="group_name" v="yijing-hexagram-symbols"/>
+ </node>
+ <node id="19955" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="䷳"/>
+  <tag k="group_name" v="yijing-hexagram-symbols"/>
+ </node>
+ <node id="19956" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="䷴"/>
+  <tag k="group_name" v="yijing-hexagram-symbols"/>
+ </node>
+ <node id="19957" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="䷵"/>
+  <tag k="group_name" v="yijing-hexagram-symbols"/>
+ </node>
+ <node id="19958" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="䷶"/>
+  <tag k="group_name" v="yijing-hexagram-symbols"/>
+ </node>
+ <node id="19959" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="䷷"/>
+  <tag k="group_name" v="yijing-hexagram-symbols"/>
+ </node>
+ <node id="19960" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="䷸"/>
+  <tag k="group_name" v="yijing-hexagram-symbols"/>
+ </node>
+ <node id="19961" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="䷹"/>
+  <tag k="group_name" v="yijing-hexagram-symbols"/>
+ </node>
+ <node id="19962" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="䷺"/>
+  <tag k="group_name" v="yijing-hexagram-symbols"/>
+ </node>
+ <node id="19963" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="䷻"/>
+  <tag k="group_name" v="yijing-hexagram-symbols"/>
+ </node>
+ <node id="19964" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="䷼"/>
+  <tag k="group_name" v="yijing-hexagram-symbols"/>
+ </node>
+ <node id="19965" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="䷽"/>
+  <tag k="group_name" v="yijing-hexagram-symbols"/>
+ </node>
+ <node id="19966" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="䷾"/>
+  <tag k="group_name" v="yijing-hexagram-symbols"/>
+ </node>
+ <node id="19967" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="䷿"/>
+  <tag k="group_name" v="yijing-hexagram-symbols"/>
+ </node>
+</osm>

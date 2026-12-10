@@ -1,0 +1,515 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="unicode-range-generator">
+ <node id="7424" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᴀ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7425" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᴁ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7426" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᴂ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7427" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᴃ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7428" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᴄ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7429" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᴅ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7430" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᴆ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7431" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᴇ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7432" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᴈ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7433" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᴉ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7434" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᴊ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7435" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᴋ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7436" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᴌ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7437" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᴍ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7438" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᴎ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7439" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᴏ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7440" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᴐ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7441" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᴑ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7442" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᴒ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7443" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᴓ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7444" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᴔ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7445" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᴕ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7446" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᴖ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7447" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᴗ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7448" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᴘ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7449" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᴙ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7450" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᴚ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7451" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᴛ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7452" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᴜ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7453" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᴝ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7454" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᴞ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7455" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᴟ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7456" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᴠ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7457" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᴡ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7458" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᴢ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7459" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᴣ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7460" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᴤ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7461" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᴥ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7462" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᴦ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7463" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᴧ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7464" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᴨ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7465" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᴩ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7466" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᴪ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7467" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᴫ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7468" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᴬ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7469" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᴭ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7470" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᴮ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7471" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᴯ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7472" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᴰ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7473" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᴱ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7474" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᴲ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7475" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᴳ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7476" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᴴ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7477" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᴵ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7478" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᴶ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7479" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᴷ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7480" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᴸ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7481" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᴹ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7482" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᴺ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7483" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᴻ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7484" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᴼ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7485" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᴽ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7486" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᴾ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7487" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᴿ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7488" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᵀ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7489" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᵁ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7490" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᵂ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7491" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᵃ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7492" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᵄ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7493" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᵅ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7494" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᵆ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7495" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᵇ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7496" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᵈ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7497" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᵉ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7498" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᵊ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7499" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᵋ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7500" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᵌ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7501" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᵍ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7502" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᵎ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7503" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᵏ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7504" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᵐ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7505" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᵑ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7506" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᵒ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7507" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᵓ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7508" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᵔ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7509" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᵕ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7510" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᵖ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7511" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᵗ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7512" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᵘ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7513" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᵙ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7514" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᵚ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7515" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᵛ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7516" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᵜ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7517" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᵝ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7518" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᵞ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7519" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᵟ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7520" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᵠ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7521" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᵡ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7522" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᵢ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7523" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᵣ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7524" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᵤ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7525" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᵥ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7526" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᵦ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7527" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᵧ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7528" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᵨ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7529" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᵩ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7530" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᵪ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7531" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᵫ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7532" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᵬ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7533" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᵭ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7534" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᵮ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7535" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᵯ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7536" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᵰ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7537" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᵱ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7538" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᵲ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7539" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᵳ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7540" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᵴ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7541" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᵵ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7542" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᵶ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7543" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᵷ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7544" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᵸ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7545" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᵹ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7546" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᵺ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7547" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᵻ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7548" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᵼ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7549" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᵽ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7550" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᵾ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+ <node id="7551" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᵿ"/>
+  <tag k="group_name" v="phonetic-extensions"/>
+ </node>
+</osm>

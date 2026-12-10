@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="unicode-range-generator">
+ <node id="5984" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᝠ"/>
+  <tag k="group_name" v="tagbanwa"/>
+ </node>
+ <node id="5985" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᝡ"/>
+  <tag k="group_name" v="tagbanwa"/>
+ </node>
+ <node id="5986" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᝢ"/>
+  <tag k="group_name" v="tagbanwa"/>
+ </node>
+ <node id="5987" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᝣ"/>
+  <tag k="group_name" v="tagbanwa"/>
+ </node>
+ <node id="5988" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᝤ"/>
+  <tag k="group_name" v="tagbanwa"/>
+ </node>
+ <node id="5989" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᝥ"/>
+  <tag k="group_name" v="tagbanwa"/>
+ </node>
+ <node id="5990" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᝦ"/>
+  <tag k="group_name" v="tagbanwa"/>
+ </node>
+ <node id="5991" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᝧ"/>
+  <tag k="group_name" v="tagbanwa"/>
+ </node>
+ <node id="5992" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᝨ"/>
+  <tag k="group_name" v="tagbanwa"/>
+ </node>
+ <node id="5993" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᝩ"/>
+  <tag k="group_name" v="tagbanwa"/>
+ </node>
+ <node id="5994" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᝪ"/>
+  <tag k="group_name" v="tagbanwa"/>
+ </node>
+ <node id="5995" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᝫ"/>
+  <tag k="group_name" v="tagbanwa"/>
+ </node>
+ <node id="5996" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᝬ"/>
+  <tag k="group_name" v="tagbanwa"/>
+ </node>
+ <node id="5998" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᝮ"/>
+  <tag k="group_name" v="tagbanwa"/>
+ </node>
+ <node id="5999" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᝯ"/>
+  <tag k="group_name" v="tagbanwa"/>
+ </node>
+ <node id="6000" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᝰ"/>
+  <tag k="group_name" v="tagbanwa"/>
+ </node>
+ <node id="6002" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᝲ"/>
+  <tag k="group_name" v="tagbanwa"/>
+ </node>
+ <node id="6003" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᝳ"/>
+  <tag k="group_name" v="tagbanwa"/>
+ </node>
+</osm>

@@ -1,0 +1,259 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="unicode-range-generator">
+ <node id="12288" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="　"/>
+  <tag k="group_name" v="cjk-symbols-and-punctuation"/>
+ </node>
+ <node id="12289" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="、"/>
+  <tag k="group_name" v="cjk-symbols-and-punctuation"/>
+ </node>
+ <node id="12290" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="。"/>
+  <tag k="group_name" v="cjk-symbols-and-punctuation"/>
+ </node>
+ <node id="12291" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="〃"/>
+  <tag k="group_name" v="cjk-symbols-and-punctuation"/>
+ </node>
+ <node id="12292" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="〄"/>
+  <tag k="group_name" v="cjk-symbols-and-punctuation"/>
+ </node>
+ <node id="12293" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="々"/>
+  <tag k="group_name" v="cjk-symbols-and-punctuation"/>
+ </node>
+ <node id="12294" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="〆"/>
+  <tag k="group_name" v="cjk-symbols-and-punctuation"/>
+ </node>
+ <node id="12295" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="〇"/>
+  <tag k="group_name" v="cjk-symbols-and-punctuation"/>
+ </node>
+ <node id="12296" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="〈"/>
+  <tag k="group_name" v="cjk-symbols-and-punctuation"/>
+ </node>
+ <node id="12297" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="〉"/>
+  <tag k="group_name" v="cjk-symbols-and-punctuation"/>
+ </node>
+ <node id="12298" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="《"/>
+  <tag k="group_name" v="cjk-symbols-and-punctuation"/>
+ </node>
+ <node id="12299" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="》"/>
+  <tag k="group_name" v="cjk-symbols-and-punctuation"/>
+ </node>
+ <node id="12300" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="「"/>
+  <tag k="group_name" v="cjk-symbols-and-punctuation"/>
+ </node>
+ <node id="12301" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="」"/>
+  <tag k="group_name" v="cjk-symbols-and-punctuation"/>
+ </node>
+ <node id="12302" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="『"/>
+  <tag k="group_name" v="cjk-symbols-and-punctuation"/>
+ </node>
+ <node id="12303" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="』"/>
+  <tag k="group_name" v="cjk-symbols-and-punctuation"/>
+ </node>
+ <node id="12304" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="【"/>
+  <tag k="group_name" v="cjk-symbols-and-punctuation"/>
+ </node>
+ <node id="12305" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="】"/>
+  <tag k="group_name" v="cjk-symbols-and-punctuation"/>
+ </node>
+ <node id="12306" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="〒"/>
+  <tag k="group_name" v="cjk-symbols-and-punctuation"/>
+ </node>
+ <node id="12307" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="〓"/>
+  <tag k="group_name" v="cjk-symbols-and-punctuation"/>
+ </node>
+ <node id="12308" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="〔"/>
+  <tag k="group_name" v="cjk-symbols-and-punctuation"/>
+ </node>
+ <node id="12309" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="〕"/>
+  <tag k="group_name" v="cjk-symbols-and-punctuation"/>
+ </node>
+ <node id="12310" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="〖"/>
+  <tag k="group_name" v="cjk-symbols-and-punctuation"/>
+ </node>
+ <node id="12311" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="〗"/>
+  <tag k="group_name" v="cjk-symbols-and-punctuation"/>
+ </node>
+ <node id="12312" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="〘"/>
+  <tag k="group_name" v="cjk-symbols-and-punctuation"/>
+ </node>
+ <node id="12313" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="〙"/>
+  <tag k="group_name" v="cjk-symbols-and-punctuation"/>
+ </node>
+ <node id="12314" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="〚"/>
+  <tag k="group_name" v="cjk-symbols-and-punctuation"/>
+ </node>
+ <node id="12315" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="〛"/>
+  <tag k="group_name" v="cjk-symbols-and-punctuation"/>
+ </node>
+ <node id="12316" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="〜"/>
+  <tag k="group_name" v="cjk-symbols-and-punctuation"/>
+ </node>
+ <node id="12317" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="〝"/>
+  <tag k="group_name" v="cjk-symbols-and-punctuation"/>
+ </node>
+ <node id="12318" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="〞"/>
+  <tag k="group_name" v="cjk-symbols-and-punctuation"/>
+ </node>
+ <node id="12319" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="〟"/>
+  <tag k="group_name" v="cjk-symbols-and-punctuation"/>
+ </node>
+ <node id="12320" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="〠"/>
+  <tag k="group_name" v="cjk-symbols-and-punctuation"/>
+ </node>
+ <node id="12321" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="〡"/>
+  <tag k="group_name" v="cjk-symbols-and-punctuation"/>
+ </node>
+ <node id="12322" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="〢"/>
+  <tag k="group_name" v="cjk-symbols-and-punctuation"/>
+ </node>
+ <node id="12323" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="〣"/>
+  <tag k="group_name" v="cjk-symbols-and-punctuation"/>
+ </node>
+ <node id="12324" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="〤"/>
+  <tag k="group_name" v="cjk-symbols-and-punctuation"/>
+ </node>
+ <node id="12325" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="〥"/>
+  <tag k="group_name" v="cjk-symbols-and-punctuation"/>
+ </node>
+ <node id="12326" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="〦"/>
+  <tag k="group_name" v="cjk-symbols-and-punctuation"/>
+ </node>
+ <node id="12327" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="〧"/>
+  <tag k="group_name" v="cjk-symbols-and-punctuation"/>
+ </node>
+ <node id="12328" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="〨"/>
+  <tag k="group_name" v="cjk-symbols-and-punctuation"/>
+ </node>
+ <node id="12329" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="〩"/>
+  <tag k="group_name" v="cjk-symbols-and-punctuation"/>
+ </node>
+ <node id="12330" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="〪"/>
+  <tag k="group_name" v="cjk-symbols-and-punctuation"/>
+ </node>
+ <node id="12331" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="〫"/>
+  <tag k="group_name" v="cjk-symbols-and-punctuation"/>
+ </node>
+ <node id="12332" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="〬"/>
+  <tag k="group_name" v="cjk-symbols-and-punctuation"/>
+ </node>
+ <node id="12333" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="〭"/>
+  <tag k="group_name" v="cjk-symbols-and-punctuation"/>
+ </node>
+ <node id="12334" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="〮"/>
+  <tag k="group_name" v="cjk-symbols-and-punctuation"/>
+ </node>
+ <node id="12335" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="〯"/>
+  <tag k="group_name" v="cjk-symbols-and-punctuation"/>
+ </node>
+ <node id="12336" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="〰"/>
+  <tag k="group_name" v="cjk-symbols-and-punctuation"/>
+ </node>
+ <node id="12337" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="〱"/>
+  <tag k="group_name" v="cjk-symbols-and-punctuation"/>
+ </node>
+ <node id="12338" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="〲"/>
+  <tag k="group_name" v="cjk-symbols-and-punctuation"/>
+ </node>
+ <node id="12339" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="〳"/>
+  <tag k="group_name" v="cjk-symbols-and-punctuation"/>
+ </node>
+ <node id="12340" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="〴"/>
+  <tag k="group_name" v="cjk-symbols-and-punctuation"/>
+ </node>
+ <node id="12341" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="〵"/>
+  <tag k="group_name" v="cjk-symbols-and-punctuation"/>
+ </node>
+ <node id="12342" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="〶"/>
+  <tag k="group_name" v="cjk-symbols-and-punctuation"/>
+ </node>
+ <node id="12343" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="〷"/>
+  <tag k="group_name" v="cjk-symbols-and-punctuation"/>
+ </node>
+ <node id="12344" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="〸"/>
+  <tag k="group_name" v="cjk-symbols-and-punctuation"/>
+ </node>
+ <node id="12345" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="〹"/>
+  <tag k="group_name" v="cjk-symbols-and-punctuation"/>
+ </node>
+ <node id="12346" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="〺"/>
+  <tag k="group_name" v="cjk-symbols-and-punctuation"/>
+ </node>
+ <node id="12347" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="〻"/>
+  <tag k="group_name" v="cjk-symbols-and-punctuation"/>
+ </node>
+ <node id="12348" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="〼"/>
+  <tag k="group_name" v="cjk-symbols-and-punctuation"/>
+ </node>
+ <node id="12349" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="〽"/>
+  <tag k="group_name" v="cjk-symbols-and-punctuation"/>
+ </node>
+ <node id="12350" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="〾"/>
+  <tag k="group_name" v="cjk-symbols-and-punctuation"/>
+ </node>
+ <node id="12351" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="〿"/>
+  <tag k="group_name" v="cjk-symbols-and-punctuation"/>
+ </node>
+</osm>

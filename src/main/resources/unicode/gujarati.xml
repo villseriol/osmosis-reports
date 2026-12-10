@@ -1,0 +1,367 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="unicode-range-generator">
+ <node id="2689" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ઁ"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2690" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ં"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2691" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ઃ"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2693" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="અ"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2694" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="આ"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2695" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ઇ"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2696" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ઈ"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2697" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ઉ"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2698" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ઊ"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2699" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ઋ"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2700" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ઌ"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2701" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ઍ"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2703" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="એ"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2704" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ઐ"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2705" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ઑ"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2707" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ઓ"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2708" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ઔ"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2709" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ક"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2710" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ખ"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2711" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ગ"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2712" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ઘ"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2713" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ઙ"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2714" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ચ"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2715" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="છ"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2716" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="જ"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2717" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ઝ"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2718" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ઞ"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2719" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ટ"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2720" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ઠ"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2721" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ડ"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2722" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ઢ"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2723" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ણ"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2724" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ત"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2725" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="થ"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2726" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="દ"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2727" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ધ"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2728" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ન"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2730" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="પ"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2731" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ફ"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2732" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="બ"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2733" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ભ"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2734" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="મ"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2735" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ય"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2736" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ર"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2738" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="લ"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2739" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ળ"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2741" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="વ"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2742" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="શ"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2743" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ષ"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2744" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="સ"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2745" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="હ"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2748" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="઼"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2749" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ઽ"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2750" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ા"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2751" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="િ"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2752" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ી"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2753" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ુ"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2754" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ૂ"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2755" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ૃ"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2756" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ૄ"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2757" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ૅ"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2759" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ે"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2760" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ૈ"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2761" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ૉ"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2763" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ો"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2764" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ૌ"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2765" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="્"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2768" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ૐ"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2784" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ૠ"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2785" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ૡ"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2786" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ૢ"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2787" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ૣ"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2790" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="૦"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2791" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="૧"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2792" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="૨"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2793" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="૩"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2794" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="૪"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2795" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="૫"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2796" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="૬"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2797" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="૭"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2798" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="૮"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2799" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="૯"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2800" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="૰"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2801" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="૱"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2809" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ૹ"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2810" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ૺ"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2811" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ૻ"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2812" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ૼ"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2813" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="૽"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2814" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="૾"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+ <node id="2815" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="૿"/>
+  <tag k="group_name" v="gujarati"/>
+ </node>
+</osm>

@@ -1,0 +1,387 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="unicode-range-generator">
+ <node id="12448" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="゠"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12449" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ァ"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12450" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ア"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12451" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ィ"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12452" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="イ"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12453" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ゥ"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12454" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ウ"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12455" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ェ"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12456" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="エ"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12457" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ォ"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12458" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="オ"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12459" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="カ"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12460" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ガ"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12461" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="キ"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12462" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ギ"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12463" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ク"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12464" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="グ"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12465" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ケ"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12466" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ゲ"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12467" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="コ"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12468" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ゴ"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12469" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="サ"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12470" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ザ"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12471" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="シ"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12472" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ジ"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12473" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ス"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12474" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ズ"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12475" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="セ"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12476" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ゼ"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12477" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ソ"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12478" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ゾ"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12479" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="タ"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12480" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ダ"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12481" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="チ"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12482" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ヂ"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12483" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ッ"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12484" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ツ"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12485" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ヅ"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12486" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="テ"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12487" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="デ"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12488" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ト"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12489" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ド"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12490" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ナ"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12491" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ニ"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12492" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ヌ"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12493" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ネ"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12494" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ノ"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12495" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ハ"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12496" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="バ"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12497" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="パ"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12498" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ヒ"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12499" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ビ"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12500" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ピ"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12501" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="フ"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12502" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ブ"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12503" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="プ"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12504" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ヘ"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12505" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ベ"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12506" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ペ"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12507" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ホ"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12508" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ボ"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12509" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ポ"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12510" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="マ"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12511" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ミ"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12512" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ム"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12513" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="メ"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12514" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="モ"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12515" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ャ"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12516" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ヤ"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12517" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ュ"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12518" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ユ"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12519" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ョ"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12520" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ヨ"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12521" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ラ"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12522" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="リ"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12523" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ル"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12524" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="レ"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12525" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ロ"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12526" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ヮ"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12527" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ワ"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12528" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ヰ"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12529" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ヱ"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12530" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ヲ"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12531" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ン"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12532" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ヴ"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12533" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ヵ"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12534" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ヶ"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12535" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ヷ"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12536" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ヸ"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12537" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ヹ"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12538" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ヺ"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12539" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="・"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12540" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ー"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12541" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ヽ"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12542" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ヾ"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+ <node id="12543" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ヿ"/>
+  <tag k="group_name" v="katakana"/>
+ </node>
+</osm>

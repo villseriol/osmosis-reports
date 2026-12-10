@@ -1,0 +1,1027 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="unicode-range-generator">
+ <node id="13056" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㌀"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13057" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㌁"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13058" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㌂"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13059" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㌃"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13060" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㌄"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13061" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㌅"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13062" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㌆"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13063" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㌇"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13064" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㌈"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13065" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㌉"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13066" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㌊"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13067" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㌋"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13068" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㌌"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13069" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㌍"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13070" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㌎"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13071" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㌏"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13072" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㌐"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13073" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㌑"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13074" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㌒"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13075" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㌓"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13076" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㌔"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13077" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㌕"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13078" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㌖"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13079" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㌗"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13080" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㌘"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13081" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㌙"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13082" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㌚"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13083" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㌛"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13084" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㌜"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13085" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㌝"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13086" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㌞"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13087" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㌟"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13088" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㌠"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13089" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㌡"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13090" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㌢"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13091" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㌣"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13092" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㌤"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13093" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㌥"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13094" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㌦"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13095" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㌧"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13096" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㌨"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13097" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㌩"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13098" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㌪"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13099" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㌫"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13100" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㌬"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13101" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㌭"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13102" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㌮"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13103" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㌯"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13104" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㌰"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13105" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㌱"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13106" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㌲"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13107" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㌳"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13108" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㌴"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13109" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㌵"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13110" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㌶"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13111" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㌷"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13112" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㌸"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13113" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㌹"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13114" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㌺"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13115" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㌻"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13116" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㌼"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13117" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㌽"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13118" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㌾"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13119" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㌿"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13120" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㍀"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13121" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㍁"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13122" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㍂"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13123" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㍃"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13124" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㍄"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13125" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㍅"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13126" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㍆"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13127" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㍇"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13128" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㍈"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13129" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㍉"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13130" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㍊"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13131" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㍋"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13132" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㍌"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13133" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㍍"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13134" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㍎"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13135" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㍏"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13136" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㍐"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13137" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㍑"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13138" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㍒"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13139" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㍓"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13140" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㍔"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13141" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㍕"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13142" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㍖"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13143" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㍗"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13144" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㍘"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13145" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㍙"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13146" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㍚"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13147" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㍛"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13148" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㍜"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13149" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㍝"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13150" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㍞"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13151" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㍟"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13152" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㍠"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13153" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㍡"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13154" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㍢"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13155" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㍣"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13156" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㍤"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13157" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㍥"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13158" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㍦"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13159" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㍧"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13160" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㍨"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13161" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㍩"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13162" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㍪"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13163" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㍫"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13164" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㍬"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13165" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㍭"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13166" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㍮"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13167" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㍯"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13168" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㍰"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13169" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㍱"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13170" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㍲"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13171" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㍳"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13172" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㍴"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13173" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㍵"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13174" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㍶"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13175" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㍷"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13176" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㍸"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13177" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㍹"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13178" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㍺"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13179" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㍻"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13180" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㍼"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13181" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㍽"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13182" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㍾"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13183" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㍿"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13184" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㎀"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13185" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㎁"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13186" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㎂"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13187" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㎃"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13188" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㎄"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13189" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㎅"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13190" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㎆"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13191" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㎇"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13192" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㎈"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13193" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㎉"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13194" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㎊"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13195" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㎋"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13196" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㎌"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13197" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㎍"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13198" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㎎"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13199" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㎏"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13200" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㎐"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13201" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㎑"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13202" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㎒"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13203" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㎓"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13204" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㎔"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13205" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㎕"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13206" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㎖"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13207" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㎗"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13208" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㎘"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13209" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㎙"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13210" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㎚"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13211" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㎛"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13212" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㎜"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13213" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㎝"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13214" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㎞"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13215" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㎟"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13216" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㎠"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13217" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㎡"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13218" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㎢"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13219" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㎣"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13220" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㎤"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13221" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㎥"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13222" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㎦"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13223" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㎧"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13224" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㎨"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13225" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㎩"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13226" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㎪"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13227" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㎫"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13228" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㎬"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13229" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㎭"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13230" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㎮"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13231" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㎯"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13232" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㎰"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13233" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㎱"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13234" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㎲"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13235" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㎳"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13236" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㎴"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13237" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㎵"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13238" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㎶"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13239" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㎷"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13240" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㎸"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13241" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㎹"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13242" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㎺"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13243" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㎻"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13244" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㎼"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13245" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㎽"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13246" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㎾"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13247" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㎿"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13248" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㏀"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13249" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㏁"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13250" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㏂"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13251" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㏃"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13252" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㏄"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13253" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㏅"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13254" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㏆"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13255" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㏇"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13256" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㏈"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13257" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㏉"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13258" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㏊"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13259" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㏋"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13260" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㏌"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13261" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㏍"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13262" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㏎"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13263" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㏏"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13264" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㏐"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13265" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㏑"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13266" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㏒"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13267" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㏓"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13268" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㏔"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13269" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㏕"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13270" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㏖"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13271" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㏗"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13272" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㏘"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13273" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㏙"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13274" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㏚"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13275" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㏛"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13276" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㏜"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13277" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㏝"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13278" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㏞"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13279" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㏟"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13280" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㏠"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13281" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㏡"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13282" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㏢"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13283" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㏣"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13284" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㏤"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13285" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㏥"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13286" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㏦"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13287" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㏧"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13288" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㏨"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13289" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㏩"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13290" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㏪"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13291" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㏫"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13292" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㏬"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13293" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㏭"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13294" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㏮"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13295" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㏯"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13296" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㏰"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13297" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㏱"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13298" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㏲"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13299" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㏳"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13300" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㏴"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13301" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㏵"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13302" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㏶"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13303" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㏷"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13304" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㏸"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13305" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㏹"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13306" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㏺"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13307" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㏻"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13308" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㏼"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13309" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㏽"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13310" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㏾"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+ <node id="13311" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="㏿"/>
+  <tag k="group_name" v="cjk-compatibility"/>
+ </node>
+</osm>

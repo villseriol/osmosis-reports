@@ -1,0 +1,367 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="unicode-range-generator">
+ <node id="2817" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ଁ"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2818" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ଂ"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2819" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ଃ"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2821" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ଅ"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2822" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ଆ"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2823" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ଇ"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2824" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ଈ"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2825" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ଉ"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2826" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ଊ"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2827" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ଋ"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2828" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ଌ"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2831" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ଏ"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2832" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ଐ"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2835" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ଓ"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2836" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ଔ"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2837" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="କ"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2838" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ଖ"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2839" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ଗ"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2840" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ଘ"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2841" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ଙ"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2842" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ଚ"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2843" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ଛ"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2844" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ଜ"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2845" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ଝ"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2846" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ଞ"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2847" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ଟ"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2848" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ଠ"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2849" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ଡ"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2850" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ଢ"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2851" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ଣ"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2852" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ତ"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2853" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ଥ"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2854" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ଦ"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2855" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ଧ"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2856" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ନ"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2858" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ପ"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2859" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ଫ"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2860" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ବ"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2861" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ଭ"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2862" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ମ"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2863" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ଯ"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2864" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ର"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2866" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ଲ"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2867" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ଳ"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2869" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ଵ"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2870" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ଶ"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2871" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ଷ"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2872" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ସ"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2873" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ହ"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2876" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="଼"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2877" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ଽ"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2878" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ା"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2879" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ି"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2880" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ୀ"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2881" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ୁ"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2882" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ୂ"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2883" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ୃ"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2884" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ୄ"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2887" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="େ"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2888" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ୈ"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2891" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ୋ"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2892" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ୌ"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2893" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="୍"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2901" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="୕"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2902" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ୖ"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2903" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ୗ"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2908" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ଡ଼"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2909" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ଢ଼"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2911" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ୟ"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2912" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ୠ"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2913" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ୡ"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2914" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ୢ"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2915" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ୣ"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2918" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="୦"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2919" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="୧"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2920" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="୨"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2921" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="୩"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2922" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="୪"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2923" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="୫"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2924" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="୬"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2925" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="୭"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2926" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="୮"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2927" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="୯"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2928" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="୰"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2929" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ୱ"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2930" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="୲"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2931" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="୳"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2932" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="୴"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2933" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="୵"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2934" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="୶"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+ <node id="2935" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="୷"/>
+  <tag k="group_name" v="oriya"/>
+ </node>
+</osm>

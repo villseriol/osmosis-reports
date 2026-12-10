@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="unicode-range-generator">
+ <node id="66176" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐊀"/>
+  <tag k="group_name" v="lycian"/>
+ </node>
+ <node id="66177" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐊁"/>
+  <tag k="group_name" v="lycian"/>
+ </node>
+ <node id="66178" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐊂"/>
+  <tag k="group_name" v="lycian"/>
+ </node>
+ <node id="66179" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐊃"/>
+  <tag k="group_name" v="lycian"/>
+ </node>
+ <node id="66180" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐊄"/>
+  <tag k="group_name" v="lycian"/>
+ </node>
+ <node id="66181" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐊅"/>
+  <tag k="group_name" v="lycian"/>
+ </node>
+ <node id="66182" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐊆"/>
+  <tag k="group_name" v="lycian"/>
+ </node>
+ <node id="66183" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐊇"/>
+  <tag k="group_name" v="lycian"/>
+ </node>
+ <node id="66184" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐊈"/>
+  <tag k="group_name" v="lycian"/>
+ </node>
+ <node id="66185" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐊉"/>
+  <tag k="group_name" v="lycian"/>
+ </node>
+ <node id="66186" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐊊"/>
+  <tag k="group_name" v="lycian"/>
+ </node>
+ <node id="66187" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐊋"/>
+  <tag k="group_name" v="lycian"/>
+ </node>
+ <node id="66188" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐊌"/>
+  <tag k="group_name" v="lycian"/>
+ </node>
+ <node id="66189" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐊍"/>
+  <tag k="group_name" v="lycian"/>
+ </node>
+ <node id="66190" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐊎"/>
+  <tag k="group_name" v="lycian"/>
+ </node>
+ <node id="66191" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐊏"/>
+  <tag k="group_name" v="lycian"/>
+ </node>
+ <node id="66192" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐊐"/>
+  <tag k="group_name" v="lycian"/>
+ </node>
+ <node id="66193" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐊑"/>
+  <tag k="group_name" v="lycian"/>
+ </node>
+ <node id="66194" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐊒"/>
+  <tag k="group_name" v="lycian"/>
+ </node>
+ <node id="66195" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐊓"/>
+  <tag k="group_name" v="lycian"/>
+ </node>
+ <node id="66196" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐊔"/>
+  <tag k="group_name" v="lycian"/>
+ </node>
+ <node id="66197" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐊕"/>
+  <tag k="group_name" v="lycian"/>
+ </node>
+ <node id="66198" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐊖"/>
+  <tag k="group_name" v="lycian"/>
+ </node>
+ <node id="66199" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐊗"/>
+  <tag k="group_name" v="lycian"/>
+ </node>
+ <node id="66200" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐊘"/>
+  <tag k="group_name" v="lycian"/>
+ </node>
+ <node id="66201" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐊙"/>
+  <tag k="group_name" v="lycian"/>
+ </node>
+ <node id="66202" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐊚"/>
+  <tag k="group_name" v="lycian"/>
+ </node>
+ <node id="66203" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐊛"/>
+  <tag k="group_name" v="lycian"/>
+ </node>
+ <node id="66204" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐊜"/>
+  <tag k="group_name" v="lycian"/>
+ </node>
+</osm>

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="unicode-range-generator">
+ <node id="65056" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="︠"/>
+  <tag k="group_name" v="combining-half-marks"/>
+ </node>
+ <node id="65057" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="︡"/>
+  <tag k="group_name" v="combining-half-marks"/>
+ </node>
+ <node id="65058" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="︢"/>
+  <tag k="group_name" v="combining-half-marks"/>
+ </node>
+ <node id="65059" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="︣"/>
+  <tag k="group_name" v="combining-half-marks"/>
+ </node>
+ <node id="65060" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="︤"/>
+  <tag k="group_name" v="combining-half-marks"/>
+ </node>
+ <node id="65061" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="︥"/>
+  <tag k="group_name" v="combining-half-marks"/>
+ </node>
+ <node id="65062" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="︦"/>
+  <tag k="group_name" v="combining-half-marks"/>
+ </node>
+ <node id="65063" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="︧"/>
+  <tag k="group_name" v="combining-half-marks"/>
+ </node>
+ <node id="65064" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="︨"/>
+  <tag k="group_name" v="combining-half-marks"/>
+ </node>
+ <node id="65065" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="︩"/>
+  <tag k="group_name" v="combining-half-marks"/>
+ </node>
+ <node id="65066" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="︪"/>
+  <tag k="group_name" v="combining-half-marks"/>
+ </node>
+ <node id="65067" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="︫"/>
+  <tag k="group_name" v="combining-half-marks"/>
+ </node>
+ <node id="65068" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="︬"/>
+  <tag k="group_name" v="combining-half-marks"/>
+ </node>
+ <node id="65069" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="︭"/>
+  <tag k="group_name" v="combining-half-marks"/>
+ </node>
+ <node id="65070" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="︮"/>
+  <tag k="group_name" v="combining-half-marks"/>
+ </node>
+ <node id="65071" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="︯"/>
+  <tag k="group_name" v="combining-half-marks"/>
+ </node>
+</osm>

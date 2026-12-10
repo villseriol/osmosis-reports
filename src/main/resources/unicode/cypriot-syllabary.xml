@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="unicode-range-generator">
+ <node id="67584" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐠀"/>
+  <tag k="group_name" v="cypriot-syllabary"/>
+ </node>
+ <node id="67585" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐠁"/>
+  <tag k="group_name" v="cypriot-syllabary"/>
+ </node>
+ <node id="67586" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐠂"/>
+  <tag k="group_name" v="cypriot-syllabary"/>
+ </node>
+ <node id="67587" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐠃"/>
+  <tag k="group_name" v="cypriot-syllabary"/>
+ </node>
+ <node id="67588" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐠄"/>
+  <tag k="group_name" v="cypriot-syllabary"/>
+ </node>
+ <node id="67589" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐠅"/>
+  <tag k="group_name" v="cypriot-syllabary"/>
+ </node>
+ <node id="67592" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐠈"/>
+  <tag k="group_name" v="cypriot-syllabary"/>
+ </node>
+ <node id="67594" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐠊"/>
+  <tag k="group_name" v="cypriot-syllabary"/>
+ </node>
+ <node id="67595" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐠋"/>
+  <tag k="group_name" v="cypriot-syllabary"/>
+ </node>
+ <node id="67596" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐠌"/>
+  <tag k="group_name" v="cypriot-syllabary"/>
+ </node>
+ <node id="67597" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐠍"/>
+  <tag k="group_name" v="cypriot-syllabary"/>
+ </node>
+ <node id="67598" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐠎"/>
+  <tag k="group_name" v="cypriot-syllabary"/>
+ </node>
+ <node id="67599" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐠏"/>
+  <tag k="group_name" v="cypriot-syllabary"/>
+ </node>
+ <node id="67600" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐠐"/>
+  <tag k="group_name" v="cypriot-syllabary"/>
+ </node>
+ <node id="67601" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐠑"/>
+  <tag k="group_name" v="cypriot-syllabary"/>
+ </node>
+ <node id="67602" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐠒"/>
+  <tag k="group_name" v="cypriot-syllabary"/>
+ </node>
+ <node id="67603" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐠓"/>
+  <tag k="group_name" v="cypriot-syllabary"/>
+ </node>
+ <node id="67604" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐠔"/>
+  <tag k="group_name" v="cypriot-syllabary"/>
+ </node>
+ <node id="67605" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐠕"/>
+  <tag k="group_name" v="cypriot-syllabary"/>
+ </node>
+ <node id="67606" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐠖"/>
+  <tag k="group_name" v="cypriot-syllabary"/>
+ </node>
+ <node id="67607" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐠗"/>
+  <tag k="group_name" v="cypriot-syllabary"/>
+ </node>
+ <node id="67608" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐠘"/>
+  <tag k="group_name" v="cypriot-syllabary"/>
+ </node>
+ <node id="67609" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐠙"/>
+  <tag k="group_name" v="cypriot-syllabary"/>
+ </node>
+ <node id="67610" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐠚"/>
+  <tag k="group_name" v="cypriot-syllabary"/>
+ </node>
+ <node id="67611" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐠛"/>
+  <tag k="group_name" v="cypriot-syllabary"/>
+ </node>
+ <node id="67612" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐠜"/>
+  <tag k="group_name" v="cypriot-syllabary"/>
+ </node>
+ <node id="67613" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐠝"/>
+  <tag k="group_name" v="cypriot-syllabary"/>
+ </node>
+ <node id="67614" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐠞"/>
+  <tag k="group_name" v="cypriot-syllabary"/>
+ </node>
+ <node id="67615" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐠟"/>
+  <tag k="group_name" v="cypriot-syllabary"/>
+ </node>
+ <node id="67616" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐠠"/>
+  <tag k="group_name" v="cypriot-syllabary"/>
+ </node>
+ <node id="67617" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐠡"/>
+  <tag k="group_name" v="cypriot-syllabary"/>
+ </node>
+ <node id="67618" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐠢"/>
+  <tag k="group_name" v="cypriot-syllabary"/>
+ </node>
+ <node id="67619" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐠣"/>
+  <tag k="group_name" v="cypriot-syllabary"/>
+ </node>
+ <node id="67620" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐠤"/>
+  <tag k="group_name" v="cypriot-syllabary"/>
+ </node>
+ <node id="67621" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐠥"/>
+  <tag k="group_name" v="cypriot-syllabary"/>
+ </node>
+ <node id="67622" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐠦"/>
+  <tag k="group_name" v="cypriot-syllabary"/>
+ </node>
+ <node id="67623" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐠧"/>
+  <tag k="group_name" v="cypriot-syllabary"/>
+ </node>
+ <node id="67624" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐠨"/>
+  <tag k="group_name" v="cypriot-syllabary"/>
+ </node>
+ <node id="67625" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐠩"/>
+  <tag k="group_name" v="cypriot-syllabary"/>
+ </node>
+ <node id="67626" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐠪"/>
+  <tag k="group_name" v="cypriot-syllabary"/>
+ </node>
+ <node id="67627" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐠫"/>
+  <tag k="group_name" v="cypriot-syllabary"/>
+ </node>
+ <node id="67628" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐠬"/>
+  <tag k="group_name" v="cypriot-syllabary"/>
+ </node>
+ <node id="67629" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐠭"/>
+  <tag k="group_name" v="cypriot-syllabary"/>
+ </node>
+ <node id="67630" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐠮"/>
+  <tag k="group_name" v="cypriot-syllabary"/>
+ </node>
+ <node id="67631" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐠯"/>
+  <tag k="group_name" v="cypriot-syllabary"/>
+ </node>
+ <node id="67632" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐠰"/>
+  <tag k="group_name" v="cypriot-syllabary"/>
+ </node>
+ <node id="67633" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐠱"/>
+  <tag k="group_name" v="cypriot-syllabary"/>
+ </node>
+ <node id="67634" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐠲"/>
+  <tag k="group_name" v="cypriot-syllabary"/>
+ </node>
+ <node id="67635" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐠳"/>
+  <tag k="group_name" v="cypriot-syllabary"/>
+ </node>
+ <node id="67636" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐠴"/>
+  <tag k="group_name" v="cypriot-syllabary"/>
+ </node>
+ <node id="67637" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐠵"/>
+  <tag k="group_name" v="cypriot-syllabary"/>
+ </node>
+ <node id="67639" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐠷"/>
+  <tag k="group_name" v="cypriot-syllabary"/>
+ </node>
+ <node id="67640" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐠸"/>
+  <tag k="group_name" v="cypriot-syllabary"/>
+ </node>
+ <node id="67644" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐠼"/>
+  <tag k="group_name" v="cypriot-syllabary"/>
+ </node>
+ <node id="67647" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="𐠿"/>
+  <tag k="group_name" v="cypriot-syllabary"/>
+ </node>
+</osm>

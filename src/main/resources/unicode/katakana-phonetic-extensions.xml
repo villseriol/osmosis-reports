@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="unicode-range-generator">
+ <node id="12784" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ㇰ"/>
+  <tag k="group_name" v="katakana-phonetic-extensions"/>
+ </node>
+ <node id="12785" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ㇱ"/>
+  <tag k="group_name" v="katakana-phonetic-extensions"/>
+ </node>
+ <node id="12786" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ㇲ"/>
+  <tag k="group_name" v="katakana-phonetic-extensions"/>
+ </node>
+ <node id="12787" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ㇳ"/>
+  <tag k="group_name" v="katakana-phonetic-extensions"/>
+ </node>
+ <node id="12788" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ㇴ"/>
+  <tag k="group_name" v="katakana-phonetic-extensions"/>
+ </node>
+ <node id="12789" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ㇵ"/>
+  <tag k="group_name" v="katakana-phonetic-extensions"/>
+ </node>
+ <node id="12790" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ㇶ"/>
+  <tag k="group_name" v="katakana-phonetic-extensions"/>
+ </node>
+ <node id="12791" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ㇷ"/>
+  <tag k="group_name" v="katakana-phonetic-extensions"/>
+ </node>
+ <node id="12792" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ㇸ"/>
+  <tag k="group_name" v="katakana-phonetic-extensions"/>
+ </node>
+ <node id="12793" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ㇹ"/>
+  <tag k="group_name" v="katakana-phonetic-extensions"/>
+ </node>
+ <node id="12794" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ㇺ"/>
+  <tag k="group_name" v="katakana-phonetic-extensions"/>
+ </node>
+ <node id="12795" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ㇻ"/>
+  <tag k="group_name" v="katakana-phonetic-extensions"/>
+ </node>
+ <node id="12796" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ㇼ"/>
+  <tag k="group_name" v="katakana-phonetic-extensions"/>
+ </node>
+ <node id="12797" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ㇽ"/>
+  <tag k="group_name" v="katakana-phonetic-extensions"/>
+ </node>
+ <node id="12798" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ㇾ"/>
+  <tag k="group_name" v="katakana-phonetic-extensions"/>
+ </node>
+ <node id="12799" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ㇿ"/>
+  <tag k="group_name" v="katakana-phonetic-extensions"/>
+ </node>
+</osm>

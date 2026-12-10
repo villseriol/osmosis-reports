@@ -1,0 +1,543 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="unicode-range-generator">
+ <node id="880" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Ͱ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="881" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ͱ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="882" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Ͳ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="883" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ͳ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="884" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ʹ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="885" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="͵"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="886" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Ͷ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="887" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ͷ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="890" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ͺ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="891" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ͻ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="892" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ͼ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="893" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ͽ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="894" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v=";"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="895" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Ϳ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="900" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="΄"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="901" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="΅"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="902" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Ά"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="903" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="·"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="904" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Έ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="905" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Ή"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="906" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Ί"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="908" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Ό"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="910" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Ύ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="911" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Ώ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="912" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ΐ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="913" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Α"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="914" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Β"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="915" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Γ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="916" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Δ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="917" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Ε"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="918" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Ζ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="919" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Η"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="920" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Θ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="921" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Ι"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="922" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Κ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="923" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Λ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="924" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Μ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="925" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Ν"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="926" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Ξ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="927" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Ο"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="928" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Π"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="929" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Ρ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="931" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Σ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="932" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Τ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="933" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Υ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="934" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Φ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="935" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Χ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="936" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Ψ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="937" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Ω"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="938" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Ϊ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="939" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Ϋ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="940" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ά"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="941" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="έ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="942" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ή"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="943" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ί"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="944" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ΰ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="945" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="α"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="946" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="β"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="947" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="γ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="948" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="δ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="949" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ε"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="950" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ζ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="951" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="η"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="952" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="θ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="953" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ι"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="954" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="κ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="955" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="λ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="956" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="μ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="957" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ν"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="958" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ξ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="959" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ο"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="960" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="π"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="961" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ρ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="962" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ς"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="963" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="σ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="964" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="τ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="965" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="υ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="966" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="φ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="967" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="χ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="968" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ψ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="969" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ω"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="970" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ϊ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="971" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ϋ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="972" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ό"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="973" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ύ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="974" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ώ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="975" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Ϗ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="976" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ϐ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="977" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ϑ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="978" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ϒ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="979" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ϓ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="980" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ϔ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="981" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ϕ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="982" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ϖ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="983" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ϗ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="984" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Ϙ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="985" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ϙ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="986" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Ϛ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="987" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ϛ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="988" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Ϝ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="989" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ϝ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="990" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Ϟ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="991" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ϟ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="992" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Ϡ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="993" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ϡ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="994" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Ϣ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="995" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ϣ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="996" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Ϥ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="997" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ϥ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="998" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Ϧ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="999" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ϧ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="1000" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Ϩ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="1001" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ϩ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="1002" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Ϫ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="1003" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ϫ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="1004" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Ϭ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="1005" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ϭ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="1006" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Ϯ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="1007" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ϯ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="1008" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ϰ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="1009" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ϱ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="1010" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ϲ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="1011" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ϳ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="1012" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ϴ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="1013" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ϵ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="1014" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="϶"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="1015" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Ϸ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="1016" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ϸ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="1017" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Ϲ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="1018" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Ϻ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="1019" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ϻ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="1020" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ϼ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="1021" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Ͻ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="1022" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Ͼ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+ <node id="1023" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="Ͽ"/>
+  <tag k="group_name" v="greek-and-coptic"/>
+ </node>
+</osm>

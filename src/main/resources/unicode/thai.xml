@@ -1,0 +1,351 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="unicode-range-generator">
+ <node id="3585" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ก"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3586" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ข"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3587" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ฃ"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3588" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ค"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3589" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ฅ"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3590" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ฆ"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3591" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ง"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3592" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="จ"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3593" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ฉ"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3594" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ช"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3595" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ซ"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3596" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ฌ"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3597" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ญ"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3598" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ฎ"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3599" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ฏ"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3600" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ฐ"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3601" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ฑ"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3602" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ฒ"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3603" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ณ"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3604" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ด"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3605" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ต"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3606" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ถ"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3607" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ท"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3608" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ธ"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3609" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="น"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3610" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="บ"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3611" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ป"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3612" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ผ"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3613" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ฝ"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3614" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="พ"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3615" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ฟ"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3616" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ภ"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3617" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ม"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3618" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ย"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3619" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ร"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3620" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ฤ"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3621" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ล"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3622" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ฦ"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3623" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ว"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3624" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ศ"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3625" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ษ"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3626" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ส"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3627" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ห"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3628" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ฬ"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3629" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="อ"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3630" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ฮ"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3631" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ฯ"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3632" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ะ"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3633" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ั"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3634" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="า"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3635" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ำ"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3636" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ิ"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3637" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ี"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3638" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ึ"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3639" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ื"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3640" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ุ"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3641" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ู"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3642" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ฺ"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3647" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="฿"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3648" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="เ"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3649" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="แ"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3650" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="โ"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3651" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ใ"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3652" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ไ"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3653" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ๅ"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3654" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ๆ"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3655" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="็"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3656" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="่"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3657" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="้"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3658" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="๊"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3659" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="๋"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3660" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="์"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3661" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ํ"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3662" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="๎"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3663" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="๏"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3664" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="๐"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3665" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="๑"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3666" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="๒"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3667" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="๓"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3668" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="๔"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3669" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="๕"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3670" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="๖"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3671" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="๗"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3672" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="๘"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3673" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="๙"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3674" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="๚"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+ <node id="3675" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="๛"/>
+  <tag k="group_name" v="thai"/>
+ </node>
+</osm>

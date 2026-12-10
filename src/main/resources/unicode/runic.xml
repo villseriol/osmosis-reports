@@ -1,0 +1,359 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="unicode-range-generator">
+ <node id="5792" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᚠ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5793" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᚡ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5794" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᚢ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5795" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᚣ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5796" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᚤ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5797" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᚥ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5798" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᚦ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5799" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᚧ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5800" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᚨ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5801" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᚩ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5802" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᚪ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5803" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᚫ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5804" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᚬ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5805" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᚭ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5806" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᚮ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5807" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᚯ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5808" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᚰ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5809" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᚱ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5810" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᚲ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5811" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᚳ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5812" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᚴ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5813" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᚵ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5814" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᚶ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5815" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᚷ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5816" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᚸ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5817" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᚹ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5818" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᚺ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5819" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᚻ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5820" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᚼ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5821" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᚽ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5822" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᚾ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5823" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᚿ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5824" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᛀ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5825" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᛁ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5826" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᛂ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5827" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᛃ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5828" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᛄ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5829" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᛅ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5830" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᛆ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5831" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᛇ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5832" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᛈ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5833" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᛉ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5834" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᛊ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5835" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᛋ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5836" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᛌ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5837" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᛍ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5838" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᛎ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5839" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᛏ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5840" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᛐ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5841" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᛑ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5842" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᛒ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5843" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᛓ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5844" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᛔ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5845" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᛕ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5846" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᛖ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5847" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᛗ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5848" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᛘ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5849" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᛙ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5850" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᛚ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5851" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᛛ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5852" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᛜ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5853" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᛝ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5854" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᛞ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5855" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᛟ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5856" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᛠ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5857" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᛡ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5858" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᛢ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5859" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᛣ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5860" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᛤ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5861" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᛥ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5862" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᛦ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5863" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᛧ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5864" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᛨ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5865" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᛩ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5866" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᛪ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5867" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="᛫"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5868" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="᛬"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5869" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="᛭"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5870" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᛮ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5871" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᛯ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5872" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᛰ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5873" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᛱ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5874" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᛲ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5875" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᛳ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5876" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᛴ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5877" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᛵ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5878" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᛶ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5879" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᛷ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+ <node id="5880" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ᛸ"/>
+  <tag k="group_name" v="runic"/>
+ </node>
+</osm>

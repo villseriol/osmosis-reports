@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="unicode-range-generator">
+ <node id="64256" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ﬀ"/>
+  <tag k="group_name" v="alphabetic-presentation-forms"/>
+ </node>
+ <node id="64257" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ﬁ"/>
+  <tag k="group_name" v="alphabetic-presentation-forms"/>
+ </node>
+ <node id="64258" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ﬂ"/>
+  <tag k="group_name" v="alphabetic-presentation-forms"/>
+ </node>
+ <node id="64259" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ﬃ"/>
+  <tag k="group_name" v="alphabetic-presentation-forms"/>
+ </node>
+ <node id="64260" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ﬄ"/>
+  <tag k="group_name" v="alphabetic-presentation-forms"/>
+ </node>
+ <node id="64261" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ﬅ"/>
+  <tag k="group_name" v="alphabetic-presentation-forms"/>
+ </node>
+ <node id="64262" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ﬆ"/>
+  <tag k="group_name" v="alphabetic-presentation-forms"/>
+ </node>
+ <node id="64275" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ﬓ"/>
+  <tag k="group_name" v="alphabetic-presentation-forms"/>
+ </node>
+ <node id="64276" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ﬔ"/>
+  <tag k="group_name" v="alphabetic-presentation-forms"/>
+ </node>
+ <node id="64277" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ﬕ"/>
+  <tag k="group_name" v="alphabetic-presentation-forms"/>
+ </node>
+ <node id="64278" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ﬖ"/>
+  <tag k="group_name" v="alphabetic-presentation-forms"/>
+ </node>
+ <node id="64279" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ﬗ"/>
+  <tag k="group_name" v="alphabetic-presentation-forms"/>
+ </node>
+ <node id="64285" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="יִ"/>
+  <tag k="group_name" v="alphabetic-presentation-forms"/>
+ </node>
+ <node id="64286" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ﬞ"/>
+  <tag k="group_name" v="alphabetic-presentation-forms"/>
+ </node>
+ <node id="64287" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ײַ"/>
+  <tag k="group_name" v="alphabetic-presentation-forms"/>
+ </node>
+ <node id="64288" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ﬠ"/>
+  <tag k="group_name" v="alphabetic-presentation-forms"/>
+ </node>
+ <node id="64289" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ﬡ"/>
+  <tag k="group_name" v="alphabetic-presentation-forms"/>
+ </node>
+ <node id="64290" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ﬢ"/>
+  <tag k="group_name" v="alphabetic-presentation-forms"/>
+ </node>
+ <node id="64291" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ﬣ"/>
+  <tag k="group_name" v="alphabetic-presentation-forms"/>
+ </node>
+ <node id="64292" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ﬤ"/>
+  <tag k="group_name" v="alphabetic-presentation-forms"/>
+ </node>
+ <node id="64293" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ﬥ"/>
+  <tag k="group_name" v="alphabetic-presentation-forms"/>
+ </node>
+ <node id="64294" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ﬦ"/>
+  <tag k="group_name" v="alphabetic-presentation-forms"/>
+ </node>
+ <node id="64295" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ﬧ"/>
+  <tag k="group_name" v="alphabetic-presentation-forms"/>
+ </node>
+ <node id="64296" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ﬨ"/>
+  <tag k="group_name" v="alphabetic-presentation-forms"/>
+ </node>
+ <node id="64297" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="﬩"/>
+  <tag k="group_name" v="alphabetic-presentation-forms"/>
+ </node>
+ <node id="64298" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="שׁ"/>
+  <tag k="group_name" v="alphabetic-presentation-forms"/>
+ </node>
+ <node id="64299" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="שׂ"/>
+  <tag k="group_name" v="alphabetic-presentation-forms"/>
+ </node>
+ <node id="64300" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="שּׁ"/>
+  <tag k="group_name" v="alphabetic-presentation-forms"/>
+ </node>
+ <node id="64301" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="שּׂ"/>
+  <tag k="group_name" v="alphabetic-presentation-forms"/>
+ </node>
+ <node id="64302" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="אַ"/>
+  <tag k="group_name" v="alphabetic-presentation-forms"/>
+ </node>
+ <node id="64303" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="אָ"/>
+  <tag k="group_name" v="alphabetic-presentation-forms"/>
+ </node>
+ <node id="64304" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="אּ"/>
+  <tag k="group_name" v="alphabetic-presentation-forms"/>
+ </node>
+ <node id="64305" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="בּ"/>
+  <tag k="group_name" v="alphabetic-presentation-forms"/>
+ </node>
+ <node id="64306" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="גּ"/>
+  <tag k="group_name" v="alphabetic-presentation-forms"/>
+ </node>
+ <node id="64307" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="דּ"/>
+  <tag k="group_name" v="alphabetic-presentation-forms"/>
+ </node>
+ <node id="64308" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="הּ"/>
+  <tag k="group_name" v="alphabetic-presentation-forms"/>
+ </node>
+ <node id="64309" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="וּ"/>
+  <tag k="group_name" v="alphabetic-presentation-forms"/>
+ </node>
+ <node id="64310" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="זּ"/>
+  <tag k="group_name" v="alphabetic-presentation-forms"/>
+ </node>
+ <node id="64312" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="טּ"/>
+  <tag k="group_name" v="alphabetic-presentation-forms"/>
+ </node>
+ <node id="64313" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="יּ"/>
+  <tag k="group_name" v="alphabetic-presentation-forms"/>
+ </node>
+ <node id="64314" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ךּ"/>
+  <tag k="group_name" v="alphabetic-presentation-forms"/>
+ </node>
+ <node id="64315" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="כּ"/>
+  <tag k="group_name" v="alphabetic-presentation-forms"/>
+ </node>
+ <node id="64316" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="לּ"/>
+  <tag k="group_name" v="alphabetic-presentation-forms"/>
+ </node>
+ <node id="64318" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="מּ"/>
+  <tag k="group_name" v="alphabetic-presentation-forms"/>
+ </node>
+ <node id="64320" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="נּ"/>
+  <tag k="group_name" v="alphabetic-presentation-forms"/>
+ </node>
+ <node id="64321" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="סּ"/>
+  <tag k="group_name" v="alphabetic-presentation-forms"/>
+ </node>
+ <node id="64323" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ףּ"/>
+  <tag k="group_name" v="alphabetic-presentation-forms"/>
+ </node>
+ <node id="64324" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="פּ"/>
+  <tag k="group_name" v="alphabetic-presentation-forms"/>
+ </node>
+ <node id="64326" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="צּ"/>
+  <tag k="group_name" v="alphabetic-presentation-forms"/>
+ </node>
+ <node id="64327" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="קּ"/>
+  <tag k="group_name" v="alphabetic-presentation-forms"/>
+ </node>
+ <node id="64328" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="רּ"/>
+  <tag k="group_name" v="alphabetic-presentation-forms"/>
+ </node>
+ <node id="64329" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="שּ"/>
+  <tag k="group_name" v="alphabetic-presentation-forms"/>
+ </node>
+ <node id="64330" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="תּ"/>
+  <tag k="group_name" v="alphabetic-presentation-forms"/>
+ </node>
+ <node id="64331" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="וֹ"/>
+  <tag k="group_name" v="alphabetic-presentation-forms"/>
+ </node>
+ <node id="64332" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="בֿ"/>
+  <tag k="group_name" v="alphabetic-presentation-forms"/>
+ </node>
+ <node id="64333" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="כֿ"/>
+  <tag k="group_name" v="alphabetic-presentation-forms"/>
+ </node>
+ <node id="64334" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="פֿ"/>
+  <tag k="group_name" v="alphabetic-presentation-forms"/>
+ </node>
+ <node id="64335" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="ﭏ"/>
+  <tag k="group_name" v="alphabetic-presentation-forms"/>
+ </node>
+</osm>

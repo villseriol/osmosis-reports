@@ -1,0 +1,1027 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="unicode-range-generator">
+ <node id="8704" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="∀"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8705" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="∁"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8706" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="∂"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8707" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="∃"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8708" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="∄"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8709" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="∅"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8710" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="∆"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8711" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="∇"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8712" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="∈"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8713" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="∉"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8714" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="∊"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8715" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="∋"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8716" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="∌"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8717" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="∍"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8718" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="∎"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8719" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="∏"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8720" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="∐"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8721" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="∑"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8722" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="−"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8723" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="∓"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8724" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="∔"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8725" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="∕"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8726" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="∖"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8727" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="∗"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8728" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="∘"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8729" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="∙"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8730" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="√"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8731" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="∛"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8732" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="∜"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8733" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="∝"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8734" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="∞"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8735" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="∟"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8736" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="∠"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8737" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="∡"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8738" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="∢"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8739" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="∣"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8740" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="∤"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8741" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="∥"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8742" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="∦"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8743" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="∧"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8744" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="∨"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8745" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="∩"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8746" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="∪"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8747" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="∫"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8748" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="∬"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8749" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="∭"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8750" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="∮"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8751" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="∯"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8752" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="∰"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8753" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="∱"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8754" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="∲"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8755" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="∳"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8756" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="∴"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8757" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="∵"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8758" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="∶"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8759" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="∷"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8760" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="∸"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8761" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="∹"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8762" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="∺"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8763" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="∻"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8764" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="∼"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8765" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="∽"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8766" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="∾"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8767" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="∿"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8768" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="≀"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8769" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="≁"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8770" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="≂"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8771" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="≃"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8772" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="≄"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8773" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="≅"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8774" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="≆"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8775" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="≇"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8776" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="≈"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8777" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="≉"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8778" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="≊"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8779" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="≋"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8780" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="≌"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8781" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="≍"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8782" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="≎"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8783" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="≏"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8784" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="≐"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8785" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="≑"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8786" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="≒"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8787" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="≓"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8788" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="≔"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8789" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="≕"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8790" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="≖"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8791" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="≗"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8792" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="≘"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8793" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="≙"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8794" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="≚"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8795" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="≛"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8796" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="≜"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8797" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="≝"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8798" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="≞"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8799" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="≟"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8800" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="≠"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8801" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="≡"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8802" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="≢"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8803" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="≣"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8804" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="≤"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8805" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="≥"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8806" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="≦"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8807" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="≧"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8808" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="≨"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8809" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="≩"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8810" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="≪"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8811" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="≫"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8812" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="≬"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8813" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="≭"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8814" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="≮"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8815" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="≯"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8816" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="≰"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8817" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="≱"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8818" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="≲"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8819" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="≳"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8820" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="≴"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8821" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="≵"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8822" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="≶"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8823" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="≷"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8824" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="≸"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8825" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="≹"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8826" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="≺"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8827" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="≻"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8828" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="≼"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8829" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="≽"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8830" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="≾"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8831" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="≿"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8832" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⊀"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8833" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⊁"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8834" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⊂"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8835" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⊃"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8836" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⊄"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8837" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⊅"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8838" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⊆"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8839" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⊇"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8840" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⊈"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8841" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⊉"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8842" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⊊"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8843" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⊋"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8844" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⊌"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8845" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⊍"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8846" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⊎"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8847" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⊏"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8848" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⊐"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8849" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⊑"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8850" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⊒"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8851" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⊓"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8852" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⊔"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8853" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⊕"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8854" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⊖"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8855" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⊗"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8856" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⊘"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8857" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⊙"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8858" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⊚"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8859" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⊛"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8860" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⊜"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8861" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⊝"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8862" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⊞"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8863" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⊟"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8864" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⊠"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8865" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⊡"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8866" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⊢"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8867" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⊣"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8868" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⊤"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8869" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⊥"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8870" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⊦"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8871" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⊧"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8872" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⊨"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8873" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⊩"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8874" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⊪"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8875" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⊫"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8876" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⊬"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8877" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⊭"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8878" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⊮"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8879" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⊯"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8880" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⊰"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8881" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⊱"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8882" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⊲"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8883" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⊳"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8884" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⊴"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8885" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⊵"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8886" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⊶"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8887" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⊷"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8888" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⊸"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8889" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⊹"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8890" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⊺"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8891" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⊻"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8892" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⊼"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8893" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⊽"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8894" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⊾"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8895" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⊿"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8896" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⋀"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8897" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⋁"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8898" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⋂"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8899" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⋃"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8900" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⋄"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8901" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⋅"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8902" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⋆"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8903" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⋇"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8904" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⋈"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8905" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⋉"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8906" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⋊"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8907" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⋋"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8908" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⋌"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8909" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⋍"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8910" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⋎"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8911" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⋏"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8912" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⋐"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8913" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⋑"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8914" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⋒"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8915" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⋓"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8916" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⋔"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8917" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⋕"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8918" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⋖"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8919" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⋗"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8920" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⋘"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8921" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⋙"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8922" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⋚"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8923" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⋛"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8924" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⋜"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8925" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⋝"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8926" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⋞"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8927" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⋟"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8928" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⋠"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8929" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⋡"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8930" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⋢"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8931" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⋣"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8932" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⋤"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8933" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⋥"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8934" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⋦"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8935" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⋧"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8936" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⋨"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8937" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⋩"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8938" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⋪"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8939" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⋫"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8940" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⋬"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8941" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⋭"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8942" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⋮"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8943" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⋯"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8944" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⋰"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8945" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⋱"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8946" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⋲"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8947" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⋳"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8948" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⋴"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8949" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⋵"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8950" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⋶"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8951" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⋷"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8952" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⋸"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8953" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⋹"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8954" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⋺"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8955" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⋻"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8956" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⋼"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8957" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⋽"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8958" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⋾"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+ <node id="8959" version="1" timestamp="2024-01-01T00:00:00Z" uid="1" user="unicode" changeset="1" lat="0" lon="0">
+  <tag k="name" v="⋿"/>
+  <tag k="group_name" v="mathematical-operators"/>
+ </node>
+</osm>
