@@ -22,7 +22,7 @@ import io.github.villseriol.osmosis.reports.v1.v0_6.shared.HasReportWriter;
 
 public class CharacterGroupExamplesReportCsv implements HasReportWriter {
     private static final CSVFormat FORMAT = CSVFormat.DEFAULT.builder().setHeader("tag", "examples")
-            .setRecordSeparator("\n").get();
+            .setRecordSeparator("\n").build();
 
     private final CharacterGroupExamplesReportModel model;
 

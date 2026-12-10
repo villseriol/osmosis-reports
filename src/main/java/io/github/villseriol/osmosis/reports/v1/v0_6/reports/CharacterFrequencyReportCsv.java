@@ -26,7 +26,7 @@ public class CharacterFrequencyReportCsv implements HasReportWriter {
     private static final String ID_FORMAT = "U+%04X";
 
     private static final CSVFormat FORMAT = CSVFormat.DEFAULT.builder().setHeader("code-point", "occurrences")
-            .setRecordSeparator("\n").get();
+            .setRecordSeparator("\n").build();
 
     private final CharacterFrequencyReportModel model;
 

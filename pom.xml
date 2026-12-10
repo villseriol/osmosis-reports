@@ -37,7 +37,7 @@
     <maven.compiler.source>21</maven.compiler.source>
     <maven.compiler.target>21</maven.compiler.target>
     <osmosis.version>0.49.2</osmosis.version>
-    <poi.version>6.0.0</poi.version>
+    <poi.version>5.2.2</poi.version>
   </properties>
 
   <dependencies>
@@ -49,19 +49,11 @@
       <scope>provided</scope>
     </dependency>
 
-    <!-- Source: https://mvnrepository.com/artifact/commons-io/commons-io -->
-    <dependency>
-      <groupId>commons-io</groupId>
-      <artifactId>commons-io</artifactId>
-      <version>2.22.0</version>
-      <scope>compile</scope>
-    </dependency>
-
     <!-- Source: https://mvnrepository.com/artifact/org.apache.commons/commons-csv -->
     <dependency>
       <groupId>org.apache.commons</groupId>
       <artifactId>commons-csv</artifactId>
-      <version>1.14.1</version>
+      <version>1.9.0</version>
       <scope>compile</scope>
     </dependency>
 

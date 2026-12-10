@@ -19,7 +19,7 @@ import io.github.villseriol.osmosis.reports.v2.v0_6.shared.IsReportWriter;
 
 public class AiTrainingDataReportCsv implements IsReportWriter {
     private static final CSVFormat FORMAT = CSVFormat.DEFAULT.builder()
-            .setHeader("id", "type", "determinant", "name", "reading", "prediction").setRecordSeparator("\n").get();
+            .setHeader("id", "type", "determinant", "name", "reading", "prediction").setRecordSeparator("\n").build();
 
     private final AiTrainingDataReportModel model;
 

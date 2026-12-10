@@ -21,7 +21,7 @@ import io.github.villseriol.osmosis.reports.v1.v0_6.shared.UnicodeBlockOrder;
 
 public class CharacterGroupFrequencyReportCsv implements HasReportWriter {
     private static final CSVFormat FORMAT = CSVFormat.DEFAULT.builder().setHeader("block", "occurrences")
-            .setRecordSeparator("\n").get();
+            .setRecordSeparator("\n").build();
 
     private final CharacterGroupFrequencyReportModel model;
 

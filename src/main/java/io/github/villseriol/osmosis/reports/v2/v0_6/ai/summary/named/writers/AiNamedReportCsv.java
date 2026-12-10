@@ -19,7 +19,7 @@ import io.github.villseriol.osmosis.reports.v2.v0_6.shared.IsReportWriter;
 
 public class AiNamedReportCsv implements IsReportWriter {
     private static final CSVFormat FORMAT = CSVFormat.DEFAULT.builder().setHeader("key", "value", "occurrences")
-            .setRecordSeparator("\n").get();
+            .setRecordSeparator("\n").build();
 
     private final Map<String, Map<String, Long>> occurrences;
 
