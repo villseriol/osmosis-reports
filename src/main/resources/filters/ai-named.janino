@@ -15,6 +15,7 @@ for (java.util.Iterator it = entity.getTags().iterator(); it.hasNext();) {
             || key.equals("name:ja_rm")
             || key.equals("name:ja-Latn")
             || key.equals("name:ja-Hira")
+            || key.equals("name:ja_kana")
             || key.equals("int_name")) {
         hasNameReading = true;
     } else if (key.equals("brand")) {

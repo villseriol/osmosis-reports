@@ -65,7 +65,7 @@ jobs:
           EXTRACT_URL: ${{ steps.extract.outputs.url }}
           FORMAT: ${{ inputs.format }}
           # Tags whose value is the reading of the name, in priority order.
-          READING_TAGS: name:ja-Hira,name:ja_kana,name:ja-Latn
+          READING_TAGS: name:ja-Hira,name:ja_kana
           # Feature tags that classify the entity, in priority order.
           DETERMINANT_TAGS: aeroway,amenity,craft,education,healthcare,historic,leisure,natural,office,place,public_transport,railway,shop,tourism,waterway
           OUTPUT_PATH: ${{ runner.temp }}/reports/ai-training-data-report-${{ inputs.extract }}.${{ inputs.format }}
