@@ -655,7 +655,7 @@ wheels = [
 [[package]]
 name = "oss-topojapan-ai-training"
 version = "0.1.0"
-source = { virtual = "." }
+source = { editable = "." }
 dependencies = [
     { name = "transformers", extra = ["torch"] },
 ]
