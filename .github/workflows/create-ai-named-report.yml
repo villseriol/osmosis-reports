@@ -57,6 +57,8 @@ jobs:
 
       - uses: ./.github/actions/setup-osmosis
 
+      - uses: ./.github/actions/install-osmosis-plugin
+
       # The report writer does not create missing directories, so the output
       # directory is made before osmosis runs.
       - name: Create AI named report
