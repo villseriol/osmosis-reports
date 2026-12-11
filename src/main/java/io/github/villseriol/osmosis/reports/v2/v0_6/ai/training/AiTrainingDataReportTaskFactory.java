@@ -19,7 +19,7 @@ public class AiTrainingDataReportTaskFactory extends TaskManagerFactory {
      */
     @Override
     protected TaskManager createTaskManagerImpl(TaskConfiguration taskConfig) {
-        String readingTags = getStringArgument(taskConfig, "readingTags", "name:ja_rm,name:ja-Latn,name:ja-Hira");
+        String readingTags = getStringArgument(taskConfig, "readingTags", "name:ja-Hira,name:ja_kana,name:ja-Latn");
         WhitelistedTags readingWhitelist = OsmosisHelper.parseWhitelistedTags(readingTags);
 
         String determinantTags = getStringArgument(taskConfig, "determinantTags", "*");
