@@ -145,7 +145,7 @@
             </dictionaries>
         </run>
 
-        <!-- Blank every character outside hiragana, basic-latin and latin-1-supplement -->
+        <!-- Blank every character outside hiragana, katakana, basic-latin and latin-1-supplement -->
         <run alias="all-to-blank" unicode-group="latin-extended-a" />
         <run alias="all-to-blank" unicode-group="latin-extended-b" />
         <run alias="all-to-blank" unicode-group="ipa-extensions" />
@@ -245,7 +245,6 @@
         <run alias="all-to-blank" unicode-group="kangxi-radicals" />
         <run alias="all-to-blank" unicode-group="ideographic-description-chars" />
         <run alias="all-to-blank" unicode-group="cjk-symbols-and-punctuation" />
-        <run alias="all-to-blank" unicode-group="katakana" />
         <run alias="all-to-blank" unicode-group="bopomofo" />
         <run alias="all-to-blank" unicode-group="hangul-compatibility-jamo" />
         <run alias="all-to-blank" unicode-group="kanbun" />
@@ -355,5 +354,245 @@
 
         <run alias="trim" />
         <run alias="duplicate-space" />
+
+        <!-- Compose kana left decomposed, e.g. by kakasi: a base kana followed by a
+             spacing (U+309B/U+309C) or combining (U+3099/U+309A) voiced or
+             semi-voiced sound mark becomes the precomposed character. -->
+        <run alias="custom">
+            <mapping>
+                <replace-with value="ゔ"> <!-- 3094 HIRAGANA LETTER VU -->
+                    <when-value-is value="う゛" />
+                    <when-value-is value="ゔ" />
+                </replace-with>
+                <replace-with value="が"> <!-- 304C HIRAGANA LETTER GA -->
+                    <when-value-is value="か゛" />
+                    <when-value-is value="が" />
+                </replace-with>
+                <replace-with value="ぎ"> <!-- 304E HIRAGANA LETTER GI -->
+                    <when-value-is value="き゛" />
+                    <when-value-is value="ぎ" />
+                </replace-with>
+                <replace-with value="ぐ"> <!-- 3050 HIRAGANA LETTER GU -->
+                    <when-value-is value="く゛" />
+                    <when-value-is value="ぐ" />
+                </replace-with>
+                <replace-with value="げ"> <!-- 3052 HIRAGANA LETTER GE -->
+                    <when-value-is value="け゛" />
+                    <when-value-is value="げ" />
+                </replace-with>
+                <replace-with value="ご"> <!-- 3054 HIRAGANA LETTER GO -->
+                    <when-value-is value="こ゛" />
+                    <when-value-is value="ご" />
+                </replace-with>
+                <replace-with value="ざ"> <!-- 3056 HIRAGANA LETTER ZA -->
+                    <when-value-is value="さ゛" />
+                    <when-value-is value="ざ" />
+                </replace-with>
+                <replace-with value="じ"> <!-- 3058 HIRAGANA LETTER ZI -->
+                    <when-value-is value="し゛" />
+                    <when-value-is value="じ" />
+                </replace-with>
+                <replace-with value="ず"> <!-- 305A HIRAGANA LETTER ZU -->
+                    <when-value-is value="す゛" />
+                    <when-value-is value="ず" />
+                </replace-with>
+                <replace-with value="ぜ"> <!-- 305C HIRAGANA LETTER ZE -->
+                    <when-value-is value="せ゛" />
+                    <when-value-is value="ぜ" />
+                </replace-with>
+                <replace-with value="ぞ"> <!-- 305E HIRAGANA LETTER ZO -->
+                    <when-value-is value="そ゛" />
+                    <when-value-is value="ぞ" />
+                </replace-with>
+                <replace-with value="だ"> <!-- 3060 HIRAGANA LETTER DA -->
+                    <when-value-is value="た゛" />
+                    <when-value-is value="だ" />
+                </replace-with>
+                <replace-with value="ぢ"> <!-- 3062 HIRAGANA LETTER DI -->
+                    <when-value-is value="ち゛" />
+                    <when-value-is value="ぢ" />
+                </replace-with>
+                <replace-with value="づ"> <!-- 3065 HIRAGANA LETTER DU -->
+                    <when-value-is value="つ゛" />
+                    <when-value-is value="づ" />
+                </replace-with>
+                <replace-with value="で"> <!-- 3067 HIRAGANA LETTER DE -->
+                    <when-value-is value="て゛" />
+                    <when-value-is value="で" />
+                </replace-with>
+                <replace-with value="ど"> <!-- 3069 HIRAGANA LETTER DO -->
+                    <when-value-is value="と゛" />
+                    <when-value-is value="ど" />
+                </replace-with>
+                <replace-with value="ば"> <!-- 3070 HIRAGANA LETTER BA -->
+                    <when-value-is value="は゛" />
+                    <when-value-is value="ば" />
+                </replace-with>
+                <replace-with value="ぱ"> <!-- 3071 HIRAGANA LETTER PA -->
+                    <when-value-is value="は゜" />
+                    <when-value-is value="ぱ" />
+                </replace-with>
+                <replace-with value="び"> <!-- 3073 HIRAGANA LETTER BI -->
+                    <when-value-is value="ひ゛" />
+                    <when-value-is value="び" />
+                </replace-with>
+                <replace-with value="ぴ"> <!-- 3074 HIRAGANA LETTER PI -->
+                    <when-value-is value="ひ゜" />
+                    <when-value-is value="ぴ" />
+                </replace-with>
+                <replace-with value="ぶ"> <!-- 3076 HIRAGANA LETTER BU -->
+                    <when-value-is value="ふ゛" />
+                    <when-value-is value="ぶ" />
+                </replace-with>
+                <replace-with value="ぷ"> <!-- 3077 HIRAGANA LETTER PU -->
+                    <when-value-is value="ふ゜" />
+                    <when-value-is value="ぷ" />
+                </replace-with>
+                <replace-with value="べ"> <!-- 3079 HIRAGANA LETTER BE -->
+                    <when-value-is value="へ゛" />
+                    <when-value-is value="べ" />
+                </replace-with>
+                <replace-with value="ぺ"> <!-- 307A HIRAGANA LETTER PE -->
+                    <when-value-is value="へ゜" />
+                    <when-value-is value="ぺ" />
+                </replace-with>
+                <replace-with value="ぼ"> <!-- 307C HIRAGANA LETTER BO -->
+                    <when-value-is value="ほ゛" />
+                    <when-value-is value="ぼ" />
+                </replace-with>
+                <replace-with value="ぽ"> <!-- 307D HIRAGANA LETTER PO -->
+                    <when-value-is value="ほ゜" />
+                    <when-value-is value="ぽ" />
+                </replace-with>
+                <replace-with value="ゞ"> <!-- 309E HIRAGANA VOICED ITERATION MARK -->
+                    <when-value-is value="ゝ゛" />
+                    <when-value-is value="ゞ" />
+                </replace-with>
+                <replace-with value="ヴ"> <!-- 30F4 KATAKANA LETTER VU -->
+                    <when-value-is value="ウ゛" />
+                    <when-value-is value="ヴ" />
+                </replace-with>
+                <replace-with value="ガ"> <!-- 30AC KATAKANA LETTER GA -->
+                    <when-value-is value="カ゛" />
+                    <when-value-is value="ガ" />
+                </replace-with>
+                <replace-with value="ギ"> <!-- 30AE KATAKANA LETTER GI -->
+                    <when-value-is value="キ゛" />
+                    <when-value-is value="ギ" />
+                </replace-with>
+                <replace-with value="グ"> <!-- 30B0 KATAKANA LETTER GU -->
+                    <when-value-is value="ク゛" />
+                    <when-value-is value="グ" />
+                </replace-with>
+                <replace-with value="ゲ"> <!-- 30B2 KATAKANA LETTER GE -->
+                    <when-value-is value="ケ゛" />
+                    <when-value-is value="ゲ" />
+                </replace-with>
+                <replace-with value="ゴ"> <!-- 30B4 KATAKANA LETTER GO -->
+                    <when-value-is value="コ゛" />
+                    <when-value-is value="ゴ" />
+                </replace-with>
+                <replace-with value="ザ"> <!-- 30B6 KATAKANA LETTER ZA -->
+                    <when-value-is value="サ゛" />
+                    <when-value-is value="ザ" />
+                </replace-with>
+                <replace-with value="ジ"> <!-- 30B8 KATAKANA LETTER ZI -->
+                    <when-value-is value="シ゛" />
+                    <when-value-is value="ジ" />
+                </replace-with>
+                <replace-with value="ズ"> <!-- 30BA KATAKANA LETTER ZU -->
+                    <when-value-is value="ス゛" />
+                    <when-value-is value="ズ" />
+                </replace-with>
+                <replace-with value="ゼ"> <!-- 30BC KATAKANA LETTER ZE -->
+                    <when-value-is value="セ゛" />
+                    <when-value-is value="ゼ" />
+                </replace-with>
+                <replace-with value="ゾ"> <!-- 30BE KATAKANA LETTER ZO -->
+                    <when-value-is value="ソ゛" />
+                    <when-value-is value="ゾ" />
+                </replace-with>
+                <replace-with value="ダ"> <!-- 30C0 KATAKANA LETTER DA -->
+                    <when-value-is value="タ゛" />
+                    <when-value-is value="ダ" />
+                </replace-with>
+                <replace-with value="ヂ"> <!-- 30C2 KATAKANA LETTER DI -->
+                    <when-value-is value="チ゛" />
+                    <when-value-is value="ヂ" />
+                </replace-with>
+                <replace-with value="ヅ"> <!-- 30C5 KATAKANA LETTER DU -->
+                    <when-value-is value="ツ゛" />
+                    <when-value-is value="ヅ" />
+                </replace-with>
+                <replace-with value="デ"> <!-- 30C7 KATAKANA LETTER DE -->
+                    <when-value-is value="テ゛" />
+                    <when-value-is value="デ" />
+                </replace-with>
+                <replace-with value="ド"> <!-- 30C9 KATAKANA LETTER DO -->
+                    <when-value-is value="ト゛" />
+                    <when-value-is value="ド" />
+                </replace-with>
+                <replace-with value="バ"> <!-- 30D0 KATAKANA LETTER BA -->
+                    <when-value-is value="ハ゛" />
+                    <when-value-is value="バ" />
+                </replace-with>
+                <replace-with value="パ"> <!-- 30D1 KATAKANA LETTER PA -->
+                    <when-value-is value="ハ゜" />
+                    <when-value-is value="パ" />
+                </replace-with>
+                <replace-with value="ビ"> <!-- 30D3 KATAKANA LETTER BI -->
+                    <when-value-is value="ヒ゛" />
+                    <when-value-is value="ビ" />
+                </replace-with>
+                <replace-with value="ピ"> <!-- 30D4 KATAKANA LETTER PI -->
+                    <when-value-is value="ヒ゜" />
+                    <when-value-is value="ピ" />
+                </replace-with>
+                <replace-with value="ブ"> <!-- 30D6 KATAKANA LETTER BU -->
+                    <when-value-is value="フ゛" />
+                    <when-value-is value="ブ" />
+                </replace-with>
+                <replace-with value="プ"> <!-- 30D7 KATAKANA LETTER PU -->
+                    <when-value-is value="フ゜" />
+                    <when-value-is value="プ" />
+                </replace-with>
+                <replace-with value="ベ"> <!-- 30D9 KATAKANA LETTER BE -->
+                    <when-value-is value="ヘ゛" />
+                    <when-value-is value="ベ" />
+                </replace-with>
+                <replace-with value="ペ"> <!-- 30DA KATAKANA LETTER PE -->
+                    <when-value-is value="ヘ゜" />
+                    <when-value-is value="ペ" />
+                </replace-with>
+                <replace-with value="ボ"> <!-- 30DC KATAKANA LETTER BO -->
+                    <when-value-is value="ホ゛" />
+                    <when-value-is value="ボ" />
+                </replace-with>
+                <replace-with value="ポ"> <!-- 30DD KATAKANA LETTER PO -->
+                    <when-value-is value="ホ゜" />
+                    <when-value-is value="ポ" />
+                </replace-with>
+                <replace-with value="ヷ"> <!-- 30F7 KATAKANA LETTER VA -->
+                    <when-value-is value="ワ゛" />
+                    <when-value-is value="ヷ" />
+                </replace-with>
+                <replace-with value="ヸ"> <!-- 30F8 KATAKANA LETTER VI -->
+                    <when-value-is value="ヰ゛" />
+                    <when-value-is value="ヸ" />
+                </replace-with>
+                <replace-with value="ヹ"> <!-- 30F9 KATAKANA LETTER VE -->
+                    <when-value-is value="ヱ゛" />
+                    <when-value-is value="ヹ" />
+                </replace-with>
+                <replace-with value="ヺ"> <!-- 30FA KATAKANA LETTER VO -->
+                    <when-value-is value="ヲ゛" />
+                    <when-value-is value="ヺ" />
+                </replace-with>
+                <replace-with value="ヾ"> <!-- 30FE KATAKANA VOICED ITERATION MARK -->
+                    <when-value-is value="ヽ゛" />
+                    <when-value-is value="ヾ" />
+                </replace-with>
+            </mapping>
+        </run>
     </pipeline>
 </configuration>
