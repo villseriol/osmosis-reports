@@ -17,8 +17,8 @@ public class AiTrainingDataReportRecord {
 
     private final String prediction;
 
-    public AiTrainingDataReportRecord(final long id, final String type, final String determinant,
-            final String name, final String reading, final String prediction) {
+    public AiTrainingDataReportRecord(final long id, final String type, final String determinant, final String name,
+            final String reading, final String prediction) {
         this.id = id;
         this.type = type;
         this.determinant = determinant;

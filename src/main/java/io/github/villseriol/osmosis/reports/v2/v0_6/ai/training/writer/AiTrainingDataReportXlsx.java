@@ -5,8 +5,10 @@ import java.io.IOException;
 import java.io.OutputStream;
 import java.util.Set;
 
+import org.apache.poi.ss.usermodel.Cell;
 import org.apache.poi.ss.usermodel.CellStyle;
 import org.apache.poi.ss.usermodel.FillPatternType;
+import org.apache.poi.ss.usermodel.Font;
 import org.apache.poi.ss.usermodel.IndexedColors;
 import org.apache.poi.ss.usermodel.Row;
 import org.apache.poi.ss.usermodel.Sheet;
@@ -50,8 +52,14 @@ public class AiTrainingDataReportXlsx implements IsReportWriter {
             mismatch.setFillForegroundColor(IndexedColors.LIGHT_YELLOW.getIndex());
             mismatch.setFillPattern(FillPatternType.SOLID_FOREGROUND);
 
-            writeSheet(workbook.createSheet("training"), model.getTrainingRecords(), mismatch);
-            writeSheet(workbook.createSheet("verification"), model.getVerificationRecords(), mismatch);
+            // Bold font for the header row.
+            Font bold = workbook.createFont();
+            bold.setBold(true);
+            CellStyle header = workbook.createCellStyle();
+            header.setFont(bold);
+
+            writeSheet(workbook.createSheet("training"), model.getTrainingRecords(), header, mismatch);
+            writeSheet(workbook.createSheet("verification"), model.getVerificationRecords(), header, mismatch);
 
             workbook.write(out);
         }
@@ -64,11 +72,12 @@ public class AiTrainingDataReportXlsx implements IsReportWriter {
      *
      * @param sheet the sheet to write to
      * @param records the records to write
+     * @param headerStyle the style for the header row
      * @param mismatch the style for rows whose prediction differs from the
      *        reading
      */
     private static void writeSheet(final Sheet sheet, final Set<AiTrainingDataReportRecord> records,
-            final CellStyle mismatch) {
+            final CellStyle headerStyle, final CellStyle mismatch) {
         for (int i = 0; i < WIDTHS.length; i++) {
             sheet.setColumnWidth(i, WIDTHS[i] * 256);
         }
@@ -77,7 +86,9 @@ public class AiTrainingDataReportXlsx implements IsReportWriter {
 
         Row header = sheet.createRow(rowIndex++);
         for (int i = 0; i < HEADER.length; i++) {
-            header.createCell(i).setCellValue(HEADER[i]);
+            Cell cell = header.createCell(i);
+            cell.setCellValue(HEADER[i]);
+            cell.setCellStyle(headerStyle);
         }
 
         for (AiTrainingDataReportRecord record : records) {
