@@ -6,22 +6,40 @@ import java.util.Set;
 
 
 public class AiTrainingDataReportModel {
-    // Distinct by AiTrainingDataReportRecord.equals/hashCode, kept in insertion
-    // order.
-    private final Set<AiTrainingDataReportRecord> records = new LinkedHashSet<>();
+    // Each set is distinct by AiTrainingDataReportRecord.equals/hashCode, kept in
+    // insertion order.
+    private final Set<AiTrainingDataReportRecord> trainingRecords = new LinkedHashSet<>();
+
+    private final Set<AiTrainingDataReportRecord> verificationRecords = new LinkedHashSet<>();
 
     /**
-     * Adds a record unless an equal one is already present.
+     * Adds a training record unless an equal one is already present.
      *
      * @param record the record to add
      * @return true if the record was added
      */
-    public boolean addRecord(AiTrainingDataReportRecord record) {
-        return records.add(record);
+    public boolean addTrainingRecord(AiTrainingDataReportRecord record) {
+        return trainingRecords.add(record);
     }
 
 
-    public Set<AiTrainingDataReportRecord> getRecords() {
-        return records;
+    /**
+     * Adds a verification record unless an equal one is already present.
+     *
+     * @param record the record to add
+     * @return true if the record was added
+     */
+    public boolean addVerificationRecord(AiTrainingDataReportRecord record) {
+        return verificationRecords.add(record);
+    }
+
+
+    public Set<AiTrainingDataReportRecord> getTrainingRecords() {
+        return trainingRecords;
+    }
+
+
+    public Set<AiTrainingDataReportRecord> getVerificationRecords() {
+        return verificationRecords;
     }
 }

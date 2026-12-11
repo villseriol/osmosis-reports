@@ -2,7 +2,12 @@
 package io.github.villseriol.osmosis.reports.v2.v0_6.ai.training;
 
 import java.io.IOException;
+import java.nio.ByteBuffer;
+import java.nio.charset.StandardCharsets;
 import java.nio.file.Path;
+import java.security.MessageDigest;
+import java.security.NoSuchAlgorithmException;
+import java.text.Normalizer;
 import java.util.Map;
 import java.util.logging.Level;
 import java.util.logging.Logger;
@@ -29,6 +34,16 @@ public class AiTrainingDataReportTask implements Sink {
 
     private static final String TRANSLITERATION_CONFIG = "/oss-topojapan-romanize-config.xml";
 
+    // Salt for the verification split. Changing it reshuffles every name
+    // between the training and verification sets.
+    private static final String SPLIT_SALT = "ja-reading-v1";
+
+    // Names whose hash falls below VERIFICATION_BUCKETS out of SPLIT_BUCKETS go
+    // to verification: 50 in 1000, or 5%.
+    private static final long SPLIT_BUCKETS = 1000L;
+
+    private static final long VERIFICATION_BUCKETS = 50L;
+
     private final WhitelistedTags readingTags;
 
     private final WhitelistedTags determinantTags;
@@ -48,6 +63,35 @@ public class AiTrainingDataReportTask implements Sink {
         this.reportFileFormat = reportFileFormat;
         this.outputPath = outputPath;
         this.transliteration = OsmosisRomanizeUtil.createTransliterator(TRANSLITERATION_CONFIG);
+    }
+
+
+    /**
+     * Decides whether a name belongs to the verification set rather than the
+     * training set.
+     *
+     * <p>
+     * The split is deterministic: the NFKC-normalized, stripped name is hashed
+     * with SHA-256 under a fixed salt, so the same name always lands in the
+     * same set, across runs and across entities that share the name.
+     *
+     * @param name the name to place
+     * @return true if the name belongs to the verification set
+     */
+    private static boolean isVerificationRecord(final String name) {
+        String key = Normalizer.normalize(name, Normalizer.Form.NFKC).strip();
+
+        MessageDigest digest;
+        try {
+            digest = MessageDigest.getInstance("SHA-256");
+        } catch (NoSuchAlgorithmException e) {
+            throw new OsmosisRuntimeException("SHA-256 is not available", e);
+        }
+
+        byte[] hash = digest.digest((SPLIT_SALT + key).getBytes(StandardCharsets.UTF_8));
+        long value = ByteBuffer.wrap(hash).getLong() & Long.MAX_VALUE;
+
+        return value % SPLIT_BUCKETS < VERIFICATION_BUCKETS;
     }
 
 
@@ -95,7 +139,11 @@ public class AiTrainingDataReportTask implements Sink {
         AiTrainingDataReportRecord record = new AiTrainingDataReportRecord(id, type, determinantField, name,
                 readingValue, prediction);
 
-        model.addRecord(record);
+        if (isVerificationRecord(name)) {
+            model.addVerificationRecord(record);
+        } else {
+            model.addTrainingRecord(record);
+        }
     }
 
 

@@ -3,6 +3,7 @@ package io.github.villseriol.osmosis.reports.v2.v0_6.ai.training.writer;
 
 import java.io.IOException;
 import java.io.OutputStream;
+import java.util.Set;
 
 import org.apache.poi.ss.usermodel.CellStyle;
 import org.apache.poi.ss.usermodel.FillPatternType;
@@ -43,41 +44,56 @@ public class AiTrainingDataReportXlsx implements IsReportWriter {
     public void save(OutputStream out) throws IOException {
         // Streaming workbook: keeps only a window of rows in memory.
         try (SXSSFWorkbook workbook = new SXSSFWorkbook()) {
-            Sheet sheet = workbook.createSheet("training-data");
-            for (int i = 0; i < WIDTHS.length; i++) {
-                sheet.setColumnWidth(i, WIDTHS[i] * 256);
-            }
-
             // Pale yellow fill for rows where the prediction differs from the
             // reading, ignoring case.
             CellStyle mismatch = workbook.createCellStyle();
             mismatch.setFillForegroundColor(IndexedColors.LIGHT_YELLOW.getIndex());
             mismatch.setFillPattern(FillPatternType.SOLID_FOREGROUND);
 
-            int rowIndex = 0;
-
-            Row header = sheet.createRow(rowIndex++);
-            for (int i = 0; i < HEADER.length; i++) {
-                header.createCell(i).setCellValue(HEADER[i]);
-            }
-
-            for (AiTrainingDataReportRecord record : model.getRecords()) {
-                Row row = sheet.createRow(rowIndex++);
-                row.createCell(0).setCellValue(record.getId());
-                row.createCell(1).setCellValue(record.getType());
-                row.createCell(2).setCellValue(record.getDeterminant());
-                row.createCell(3).setCellValue(record.getName());
-                row.createCell(4).setCellValue(record.getReading());
-                row.createCell(5).setCellValue(record.getPrediction());
-
-                if (isMismatch(record.getReading(), record.getPrediction())) {
-                    for (int i = 0; i < HEADER.length; i++) {
-                        row.getCell(i).setCellStyle(mismatch);
-                    }
-                }
-            }
+            writeSheet(workbook.createSheet("training"), model.getTrainingRecords(), mismatch);
+            writeSheet(workbook.createSheet("verification"), model.getVerificationRecords(), mismatch);
 
             workbook.write(out);
+        }
+    }
+
+
+    /**
+     * Writes a header row and one row per record to a sheet, highlighting
+     * mismatched rows.
+     *
+     * @param sheet the sheet to write to
+     * @param records the records to write
+     * @param mismatch the style for rows whose prediction differs from the
+     *        reading
+     */
+    private static void writeSheet(final Sheet sheet, final Set<AiTrainingDataReportRecord> records,
+            final CellStyle mismatch) {
+        for (int i = 0; i < WIDTHS.length; i++) {
+            sheet.setColumnWidth(i, WIDTHS[i] * 256);
+        }
+
+        int rowIndex = 0;
+
+        Row header = sheet.createRow(rowIndex++);
+        for (int i = 0; i < HEADER.length; i++) {
+            header.createCell(i).setCellValue(HEADER[i]);
+        }
+
+        for (AiTrainingDataReportRecord record : records) {
+            Row row = sheet.createRow(rowIndex++);
+            row.createCell(0).setCellValue(record.getId());
+            row.createCell(1).setCellValue(record.getType());
+            row.createCell(2).setCellValue(record.getDeterminant());
+            row.createCell(3).setCellValue(record.getName());
+            row.createCell(4).setCellValue(record.getReading());
+            row.createCell(5).setCellValue(record.getPrediction());
+
+            if (isMismatch(record.getReading(), record.getPrediction())) {
+                for (int i = 0; i < HEADER.length; i++) {
+                    row.getCell(i).setCellStyle(mismatch);
+                }
+            }
         }
     }
 

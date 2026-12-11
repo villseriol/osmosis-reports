@@ -3,6 +3,8 @@ package io.github.villseriol.osmosis.reports.v2.v0_6.ai.training.writer;
 
 import java.io.IOException;
 import java.io.OutputStream;
+import java.util.LinkedHashMap;
+import java.util.Map;
 
 import io.github.villseriol.osmosis.reports.v2.v0_6.ai.training.AiTrainingDataReportModel;
 import io.github.villseriol.osmosis.reports.v2.v0_6.shared.IsReportWriter;
@@ -27,6 +29,11 @@ public class AiTrainingDataReportJson implements IsReportWriter {
         JsonMapper mapper = JsonMapper.builder().disable(StreamWriteFeature.AUTO_CLOSE_TARGET)
                 .enable(SerializationFeature.INDENT_OUTPUT).build();
 
-        mapper.writeValue(out, model.getRecords());
+        // Insertion-ordered so training is written before verification.
+        Map<String, Object> sets = new LinkedHashMap<>();
+        sets.put("training", model.getTrainingRecords());
+        sets.put("verification", model.getVerificationRecords());
+
+        mapper.writeValue(out, sets);
     }
 }
