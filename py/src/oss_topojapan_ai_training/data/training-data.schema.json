@@ -1,0 +1,11 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "training-data.schema.json",
+  "title": "Training data",
+  "description": "A file passed to --training-data or --verification-data: a list of training records.",
+  "type": "array",
+  "items": {
+    "$ref": "training-record.schema.json"
+  },
+  "minItems": 1
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "training-record.schema.json",
+  "title": "Training record",
+  "description": "One entry of the training data (see training-data.schema.json): a name and the reading the model should learn to produce for it.",
+  "type": "object",
+  "properties": {
+    "input": {
+      "description": "The text given to the model: the name as it is written, e.g. 東京駅.",
+      "type": "string",
+      "minLength": 1
+    },
+    "target": {
+      "description": "The text the model should produce: the reading of the name in hiragana, e.g. とうきょうえき.",
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "required": ["input", "target"],
+  "additionalProperties": false
+}
