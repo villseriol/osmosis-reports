@@ -47,7 +47,7 @@ public class AiTrainingDataReportTask implements Sink {
         this.determinantTags = determinantTags;
         this.reportFileFormat = reportFileFormat;
         this.outputPath = outputPath;
-        this.transliteration = OsmosisRomanizeUtil.createReadingPredictor(TRANSLITERATION_CONFIG);
+        this.transliteration = OsmosisRomanizeUtil.createTransliterator(TRANSLITERATION_CONFIG);
     }
 
 
@@ -86,12 +86,14 @@ public class AiTrainingDataReportTask implements Sink {
 
         Tag reading = OsmosisTagUtil.findFirstMatch(entity, readingTags);
 
+        String readingValue = transliteration.action(reading.getValue());
+
         String prediction = transliteration.action(name);
 
         String determinantField = determinant.getKey() + "=" + determinant.getValue();
 
         AiTrainingDataReportRecord record = new AiTrainingDataReportRecord(id, type, determinantField, name,
-                reading.getValue(), prediction);
+                readingValue, prediction);
 
         model.addRecord(record);
     }

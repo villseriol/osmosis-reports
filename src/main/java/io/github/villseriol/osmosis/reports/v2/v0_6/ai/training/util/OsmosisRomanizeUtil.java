@@ -34,7 +34,7 @@ public final class OsmosisRomanizeUtil {
      *        {@code /oss-topojapan-romanize-config.xml}
      * @return the transliteration pipeline
      */
-    public static Unimap createReadingPredictor(String resource) {
+    public static Unimap createTransliterator(String resource) {
         try (InputStream in = OsmosisRomanizeUtil.class.getResourceAsStream(resource)) {
             if (in == null) {
                 throw new OsmosisRuntimeException("Missing transliteration configuration " + resource);
