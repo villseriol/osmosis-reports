@@ -93,10 +93,31 @@ jobs:
           ls -l "${OUTPUT_PATH}"
 
           echo "path=${OUTPUT_PATH}" >> "${GITHUB_OUTPUT}"
+          echo "directory=$(dirname "${OUTPUT_PATH}")" >> "${GITHUB_OUTPUT}"
 
+      # The JSON report holds both sets in one file, {"training": [...],
+      # "verification": [...]}, while the training tool takes one list per
+      # file: each set is written beside the report as its own file.
+      # --exit-status fails the step if a set is missing from the report.
+      - name: Split the JSON report into training and verification data
+        if: inputs.format == 'json'
+        env:
+          REPORT_PATH: ${{ steps.report.outputs.path }}
+        run: |
+          set -euo pipefail
+
+          base="${REPORT_PATH%.json}"
+
+          jq --exit-status '.training' "${REPORT_PATH}" > "${base}-training.json"
+          jq --exit-status '.verification' "${REPORT_PATH}" > "${base}-verification.json"
+
+          ls -l "$(dirname "${REPORT_PATH}")"
+
+      # The whole reports directory is uploaded, so the split JSON files go
+      # with the report.
       - uses: actions/upload-artifact@v6
         with:
           name: ai-training-data-report-${{ inputs.extract }}-${{ inputs.format }}
-          path: ${{ steps.report.outputs.path }}
+          path: ${{ steps.report.outputs.directory }}
           if-no-files-found: error
           retention-days: 30
