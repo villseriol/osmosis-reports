@@ -8,17 +8,27 @@ import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;
+import java.util.function.Function;
 
 import io.github.villseriol.osmosis.reports.v2.v0_6.ai.training.AiTrainingDataReportModel;
 import io.github.villseriol.osmosis.reports.v2.v0_6.ai.training.AiTrainingDataReportRecord;
+import io.github.villseriol.osmosis.reports.v2.v0_6.ai.training.util.TrainingDataUtil;
 import io.github.villseriol.osmosis.reports.v2.v0_6.shared.IsReportWriter;
 import tools.jackson.core.StreamWriteFeature;
 import tools.jackson.databind.SerializationFeature;
 import tools.jackson.databind.json.JsonMapper;
 
 
+/**
+ * Writes the training and verification sets to one JSON file, as {"training":
+ * [...], "verification": [...]}, where each list holds {"input", "target"}
+ * entries.
+ */
 public class AiTrainingDataReportJson implements IsReportWriter {
     private final AiTrainingDataReportModel model;
+
+    private final JsonMapper mapper = JsonMapper.builder().disable(StreamWriteFeature.AUTO_CLOSE_TARGET)
+            .enable(SerializationFeature.INDENT_OUTPUT).build();
 
     public AiTrainingDataReportJson(final AiTrainingDataReportModel model) {
         this.model = model;
@@ -30,56 +40,43 @@ public class AiTrainingDataReportJson implements IsReportWriter {
      */
     @Override
     public void save(OutputStream out) throws IOException {
-        JsonMapper mapper = JsonMapper.builder().disable(StreamWriteFeature.AUTO_CLOSE_TARGET)
-                .enable(SerializationFeature.INDENT_OUTPUT).build();
-
         // Insertion-ordered so training is written before verification.
-        Map<String, Object> sets = new LinkedHashMap<>();
-        sets.put("training", blankMatchingPredictions(model.getTrainingRecords()));
-        sets.put("verification", model.getVerificationRecords());
+        // Training hints are blanked where kakasi is already right;
+        // verification
+        // hints are kept, as the model would see them in use.
+        Map<String, List<Entry>> sets = new LinkedHashMap<>();
+        sets.put("training", toEntries(model.getTrainingRecords(), TrainingDataUtil::toTrainingInputParameter));
+        sets.put("verification",
+                toEntries(model.getVerificationRecords(), TrainingDataUtil::toVerificationInputParameter));
 
         mapper.writeValue(out, sets);
     }
 
 
     /**
-     * Copies the records, blanking the prediction of every record whose
-     * prediction already matches its reading, ignoring case, so that only the
-     * predictions to be corrected are kept.
+     * Converts one set of records to entries.
      *
-     * @param records the records to copy
-     * @return the copied records, in the same order
+     * @param records the records to convert
+     * @param toInput converts a record to its input text
+     * @return the entries, in the same order
      */
-    private static List<AiTrainingDataReportRecord> blankMatchingPredictions(
-            final Set<AiTrainingDataReportRecord> records) {
-        List<AiTrainingDataReportRecord> result = new ArrayList<>(records.size());
-
+    private static List<Entry> toEntries(final Set<AiTrainingDataReportRecord> records,
+            final Function<AiTrainingDataReportRecord, String> toInput) {
+        List<Entry> entries = new ArrayList<>(records.size());
         for (AiTrainingDataReportRecord record : records) {
-            if (isMatch(record.getReading(), record.getPrediction())) {
-                result.add(new AiTrainingDataReportRecord(record.getId(), record.getType(), record.getDeterminant(),
-                        record.getName(), record.getReading(), ""));
-            } else {
-                result.add(record);
-            }
+            entries.add(new Entry(toInput.apply(record), TrainingDataUtil.toOutputParameter(record)));
         }
 
-        return result;
+        return entries;
     }
 
-
     /**
-     * Returns whether the prediction matches the reading, ignoring case. A
-     * missing value matches only another missing value.
+     * One entry of the training data: the text given to the model and the text
+     * it should produce.
      *
-     * @param reading the reading
-     * @param prediction the prediction
-     * @return true if they match
+     * @param input the input text
+     * @param target the target text
      */
-    private static boolean isMatch(final String reading, final String prediction) {
-        if (reading == null || prediction == null) {
-            return reading == prediction;
-        }
-
-        return reading.equalsIgnoreCase(prediction);
+    private record Entry(String input, String target) {
     }
 }

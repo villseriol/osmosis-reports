@@ -3,10 +3,12 @@ import json
 import sys
 from importlib.resources import files
 from pathlib import Path
+from typing import cast
 
 from datasets import load_dataset
 from jsonschema import Draft202012Validator
 from referencing import Registry, Resource
+from torch.utils.data import Dataset as TorchDataset
 from transformers import (
     AutoModelForSeq2SeqLM,
     AutoTokenizer,
@@ -68,8 +70,7 @@ def create_validator() -> Draft202012Validator:
     # The registry resolves the data schema's $ref to the record schema
     # locally, by $id, instead of fetching it.
     registry = Registry().with_resources(
-        (schema["$id"], Resource.from_contents(schema))
-        for schema in schemas.values()
+        (schema["$id"], Resource.from_contents(schema)) for schema in schemas.values()
     )
 
     return Draft202012Validator(schemas[DATA_SCHEMA], registry=registry)
@@ -170,7 +171,9 @@ def main() -> None:
         model=model,
         args=training_args,
         train_dataset=ds["train"],
-        eval_dataset=ds["dev"],
+        # eval_dataset is typed as a torch Dataset only, though the trainer
+        # takes a Hugging Face Dataset at runtime as train_dataset does.
+        eval_dataset=cast(TorchDataset, ds["dev"]),
         data_collator=DataCollatorForSeq2Seq(tok, model),
         processing_class=tok,
     )
